@@ -255,6 +255,21 @@ function semanticExercise3(P) {
     eq(fixture.blanks[7].alternatives, ["won't be"], 'Supplied negative be contraction accepted but hidden');
   });
 }
+function semanticExercise4(P) {
+  suite(P + 'Reviewed negative be, modal questions and main-first Type 0 guards', () => {
+    eq(fixture.blanks.map(b => b.answer), ['stand', 'will the judges give', 'keeps', 'had', 'record', 'were not', 'come', 'will listen', 'feels', 'will not let', 'would you perform', 'would go'], 'All supplied teacher keys retained');
+    eq(fixture.blanks[1].distractors, ['are the judges give', 'will the judges giving', 'would the judges gave'], 'Future question preserves full plural subject and lexical verb');
+    eq(fixture.blanks[1].ruletags, [[15], [8], [11]], 'Future question errors use the established families');
+    eq(fixture.blanks[5].distractors, ['not been', 'will not being', 'would not being'], 'Negative be preserves not and uses definitely wrong formations');
+    eq(fixture.blanks[5].alternatives, ["weren't", "wasn't", 'was not'], 'Teacher-accepted informal singular and contraction forms stay accepted but hidden');
+    eq(fixture.blanks[9].distractors, ['not let', 'will not letting', 'would not letting'], 'Negative let uses participle-only and modal + ing errors');
+    eq(fixture.blanks[10].distractors, ['are you perform', 'would you performing', 'will you performed'], 'Type 2 modal question uses full subject/verb phrases');
+    [0, 2, 3, 4, 5, 6].forEach(i => ok(fixture.blanks[i].distractors.some(d => /^(will|would) /.test(d)), 'If-clause blank ' + (i + 1) + ' has a wrong modal-prefix choice'));
+    for (const [i, bad] of [[0, 'will stand'], [1, 'the judges give'], [2, 'keep'], [3, 'would have'], [4, 'will record'], [5, 'would not be'], [6, 'would come'], [7, 'would listen'], [8, 'will feel'], [9, 'do not let'], [10, 'you perform'], [11, 'will go']])
+      ok(!fixture.blanks[i].distractors.includes(bad), 'Do not label a grammatical or defensible alternative wrong at blank ' + (i + 1));
+    eq(fixture.blanks[9].alternatives, ["won't let"], 'Supplied future negative contraction stays hidden and accepted');
+  });
+}
 const CONFIGS = [
   { n: 1, fixtureFile: 'conditionals-exercise-1.json', example: /e\.g\. hoists \(hoist\)/g,
     speakers: Array.from({ length: 13 }, (_, i) => i % 2 ? 'Jason' : 'Kelly'),
@@ -271,7 +286,14 @@ const CONFIGS = [
       'Grandma, what happens to peach blossoms if they don\'t get enough water?',
       'Grandma, if you had your own stall here, what would you sell?'],
     duplicate: /\b(I\s+I|you\s+you|what\s+what|not\s+not)\b/i,
-    hidden: [[5, "wouldn't mind"], [7, "won't be"]], lifecycle: [7, 1], semantic: semanticExercise3 }
+    hidden: [[5, "wouldn't mind"], [7, "won't be"]], lifecycle: [7, 1], semantic: semanticExercise3 },
+  { n: 4, fixtureFile: 'conditionals-exercise-4.json', example: /e\.g\. would feel \(feel\)/g,
+    speakers: ['Miss Lau', 'Jayden', 'Mei', 'Miss Lau', 'Jayden', 'Miss Lau', 'Mei', 'Miss Lau', 'Jayden', 'Miss Lau', 'Mei', 'Miss Lau', 'Jayden', 'Miss Lau', 'Mei', 'Miss Lau'],
+    complete: ['will the judges give me a really low mark?',
+      'If he were not so loud, I would practise in my bedroom every evening.',
+      'Miss Lau, if you could choose any poem in the world, which one would you perform?'],
+    duplicate: /\b(the judges\s+the judges|you\s+you|not\s+not)\b/i,
+    hidden: [[5, "weren't"], [5, "wasn't"], [5, 'was not'], [9, "won't let"]], lifecycle: [5, 2], semantic: semanticExercise4 }
 ];
 function loadFixture(config) {
   const fixturePath = path.join(repo, 'scripts/fixtures', config.fixtureFile);
@@ -353,7 +375,8 @@ function runExercise(config) {
   });
   suite(P + 'Hidden accepted forms through isolated actual input-mode fixtures', () => {
     for (const [i, alt] of cfg.hidden) {
-      eq(fixture.blanks[i].alternatives, [alt], 'Independent hidden accepted form exact');
+      const expectedHidden = cfg.hidden.filter(([index]) => index === i).map(([, value]) => value);
+      eq(fixture.blanks[i].alternatives, expectedHidden, 'Independent full hidden accepted-form list exact');
       // A separate production select DOM proves absence, without forcing a select value.
       let c = makeDOM(); c.start(); fresh(c); structure(c); ok(![...c.el('#passage-body .blank-select[data-index="' + i + '"]').options].some(o => o.value === alt), 'Hidden form absent from production selects'); c.home('#passage-quit'); c.close();
       c = makeDOM({ inputMode: true }); c.start(); fresh(c); structure(c); const values = keys(); values[i] = alt;

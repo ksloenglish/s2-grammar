@@ -1079,6 +1079,21 @@ body {
   background: #DBEAFE;
 }
 
+.speaker-miss-lau {
+  color: #047857;
+  background: #D1FAE5;
+}
+
+.speaker-jayden {
+  color: #1D4ED8;
+  background: #DBEAFE;
+}
+
+.speaker-mei {
+  color: #6D28D9;
+  background: #EDE9FE;
+}
+
 .report-meta {
   display: grid;
   gap: 5px;

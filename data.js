@@ -1366,6 +1366,188 @@ const GRAMMAR_DATA = {
             },
             " a stall selling my homemade turnip cakes!\n\nRyan: Everyone would queue for them! They're the best in Hong Kong!\n\nGrandma: Haha, thank you! If you two help me carry the flowers home, I'll make some for you tonight."
           ]
+        },
+        {
+          "id": "conditionals-p-004",
+          "title": "Exercise 4: Preparing for the Speech Festival",
+          "instructions": "Complete the following conversation with the correct forms of the verbs in brackets. The first one has been done as an example. (12 marks)",
+          "segments": [
+            "Miss Lau: Jayden, Mei, the Speech Festival is only three weeks away. Honestly, if I were a judge, I e.g. would feel (feel) very impressed by both of your poems already.\n\nJayden: Thanks, Miss Lau! But I still get really nervous. My hands always shake if I ",
+            {
+              "prompt": "(stand)",
+              "answer": "stand",
+              "distractors": [
+                "standing",
+                "will standing",
+                "would stood"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'stand'. 'Always' shows a repeated reaction (Type 0), so the if-clause uses the present simple even though it comes after the main clause."
+            },
+            " in front of a big audience.\n\nMei: Me too. And if I forget a line on the day of the competition next month, ",
+            {
+              "prompt": "(the judges / give)",
+              "answer": "will the judges give",
+              "distractors": [
+                "are the judges give",
+                "will the judges giving",
+                "would the judges gave"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will the judges give'. Mei asks about a real future possibility, so this Type 1 question uses will + subject + base verb."
+            },
+            " me a really low mark?\n\nMiss Lau: Not necessarily. If a speaker ",
+            {
+              "prompt": "(keep)",
+              "answer": "keeps",
+              "distractors": [
+                "keeping",
+                "will keeping",
+                "would kept"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'keeps'. Miss Lau describes a general pattern (Type 0), and the singular subject 'a speaker' takes an -s verb, like 'carries'."
+            },
+            " calm and carries on, the audience hardly notices the mistake. I've seen it happen at every Speech Festival.\n\nJayden: But how can I stay calm? If I ",
+            {
+              "prompt": "(have)",
+              "answer": "had",
+              "distractors": [
+                "having",
+                "will having",
+                "would had"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'had'. Jayden imagines having Miss Lau's confidence, so this Type 2 sentence uses if + past simple with would + base verb."
+            },
+            " your confidence, Miss Lau, I wouldn't be so worried.\n\nMiss Lau: Confidence comes from practice. If you ",
+            {
+              "prompt": "(record)",
+              "answer": "record",
+              "distractors": [
+                "recording",
+                "will recording",
+                "would recorded"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'record'. This Type 1 sentence describes a real possibility this week, so the if-clause uses the present simple before 'you'll hear'."
+            },
+            " yourself reading your poem every night this week, you'll hear exactly what you need to improve.\n\nMei: Good idea, but my little brother is so noisy at home. If he ",
+            {
+              "prompt": "(not be)",
+              "answer": "were not",
+              "distractors": [
+                "not been",
+                "will not being",
+                "would not being"
+              ],
+              "alternatives": [
+                "weren't",
+                "wasn't",
+                "was not"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'were not'. Mei imagines her noisy brother being quieter, so this Type 2 if-clause uses the past form; 'were' is preferred for unreal situations."
+            },
+            " so loud, I would practise in my bedroom every evening.\n\nMiss Lau: Then come to the English Room instead. If you two ",
+            {
+              "prompt": "(come)",
+              "answer": "come",
+              "distractors": [
+                "coming",
+                "will coming",
+                "would came"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'come'. Miss Lau proposes a real plan, so this Type 1 if-clause uses the present simple with 'will listen' in the main clause."
+            },
+            " here at lunchtime on Mondays and Wednesdays, I ",
+            {
+              "prompt": "(listen)",
+              "answer": "will listen",
+              "distractors": [
+                "listening",
+                "will listening",
+                "would listened"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will listen'. Miss Lau offers future help if they come to the English Room, so this Type 1 result uses will + base verb."
+            },
+            " to your poems and give you some feedback.\n\nJayden: Thank you so much! Oh, and should I drink cold water before I go on stage?\n\nMiss Lau: Warm water is much better. Your throat ",
+            {
+              "prompt": "(feel)",
+              "answer": "feels",
+              "distractors": [
+                "feel",
+                "feeling",
+                "will felt"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'feels'. Miss Lau presents this as a general pattern (Type 0), so the singular subject 'your throat' takes the present simple with -s."
+            },
+            " tight if you drink something icy. That happens to most singers and speakers.\n\nMei: I never knew that! Anything else we should remember?\n\nMiss Lau: Yes. Wear your full school uniform and arrive early. If you're late, the staff ",
+            {
+              "prompt": "(not let)",
+              "answer": "will not let",
+              "distractors": [
+                "not let",
+                "will not letting",
+                "would not letting"
+              ],
+              "alternatives": [
+                "won't let"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will not let'. This is the future result of arriving late, so the Type 1 main clause uses will not + base verb."
+            },
+            " you into the hall until the next speaker finishes.\n\nJayden: Got it. Miss Lau, if you could choose any poem in the world, which one ",
+            {
+              "prompt": "(you / perform)",
+              "answer": "would you perform",
+              "distractors": [
+                "are you perform",
+                "would you performing",
+                "will you performed"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'would you perform'. 'If you could choose any poem' is imaginary, so this Type 2 question uses would + subject + base verb."
+            },
+            "?\n\nMiss Lau: Ha! Probably something funny by Roald Dahl.\n\nMei: Just imagine if Jayden and I both won first place in our classes. Our class ",
+            {
+              "prompt": "(go)",
+              "answer": "would go",
+              "distractors": [
+                "going",
+                "will going",
+                "would went"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'would go'. Winning first place is an imagined situation signalled by 'won', so the Type 2 result uses would + base verb."
+            },
+            " crazy!\n\nMiss Lau: Let's focus on practising first. If you're both ready, let's begin with Jayden!"
+          ]
         }
       ]
     }

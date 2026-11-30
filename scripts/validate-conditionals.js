@@ -14,7 +14,7 @@ const topic = data['First Term'].conditionals;
 assert.equal(topic.label, 'Conditional Sentences (Types 0, 1 and 2)');
 assert.equal(topic.type, 'passage'); assert.equal(topic.blankType, 'select');
 assert.ok(termKeys['First Term'].includes('conditionals'));
-assert.deepEqual(topic.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002', 'conditionals-p-003'], 'Stable Conditional inventory and order');
+assert.deepEqual(topic.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002', 'conditionals-p-003', 'conditionals-p-004'], 'Stable Conditional inventory and order');
 
 // Mechanical formation config per exercise: [base, present, past, participle, ing] for each blank.
 // `question` maps a blank index to the fixed words after the modal and the subject-appropriate be.
@@ -117,6 +117,39 @@ const CONFIGS = [
       7: ['not been', 'will not being', 'would not being'],
       9: ['sweeping', 'will sweeping', 'would swept'],
       10: ['are you sell', 'would you selling', 'will you sold'] }
+  },
+  {
+    fixture: 'conditionals-exercise-4.json',
+    forms: [
+      ['stand', 'stand', 'stood', 'stood', 'standing'],
+      ['give', 'give', 'gave', 'given', 'giving'],
+      ['keep', 'keeps', 'kept', 'kept', 'keeping'],
+      ['have', 'have', 'had', 'had', 'having'],
+      ['record', 'record', 'recorded', 'recorded', 'recording'],
+      ['be', 'is not', 'were not', 'been', 'being'],
+      ['come', 'come', 'came', 'come', 'coming'],
+      ['listen', 'listen', 'listened', 'listened', 'listening'],
+      ['feel', 'feels', 'felt', 'felt', 'feeling'],
+      ['let', 'do not let', 'did not let', 'let', 'letting'],
+      ['perform', 'perform', 'performed', 'performed', 'performing'],
+      ['go', 'go', 'went', 'gone', 'going']
+    ],
+    negative: [5, 9], rule3: [8],
+    question: { 1: { subject: verb => `the judges ${verb}`, be: 'are' }, 10: { subject: verb => `you ${verb}`, be: 'are' } },
+    swaps: {}, ifClauses: [0, 2, 3, 4, 5, 6],
+    alternatives: { 5: ["weren't", "wasn't", 'was not'], 9: ["won't let"] },
+    example: /e\.g\. would feel \(feel\)/g,
+    excluded: { 0: ['will stand', 'would stand'], 1: ['the judges give', 'do the judges give', 'would the judges give'],
+      2: ['keep', 'will keep', 'would keep'], 3: ['would have'], 4: ['will record', 'would record'],
+      5: ['was not', "wasn't", "weren't", 'will not be', 'would not be'],
+      6: ['will come', 'would come'], 7: ['listen', 'would listen'], 8: ['will feel', 'would feel'],
+      9: ['do not let', 'would not let'], 10: ['you perform', 'will you perform'], 11: ['will go'] },
+    skeletonIncludes: ['(2) __________ (the judges / give) me a really low mark?',
+      'Miss Lau, if you could choose any poem in the world, which one (11) __________ (you / perform)?'],
+    exact: { 1: ['are the judges give', 'will the judges giving', 'would the judges gave'],
+      5: ['not been', 'will not being', 'would not being'],
+      9: ['not let', 'will not letting', 'would not letting'],
+      10: ['are you perform', 'would you performing', 'will you performed'] }
   }
 ];
 
