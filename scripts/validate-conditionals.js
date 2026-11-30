@@ -14,7 +14,7 @@ const topic = data['First Term'].conditionals;
 assert.equal(topic.label, 'Conditional Sentences (Types 0, 1 and 2)');
 assert.equal(topic.type, 'passage'); assert.equal(topic.blankType, 'select');
 assert.ok(termKeys['First Term'].includes('conditionals'));
-assert.deepEqual(topic.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002', 'conditionals-p-003', 'conditionals-p-004'], 'Stable Conditional inventory and order');
+assert.deepEqual(topic.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002', 'conditionals-p-003', 'conditionals-p-004', 'conditionals-p-005'], 'Stable Conditional inventory and order');
 
 // Mechanical formation config per exercise: [base, present, past, participle, ing] for each blank.
 // `question` maps a blank index to the fixed words after the modal and the subject-appropriate be.
@@ -150,6 +150,41 @@ const CONFIGS = [
       5: ['not been', 'will not being', 'would not being'],
       9: ['not let', 'will not letting', 'would not letting'],
       10: ['are you perform', 'would you performing', 'will you performed'] }
+  },
+  {
+    fixture: 'conditionals-exercise-5.json',
+    forms: [
+      ['do', 'do', 'did', 'done', 'doing'],
+      ['lose', 'loses', 'lost', 'lost', 'losing'],
+      ['be', 'is', 'were', 'been', 'being'],
+      ['bite', 'bite', 'bit', 'bitten', 'biting'],
+      ['wear', 'do not wear', 'did not wear', 'worn', 'wearing'],
+      ['feed', 'feed', 'fed', 'fed', 'feeding'],
+      ['see', 'see', 'saw', 'seen', 'seeing'],
+      ['stay', 'stay', 'stayed', 'stayed', 'staying'],
+      ['bother', 'do not bother', 'did not bother', 'bothered', 'bothering'],
+      ['finish', 'finish', 'finished', 'finished', 'finishing'],
+      ['have', 'does not have', 'did not have', 'had', 'having'],
+      ['go', 'go', 'went', 'gone', 'going']
+    ],
+    negative: [4, 8, 10], rule3: [1],
+    question: { 0: { subject: verb => `we ${verb}`, be: 'are' }, 11: { subject: verb => `you ${verb}`, be: 'are' } },
+    swaps: { 4: ['am not wear', 'was not wear'], 10: ['is not have', 'was not have'] },
+    ifClauses: [2, 4, 5, 6, 7, 9, 10],
+    alternatives: { 2: ['was'], 4: ["don't wear"], 8: ["won't bother"], 10: ["didn't have"] },
+    example: /e\.g\. won't reach \(not reach\)/g,
+    excluded: { 0: ['we do', 'do we do', 'would we do'], 1: ['will lose', 'would lose'],
+      2: ['was', 'will be', 'would be'], 3: ['will bite', 'would bite'],
+      4: ['will not wear', 'would not wear', 'am not wearing'], 5: ['will feed', 'would feed'],
+      6: ['see', 'will see', 'would see'], 7: ['will stay', 'would stay'],
+      8: ['does not bother', 'would not bother'], 9: ['will finish', 'would finish'],
+      10: ['will not have', 'would not have'], 11: ['you go', 'will you go'] },
+    skeletonIncludes: ['What (1) __________ (we / do) if the Observatory issues the Very Hot Weather Warning?',
+      'Tiffany, if you could hike anywhere in the world, where (12) __________ (you / go)?'],
+    exact: { 0: ['are we do', 'will we doing', 'would we did'],
+      2: ['been', 'being', 'will being'], 4: ['am not wear', 'not wearing', 'will not wearing'],
+      10: ['was not have', 'not having', 'will not having'],
+      11: ['are you go', 'would you going', 'will you went'] }
   }
 ];
 

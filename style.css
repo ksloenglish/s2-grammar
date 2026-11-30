@@ -1094,6 +1094,21 @@ body {
   background: #EDE9FE;
 }
 
+.speaker-tiffany {
+  color: #6D28D9;
+  background: #EDE9FE;
+}
+
+.speaker-ka-ho {
+  color: #1D4ED8;
+  background: #DBEAFE;
+}
+
+.speaker-priya {
+  color: #9D174D;
+  background: #FCE7F3;
+}
+
 .report-meta {
   display: grid;
   gap: 5px;

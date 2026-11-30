@@ -270,6 +270,24 @@ function semanticExercise4(P) {
     eq(fixture.blanks[9].alternatives, ["won't let"], 'Supplied future negative contraction stays hidden and accepted');
   });
 }
+function semanticExercise5(P) {
+  suite(P + 'Reviewed group-chat questions, negative forms and hypothetical be guards', () => {
+    eq(fixture.blanks.map(b => b.answer), ['will we do', 'loses', 'were', 'bite', 'do not wear', 'feed', 'saw', 'stay', 'will not bother', 'finish', 'did not have', 'would you go'], 'All supplied keys retained');
+    eq(fixture.blanks[0].distractors, ['are we do', 'will we doing', 'would we did'], 'Future question retains full we + verb phrase');
+    eq(fixture.blanks[2].distractors, ['been', 'being', 'will being'], 'Hypothetical be uses safe formations, not disputed base-modal options');
+    eq(fixture.blanks[2].alternatives, ['was'], 'Teacher-accepted informal was stays hidden');
+    eq(fixture.blanks[4].distractors, ['am not wear', 'not wearing', 'will not wearing'], 'I-subject negative formation preserves subject-appropriate am');
+    eq(fixture.blanks[4].ruletags, [[13], [7], [8]], 'Negative wear uses only approved formation families');
+    eq(fixture.blanks[10].distractors, ['was not have', 'not having', 'will not having'], 'Negative have does not generalise Exercise 2 disputed would not have');
+    eq(fixture.blanks[11].distractors, ['are you go', 'would you going', 'will you went'], 'Imaginary modal question retains full you + verb phrase');
+    [2, 4, 5, 6, 7, 9, 10].forEach(i => ok(fixture.blanks[i].distractors.some(d => /^(will|would) /.test(d)), 'Every Exercise 5 if-clause has a wrong modal-prefix choice'));
+    for (const [i, bad] of [[0, 'we do'], [1, 'will lose'], [2, 'would be'], [3, 'will bite'], [4, 'would not wear'], [5, 'will feed'], [6, 'see'], [7, 'would stay'], [8, 'does not bother'], [9, 'will finish'], [10, 'would not have'], [11, 'you go']])
+      ok(!fixture.blanks[i].distractors.includes(bad), 'Do not mark a grammatical or defensible alternative wrong at blank ' + (i + 1));
+    eq(fixture.blanks[4].alternatives, ["don't wear"], 'Present negative contraction stays accepted but hidden');
+    eq(fixture.blanks[8].alternatives, ["won't bother"], 'Future negative contraction stays accepted but hidden');
+    eq(fixture.blanks[10].alternatives, ["didn't have"], 'Past negative contraction stays accepted but hidden');
+  });
+}
 const CONFIGS = [
   { n: 1, fixtureFile: 'conditionals-exercise-1.json', example: /e\.g\. hoists \(hoist\)/g,
     speakers: Array.from({ length: 13 }, (_, i) => i % 2 ? 'Jason' : 'Kelly'),
@@ -293,7 +311,14 @@ const CONFIGS = [
       'If he were not so loud, I would practise in my bedroom every evening.',
       'Miss Lau, if you could choose any poem in the world, which one would you perform?'],
     duplicate: /\b(the judges\s+the judges|you\s+you|not\s+not)\b/i,
-    hidden: [[5, "weren't"], [5, "wasn't"], [5, 'was not'], [9, "won't let"]], lifecycle: [5, 2], semantic: semanticExercise4 }
+    hidden: [[5, "weren't"], [5, "wasn't"], [5, 'was not'], [9, "won't let"]], lifecycle: [5, 2], semantic: semanticExercise4 },
+  { n: 5, fixtureFile: 'conditionals-exercise-5.json', example: /e\.g\. won't reach \(not reach\)/g,
+    speakers: ['Tiffany', 'Ka Ho', 'Priya', 'Tiffany', 'Ka Ho', 'Priya', 'Tiffany', 'Ka Ho', 'Priya', 'Tiffany', 'Ka Ho', 'Priya', 'Tiffany'],
+    complete: ['What will we do if the Observatory issues the Very Hot Weather Warning?',
+      'Mosquitoes always bite me if I do not wear any.',
+      'Tiffany, if you could hike anywhere in the world, where would you go?'],
+    duplicate: /\b(we\s+we|you\s+you|not\s+not)\b/i,
+    hidden: [[2, 'was'], [4, "don't wear"], [8, "won't bother"], [10, "didn't have"]], lifecycle: [10, 0], semantic: semanticExercise5 }
 ];
 function loadFixture(config) {
   const fixturePath = path.join(repo, 'scripts/fixtures', config.fixtureFile);
@@ -306,7 +331,7 @@ function runProduction() {
     const seen = new Set();
     const c = makeDOM({ narrow: false });
     eq(c.w.__TEST_DATA[TERM][TOPIC].exercises.map(e => e.id), loaded.map(l => l.data.id), 'Production inventory: all stable Conditional exercises in order');
-    for (let run = 0; run < 16; run++) {
+    for (let run = 0; run < Math.max(16, loaded.length * 8); run++) {
       c.start();
       const match = loaded.find(l => l.data.title === c.el('#passage-title').textContent);
       ok(match, 'Start draws one whole approved exercise'); cfg = match.config; fixture = match.data; seen.add(fixture.id);

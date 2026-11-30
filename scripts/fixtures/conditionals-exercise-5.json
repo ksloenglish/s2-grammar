@@ -1,0 +1,364 @@
+{
+  "id": "conditionals-p-005",
+  "title": "Exercise 5: 🥾 Hiking Squad (3 members)",
+  "instructions": "Complete the following group chat with the correct forms of the verbs in brackets. The first one has been done as an example. (12 marks)",
+  "marks": 12,
+  "example": "Tiffany: Guys, are we still going to Dragon's Back tomorrow? If we leave home after ten, we e.g. won't reach (not reach) the top before lunch.",
+  "chatTurns": 13,
+  "speakers": [
+    "Tiffany",
+    "Ka Ho",
+    "Priya",
+    "Tiffany",
+    "Ka Ho",
+    "Priya",
+    "Tiffany",
+    "Ka Ho",
+    "Priya",
+    "Tiffany",
+    "Ka Ho",
+    "Priya",
+    "Tiffany"
+  ],
+  "skeleton_sha256": "fad62f2670004eacb9365a33250db8ee41f5722997793bb1b8ba788b8f8af2b0",
+  "rules": [
+    {
+      "rule": 1,
+      "form": "will + v(basic)"
+    },
+    {
+      "rule": 2,
+      "form": "would + v(basic)"
+    },
+    {
+      "rule": 3,
+      "form": "v(basic) without the third person singular -s when -s is needed"
+    },
+    {
+      "rule": 4,
+      "form": "v(present simple)"
+    },
+    {
+      "rule": 5,
+      "form": "v(past simple)"
+    },
+    {
+      "rule": 6,
+      "form": "v(PP)"
+    },
+    {
+      "rule": 7,
+      "form": "v-ing without the verb to be"
+    },
+    {
+      "rule": 8,
+      "form": "will + v-ing"
+    },
+    {
+      "rule": 9,
+      "form": "would + v-ing"
+    },
+    {
+      "rule": 10,
+      "form": "will + v(past simple)"
+    },
+    {
+      "rule": 11,
+      "form": "would + v(past simple)"
+    },
+    {
+      "rule": 12,
+      "form": "Use do/does/did not instead of am/is/are/was/were not, or vice versa"
+    },
+    {
+      "rule": 13,
+      "form": "For a main-verb negative, use am/is/are/was/were + not instead of do/does/did not"
+    },
+    {
+      "rule": 14,
+      "form": "For a will/would question, omit the starting modal and retain subject + base verb"
+    },
+    {
+      "rule": 15,
+      "form": "For a will/would question, replace the modal with subject-appropriate am/is/are/was/were and retain the base verb"
+    },
+    {
+      "rule": 16,
+      "form": "In every if-clause, include at least one distractor beginning with will/would. Prefer will/would + base verb when it is definitely wrong in the full context; where it is defensible (willingness, refusal, politeness or another modal reading), use a definitely wrong will/would + v-ing or will/would + past form instead. Preserve negative cues"
+    }
+  ],
+  "blanks": [
+    {
+      "prompt": "(we / do)",
+      "answer": "will we do",
+      "distractors": [
+        "are we do",
+        "will we doing",
+        "would we did"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'will we do'. Priya asks about a real future possibility tomorrow, so this Type 1 question uses will + subject + base verb.",
+      "ruletags": [
+        [
+          15
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(lose)",
+      "answer": "loses",
+      "distractors": [
+        "lose",
+        "losing",
+        "will lost"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'loses'. Tiffany describes a general pattern (Type 0), and the singular subject 'your body' takes a present-simple verb ending in -s.",
+      "ruletags": [
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "prompt": "(be)",
+      "answer": "were",
+      "distractors": [
+        "been",
+        "being",
+        "will being"
+      ],
+      "alternatives": [
+        "was"
+      ],
+      "explanation": "Use 'were'. Ka Ho imagines his tiny backpack being bigger, so this Type 2 if-clause uses a past form; 'were' is preferred for unreal situations.",
+      "ruletags": [
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "prompt": "(bite)",
+      "answer": "bite",
+      "distractors": [
+        "biting",
+        "will biting",
+        "would bit"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'bite'. 'Always' and 'every single hike' show a repeated event (Type 0), so the plural subject 'mosquitoes' takes the present simple without -s.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(not wear)",
+      "answer": "do not wear",
+      "distractors": [
+        "am not wear",
+        "not wearing",
+        "will not wearing"
+      ],
+      "alternatives": [
+        "don't wear"
+      ],
+      "explanation": "Use 'do not wear'. This is a repeated situation on every hike (Type 0), so the if-clause uses the present simple negative: I do not + base verb.",
+      "ruletags": [
+        [
+          13
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "prompt": "(feed)",
+      "answer": "feed",
+      "distractors": [
+        "feeding",
+        "will feeding",
+        "would fed"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'feed'. Tiffany states a general pattern of animal behaviour (Type 0), so the if-clause uses the present simple.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(see)",
+      "answer": "saw",
+      "distractors": [
+        "seeing",
+        "will seeing",
+        "would saw"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'saw'. 'I'd' means 'I would' here: Ka Ho imagines meeting a wild boar, so this Type 2 if-clause uses the past simple.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(stay)",
+      "answer": "stay",
+      "distractors": [
+        "staying",
+        "will staying",
+        "would stayed"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'stay'. Priya describes a real possibility tomorrow, so the Type 1 if-clause uses the present simple.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(not bother)",
+      "answer": "will not bother",
+      "distractors": [
+        "not bothering",
+        "will not bothering",
+        "would not bothered"
+      ],
+      "alternatives": [
+        "won't bother"
+      ],
+      "explanation": "Use 'will not bother'. Priya describes a possible future result tomorrow, so the Type 1 main clause uses will not + base verb.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(finish)",
+      "answer": "finish",
+      "distractors": [
+        "finishing",
+        "will finishing",
+        "would finished"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'finish'. This Type 1 sentence describes a real possibility, so the if-clause uses the present simple before 'we'll have'.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(not have)",
+      "answer": "did not have",
+      "distractors": [
+        "was not have",
+        "not having",
+        "will not having"
+      ],
+      "alternatives": [
+        "didn't have"
+      ],
+      "explanation": "Use 'did not have'. Hong Kong really has many hiking trails, so Ka Ho imagines the opposite: this Type 2 if-clause uses the past simple negative.",
+      "ruletags": [
+        [
+          13
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "prompt": "(you / go)",
+      "answer": "would you go",
+      "distractors": [
+        "are you go",
+        "would you going",
+        "will you went"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'would you go'. 'If you could hike anywhere' is imaginary, so this Type 2 question uses would + subject + base verb.",
+      "ruletags": [
+        [
+          15
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    }
+  ]
+}

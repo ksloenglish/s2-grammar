@@ -1548,6 +1548,190 @@ const GRAMMAR_DATA = {
             },
             " crazy!\n\nMiss Lau: Let's focus on practising first. If you're both ready, let's begin with Jayden!"
           ]
+        },
+        {
+          "id": "conditionals-p-005",
+          "title": "Exercise 5: 🥾 Hiking Squad (3 members)",
+          "instructions": "Complete the following group chat with the correct forms of the verbs in brackets. The first one has been done as an example. (12 marks)",
+          "segments": [
+            "Tiffany: Guys, are we still going to Dragon's Back tomorrow? If we leave home after ten, we e.g. won't reach (not reach) the top before lunch.\n\nKa Ho: Let's meet at Shau Kei Wan MTR Station at 8:30, then. Bus 9 stops right at the start of the trail.\n\nPriya: OK! But my weather app says it'll be 34°C tomorrow. What ",
+            {
+              "prompt": "(we / do)",
+              "answer": "will we do",
+              "distractors": [
+                "are we do",
+                "will we doing",
+                "would we did"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will we do'. Priya asks about a real future possibility tomorrow, so this Type 1 question uses will + subject + base verb."
+            },
+            " if the Observatory issues the Very Hot Weather Warning?\n\nTiffany: We'll just bring extra water and walk slowly. If you don't drink enough water on a hot day, your body ",
+            {
+              "prompt": "(lose)",
+              "answer": "loses",
+              "distractors": [
+                "lose",
+                "losing",
+                "will lost"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'loses'. Tiffany describes a general pattern (Type 0), and the singular subject 'your body' takes a present-simple verb ending in -s."
+            },
+            " water fast and you start to feel dizzy. That's basic science.\n\nKa Ho: True, but my backpack is tiny. If it ",
+            {
+              "prompt": "(be)",
+              "answer": "were",
+              "distractors": [
+                "been",
+                "being",
+                "will being"
+              ],
+              "alternatives": [
+                "was"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'were'. Ka Ho imagines his tiny backpack being bigger, so this Type 2 if-clause uses a past form; 'were' is preferred for unreal situations."
+            },
+            " bigger, I would bring three bottles.\n\nPriya: I'll carry one for you. Oh, and I need to bring my insect spray. Mosquitoes always ",
+            {
+              "prompt": "(bite)",
+              "answer": "bite",
+              "distractors": [
+                "biting",
+                "will biting",
+                "would bit"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'bite'. 'Always' and 'every single hike' show a repeated event (Type 0), so the plural subject 'mosquitoes' takes the present simple without -s."
+            },
+            " me if I ",
+            {
+              "prompt": "(not wear)",
+              "answer": "do not wear",
+              "distractors": [
+                "am not wear",
+                "not wearing",
+                "will not wearing"
+              ],
+              "alternatives": [
+                "don't wear"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'do not wear'. This is a repeated situation on every hike (Type 0), so the if-clause uses the present simple negative: I do not + base verb."
+            },
+            " any. It happens on every single hike!\n\nTiffany: I'll bring some for everyone. Also, Ka Ho, please don't throw your leftover snacks into the bushes like last time. If people ",
+            {
+              "prompt": "(feed)",
+              "answer": "feed",
+              "distractors": [
+                "feeding",
+                "will feeding",
+                "would fed"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'feed'. Tiffany states a general pattern of animal behaviour (Type 0), so the if-clause uses the present simple."
+            },
+            " wild boars, the animals learn to come close to humans. That's why feeding them is against the law now.\n\nKa Ho: OK, OK! Honestly, if I ",
+            {
+              "prompt": "(see)",
+              "answer": "saw",
+              "distractors": [
+                "seeing",
+                "will seeing",
+                "would saw"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'saw'. 'I'd' means 'I would' here: Ka Ho imagines meeting a wild boar, so this Type 2 if-clause uses the past simple."
+            },
+            " a wild boar on the trail, I'd probably scream and run away! 😱\n\nPriya: Don't run! I read the advice from the AFCD. If you ",
+            {
+              "prompt": "(stay)",
+              "answer": "stay",
+              "distractors": [
+                "staying",
+                "will staying",
+                "would stayed"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'stay'. Priya describes a real possibility tomorrow, so the Type 1 if-clause uses the present simple."
+            },
+            " calm and walk away slowly tomorrow, the boar ",
+            {
+              "prompt": "(not bother)",
+              "answer": "will not bother",
+              "distractors": [
+                "not bothering",
+                "will not bothering",
+                "would not bothered"
+              ],
+              "alternatives": [
+                "won't bother"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will not bother'. Priya describes a possible future result tomorrow, so the Type 1 main clause uses will not + base verb."
+            },
+            " you.\n\nTiffany: Good to know. After the hike, let's go for a swim at Big Wave Bay! If we ",
+            {
+              "prompt": "(finish)",
+              "answer": "finish",
+              "distractors": [
+                "finishing",
+                "will finishing",
+                "would finished"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'finish'. This Type 1 sentence describes a real possibility, so the if-clause uses the present simple before 'we'll have'."
+            },
+            " the trail by one o'clock, we'll have the whole afternoon at the beach.\n\nKa Ho: Great idea! To be honest, if Hong Kong ",
+            {
+              "prompt": "(not have)",
+              "answer": "did not have",
+              "distractors": [
+                "was not have",
+                "not having",
+                "will not having"
+              ],
+              "alternatives": [
+                "didn't have"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'did not have'. Hong Kong really has many hiking trails, so Ka Ho imagines the opposite: this Type 2 if-clause uses the past simple negative."
+            },
+            " so many beautiful hiking trails, I would spend every weekend playing video games at home.\n\nPriya: Haha, same here. Tiffany, if you could hike anywhere in the world, where ",
+            {
+              "prompt": "(you / go)",
+              "answer": "would you go",
+              "distractors": [
+                "are you go",
+                "would you going",
+                "will you went"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'would you go'. 'If you could hike anywhere' is imaginary, so this Type 2 question uses would + subject + base verb."
+            },
+            "?\n\nTiffany: Mount Fuji, for sure! But first, Dragon's Back. And if anyone is late tomorrow, they're buying everyone bubble tea! 🧋"
+          ]
         }
       ]
     }
