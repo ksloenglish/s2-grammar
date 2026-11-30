@@ -239,6 +239,22 @@ function semanticExercise2(P) {
     ok(!/will get|will become|will not worry/i.test(fixture.blanks.map(b => b.explanation).join(' ')), 'Key-focused feedback never calls a grammatical modal reading wrong');
   });
 }
+function semanticExercise3(P) {
+  suite(P + 'Reviewed future questions, belief, negative be and if-clause guards', () => {
+    eq(fixture.blanks.map(b => b.answer), ['will I get', 'think', 'spend', 'had', 'earns', 'would not mind', 'wait', 'will not be', 'happens', 'sweep', 'would you sell', 'would open'], 'All teacher keys retained');
+    eq(fixture.blanks[0].distractors, ['am I get', 'will I getting', 'would I got'], 'Question 1 preserves capital I and complete phrase');
+    eq(fixture.blanks[0].ruletags, [[15], [8], [11]], 'Question 1 uses only permitted formation errors');
+    eq(fixture.blanks[7].distractors, ['not been', 'will not being', 'would not being'], 'Negative be uses participle-only and modal + ing errors');
+    eq(fixture.blanks[7].ruletags, [[6], [8], [9]], 'Negative be tags distinguish participle from past form');
+    eq(fixture.blanks[9].distractors, ['sweeping', 'will sweeping', 'would swept'], 'Traditional belief does not mark grammatical will sweep wrong');
+    eq(fixture.blanks[10].distractors, ['are you sell', 'would you selling', 'will you sold'], 'Type 2 question retains subject and lexical verb');
+    [2, 3, 6].forEach(i => ok(fixture.blanks[i].distractors.some(d => /^(will|would) /.test(d)), 'Every Exercise 3 if-clause blank has a will/would choice'));
+    for (const [i, bad] of [[0, 'I get'], [0, 'do I get'], [2, 'will spend'], [3, 'would have'], [4, 'will earn'], [5, 'will not mind'], [6, 'will wait'], [7, 'would not be'], [8, 'will happen'], [9, 'will sweep'], [10, 'you sell'], [11, 'will open']])
+      ok(!fixture.blanks[i].distractors.includes(bad), 'Do not label a grammatical alternative wrong at blank ' + (i + 1));
+    eq(fixture.blanks[5].alternatives, ["wouldn't mind"], 'Supplied contraction accepted but hidden');
+    eq(fixture.blanks[7].alternatives, ["won't be"], 'Supplied negative be contraction accepted but hidden');
+  });
+}
 const CONFIGS = [
   { n: 1, fixtureFile: 'conditionals-exercise-1.json', example: /e\.g\. hoists \(hoist\)/g,
     speakers: Array.from({ length: 13 }, (_, i) => i % 2 ? 'Jason' : 'Kelly'),
@@ -248,7 +264,14 @@ const CONFIGS = [
     speakers: ['Mr Chan', 'Hoi Yan', 'Marcus', 'Mr Chan', 'Hoi Yan', 'Marcus', 'Mr Chan', 'Hoi Yan', 'Mr Chan', 'Marcus', 'Mr Chan', 'Marcus', 'Hoi Yan', 'Mr Chan'],
     complete: ['But what would happen if I dropped the baton in the final?', 'Mr Chan, will we still have Sports Day if it rains heavily that day?'],
     duplicate: /\b(we\s+we|what\s+what|not\s+not|still\s+still)\b/i,
-    hidden: [[0, 'was'], [1, "don't try"], [9, "didn't have"], [10, "wouldn't worry"]], lifecycle: [6, 0], semantic: semanticExercise2 }
+    hidden: [[0, 'was'], [1, "don't try"], [9, "didn't have"], [10, "wouldn't worry"]], lifecycle: [6, 0], semantic: semanticExercise2 },
+  { n: 3, fixtureFile: 'conditionals-exercise-3.json', example: /e\.g\. is \(be\)/g,
+    speakers: ['Grandma', 'Ryan', 'Grandma', 'Ryan', 'Chloe', 'Ryan', 'Chloe', 'Ryan', 'Grandma', 'Ryan', 'Grandma', 'Chloe', 'Grandma', 'Ryan', 'Grandma'],
+    complete: ['How much lai see will I get if I visit all our relatives this year?',
+      'Grandma, what happens to peach blossoms if they don\'t get enough water?',
+      'Grandma, if you had your own stall here, what would you sell?'],
+    duplicate: /\b(I\s+I|you\s+you|what\s+what|not\s+not)\b/i,
+    hidden: [[5, "wouldn't mind"], [7, "won't be"]], lifecycle: [7, 1], semantic: semanticExercise3 }
 ];
 function loadFixture(config) {
   const fixturePath = path.join(repo, 'scripts/fixtures', config.fixtureFile);
@@ -260,7 +283,7 @@ function runProduction() {
     const loaded = CONFIGS.map(config => ({ config, ...loadFixture(config) }));
     const seen = new Set();
     const c = makeDOM({ narrow: false });
-    eq(c.w.__TEST_DATA[TERM][TOPIC].exercises.map(e => e.id), loaded.map(l => l.data.id), 'Production inventory: both stable Conditional exercises in order');
+    eq(c.w.__TEST_DATA[TERM][TOPIC].exercises.map(e => e.id), loaded.map(l => l.data.id), 'Production inventory: all stable Conditional exercises in order');
     for (let run = 0; run < 16; run++) {
       c.start();
       const match = loaded.find(l => l.data.title === c.el('#passage-title').textContent);
@@ -273,7 +296,7 @@ function runProduction() {
       }
       c.home('#passage-quit');
     }
-    eq([...seen].sort(), loaded.map(l => l.data.id).sort(), 'Random Start reaches both exercises');
+    eq([...seen].sort(), loaded.map(l => l.data.id).sort(), 'Random Start reaches every Conditional exercise');
     c.close();
   });
 }

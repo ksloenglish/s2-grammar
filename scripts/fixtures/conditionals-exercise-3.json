@@ -1,0 +1,362 @@
+{
+  "id": "conditionals-p-003",
+  "title": "Exercise 3: Lunar New Year Fair",
+  "instructions": "Complete the following conversation with the correct forms of the verbs in brackets. The first one has been done as an example. (12 marks)",
+  "marks": 12,
+  "example": "Grandma: Hurry up, you two! If you come to the Lunar New Year Fair after eight o'clock, it e.g. is (be) always packed with people.",
+  "chatTurns": 15,
+  "speakers": [
+    "Grandma",
+    "Ryan",
+    "Grandma",
+    "Ryan",
+    "Chloe",
+    "Ryan",
+    "Chloe",
+    "Ryan",
+    "Grandma",
+    "Ryan",
+    "Grandma",
+    "Chloe",
+    "Grandma",
+    "Ryan",
+    "Grandma"
+  ],
+  "skeleton_sha256": "2d0c29d1c06298fee25479bd4d1e95e2dc9020d87323ac847f396e3b6b49b657",
+  "rules": [
+    {
+      "rule": 1,
+      "form": "will + v(basic)"
+    },
+    {
+      "rule": 2,
+      "form": "would + v(basic)"
+    },
+    {
+      "rule": 3,
+      "form": "v(basic) without the third person singular -s when -s is needed"
+    },
+    {
+      "rule": 4,
+      "form": "v(present simple)"
+    },
+    {
+      "rule": 5,
+      "form": "v(past simple)"
+    },
+    {
+      "rule": 6,
+      "form": "v(PP)"
+    },
+    {
+      "rule": 7,
+      "form": "v-ing without the verb to be"
+    },
+    {
+      "rule": 8,
+      "form": "will + v-ing"
+    },
+    {
+      "rule": 9,
+      "form": "would + v-ing"
+    },
+    {
+      "rule": 10,
+      "form": "will + v(past simple)"
+    },
+    {
+      "rule": 11,
+      "form": "would + v(past simple)"
+    },
+    {
+      "rule": 12,
+      "form": "Use do/does/did not instead of am/is/are/was/were not, or vice versa"
+    },
+    {
+      "rule": 13,
+      "form": "For a main-verb negative, use am/is/are/was/were + not instead of do/does/did not"
+    },
+    {
+      "rule": 14,
+      "form": "For a will/would question, omit the starting modal and retain subject + base verb"
+    },
+    {
+      "rule": 15,
+      "form": "For a will/would question, replace the modal with subject-appropriate am/is/are/was/were and retain the base verb"
+    },
+    {
+      "rule": 16,
+      "form": "In every if-clause, include at least one distractor beginning with will/would. Prefer will/would + base verb when it is definitely wrong in the full context; where it is defensible (willingness, refusal, politeness or another modal reading), use a definitely wrong will/would + v-ing or will/would + past form instead. Preserve negative cues"
+    }
+  ],
+  "blanks": [
+    {
+      "prompt": "(I / get)",
+      "answer": "will I get",
+      "distractors": [
+        "am I get",
+        "will I getting",
+        "would I got"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'will I get'. Ryan asks about a real future possibility, so this Type 1 question uses will + subject + base verb.",
+      "ruletags": [
+        [
+          15
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(think)",
+      "answer": "think",
+      "distractors": [
+        "thinking",
+        "will thinking",
+        "would thought"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'think'. Grandma describes a general social custom, so this Type 0 sentence uses the present simple in both clauses.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(spend)",
+      "answer": "spend",
+      "distractors": [
+        "spending",
+        "will spending",
+        "would spent"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'spend'. This Type 1 sentence describes a real possibility, so the if-clause uses the present simple before the result 'you won't have'.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(have)",
+      "answer": "had",
+      "distractors": [
+        "having",
+        "will having",
+        "would had"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'had'. Ryan imagines having enough money for both purchases, so this Type 2 sentence uses if + past simple with would + base verb.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(earn)",
+      "answer": "earns",
+      "distractors": [
+        "earn",
+        "earning",
+        "will earned"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'earns'. 'That's how banks work' signals a general fact (Type 0), and the singular subject 'it' takes a present-simple verb ending in -s.",
+      "ruletags": [
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "prompt": "(not mind)",
+      "answer": "would not mind",
+      "distractors": [
+        "would not minded",
+        "not minding",
+        "will not minding"
+      ],
+      "alternatives": [
+        "wouldn't mind"
+      ],
+      "explanation": "Use 'would not mind'. 'If banks paid more' imagines a different situation, so the Type 2 result uses would not + base verb.",
+      "ruletags": [
+        [
+          11
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "prompt": "(wait)",
+      "answer": "wait",
+      "distractors": [
+        "waiting",
+        "will waiting",
+        "would waited"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'wait'. Grandma is considering a real possibility, so this Type 1 if-clause uses the present simple.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(not be)",
+      "answer": "will not be",
+      "distractors": [
+        "not been",
+        "will not being",
+        "would not being"
+      ],
+      "alternatives": [
+        "won't be"
+      ],
+      "explanation": "Use 'will not be'. This is the future result of waiting until midnight, so the Type 1 main clause uses will not + base verb.",
+      "ruletags": [
+        [
+          6
+        ],
+        [
+          8
+        ],
+        [
+          9
+        ]
+      ]
+    },
+    {
+      "prompt": "(happen)",
+      "answer": "happens",
+      "distractors": [
+        "happen",
+        "happening",
+        "will happened"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'happens'. Ryan asks about a general fact (Type 0); 'what' is the singular subject, so use the present simple with -s.",
+      "ruletags": [
+        [
+          3
+        ],
+        [
+          7
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "prompt": "(sweep)",
+      "answer": "sweep",
+      "distractors": [
+        "sweeping",
+        "will sweeping",
+        "would swept"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'sweep'. Grandma states a traditional belief as a general rule, so this Type 0 sentence uses the present simple in both clauses.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          11
+        ]
+      ]
+    },
+    {
+      "prompt": "(you / sell)",
+      "answer": "would you sell",
+      "distractors": [
+        "are you sell",
+        "would you selling",
+        "will you sold"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'would you sell'. 'If you had your own stall' is imaginary, so this Type 2 question uses would + subject + base verb.",
+      "ruletags": [
+        [
+          15
+        ],
+        [
+          9
+        ],
+        [
+          10
+        ]
+      ]
+    },
+    {
+      "prompt": "(open)",
+      "answer": "would open",
+      "distractors": [
+        "opening",
+        "would opened",
+        "will opening"
+      ],
+      "alternatives": [],
+      "explanation": "Use 'would open'. 'If I were twenty years younger' is unreal, so the Type 2 result uses would + base verb.",
+      "ruletags": [
+        [
+          7
+        ],
+        [
+          11
+        ],
+        [
+          8
+        ]
+      ]
+    }
+  ]
+}

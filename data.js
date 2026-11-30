@@ -1186,6 +1186,186 @@ const GRAMMAR_DATA = {
             },
             " your best and cheer loudly for your teammates, I'll be proud of Yellow House no matter what."
           ]
+        },
+        {
+          "id": "conditionals-p-003",
+          "title": "Exercise 3: Lunar New Year Fair",
+          "instructions": "Complete the following conversation with the correct forms of the verbs in brackets. The first one has been done as an example. (12 marks)",
+          "segments": [
+            "Grandma: Hurry up, you two! If you come to the Lunar New Year Fair after eight o'clock, it e.g. is (be) always packed with people.\n\nRyan: Coming, Grandma! I'm so excited about tomorrow. How much lai see ",
+            {
+              "prompt": "(I / get)",
+              "answer": "will I get",
+              "distractors": [
+                "am I get",
+                "will I getting",
+                "would I got"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will I get'. Ryan asks about a real future possibility, so this Type 1 question uses will + subject + base verb."
+            },
+            " if I visit all our relatives this year?\n\nGrandma: Ryan! That's not a polite question. If children talk about the money inside their red packets, elders usually ",
+            {
+              "prompt": "(think)",
+              "answer": "think",
+              "distractors": [
+                "thinking",
+                "will thinking",
+                "would thought"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'think'. Grandma describes a general social custom, so this Type 0 sentence uses the present simple in both clauses."
+            },
+            " it's rude.\n\nRyan: Sorry, Grandma. I just want to buy lots of toys.\n\nChloe: Be careful. If you ",
+            {
+              "prompt": "(spend)",
+              "answer": "spend",
+              "distractors": [
+                "spending",
+                "will spending",
+                "would spent"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'spend'. This Type 1 sentence describes a real possibility, so the if-clause uses the present simple before the result 'you won't have'."
+            },
+            " it all on toys, you won't have enough for the Lego set you want in the summer.\n\nRyan: But if I ",
+            {
+              "prompt": "(have)",
+              "answer": "had",
+              "distractors": [
+                "having",
+                "will having",
+                "would had"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'had'. Ryan imagines having enough money for both purchases, so this Type 2 sentence uses if + past simple with would + base verb."
+            },
+            " enough money for both, I would buy the toys right now!\n\nChloe: That's why you should put some in the bank. If you put money in a savings account, it ",
+            {
+              "prompt": "(earn)",
+              "answer": "earns",
+              "distractors": [
+                "earn",
+                "earning",
+                "will earned"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'earns'. 'That's how banks work' signals a general fact (Type 0), and the singular subject 'it' takes a present-simple verb ending in -s."
+            },
+            " interest. That's how banks work.\n\nRyan: Hardly any interest! If banks paid more, I ",
+            {
+              "prompt": "(not mind)",
+              "answer": "would not mind",
+              "distractors": [
+                "would not minded",
+                "not minding",
+                "will not minding"
+              ],
+              "alternatives": [
+                "wouldn't mind"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'would not mind'. 'If banks paid more' imagines a different situation, so the Type 2 result uses would not + base verb."
+            },
+            " saving every dollar.\n\nGrandma: Enough about money! Let's choose a peach blossom for the living room. Prices drop late on New Year's Eve, but if we ",
+            {
+              "prompt": "(wait)",
+              "answer": "wait",
+              "distractors": [
+                "waiting",
+                "will waiting",
+                "would waited"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'wait'. Grandma is considering a real possibility, so this Type 1 if-clause uses the present simple."
+            },
+            " until midnight, the best ones ",
+            {
+              "prompt": "(not be)",
+              "answer": "will not be",
+              "distractors": [
+                "not been",
+                "will not being",
+                "would not being"
+              ],
+              "alternatives": [
+                "won't be"
+              ],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'will not be'. This is the future result of waiting until midnight, so the Type 1 main clause uses will not + base verb."
+            },
+            " there any more.\n\nRyan: Grandma, what ",
+            {
+              "prompt": "(happen)",
+              "answer": "happens",
+              "distractors": [
+                "happen",
+                "happening",
+                "will happened"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'happens'. Ryan asks about a general fact (Type 0); 'what' is the singular subject, so use the present simple with -s."
+            },
+            " to peach blossoms if they don't get enough water?\n\nGrandma: Their flowers fall off very quickly. So if we buy one, you're in charge of watering it! Oh, and remember: no cleaning on the first day of the new year. If you sweep the floor that day, you ",
+            {
+              "prompt": "(sweep)",
+              "answer": "sweep",
+              "distractors": [
+                "sweeping",
+                "will sweeping",
+                "would swept"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'sweep'. Grandma states a traditional belief as a general rule, so this Type 0 sentence uses the present simple in both clauses."
+            },
+            " away your good luck. That's what people of my generation believe.\n\nChloe: I'll remember that. Grandma, if you had your own stall here, what ",
+            {
+              "prompt": "(you / sell)",
+              "answer": "would you sell",
+              "distractors": [
+                "are you sell",
+                "would you selling",
+                "will you sold"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'would you sell'. 'If you had your own stall' is imaginary, so this Type 2 question uses would + subject + base verb."
+            },
+            "?\n\nGrandma: Hmm… If I were twenty years younger, I ",
+            {
+              "prompt": "(open)",
+              "answer": "would open",
+              "distractors": [
+                "opening",
+                "would opened",
+                "will opening"
+              ],
+              "alternatives": [],
+              "displayAlternatives": [],
+              "showPrompt": true,
+              "explanation": "Use 'would open'. 'If I were twenty years younger' is unreal, so the Type 2 result uses would + base verb."
+            },
+            " a stall selling my homemade turnip cakes!\n\nRyan: Everyone would queue for them! They're the best in Hong Kong!\n\nGrandma: Haha, thank you! If you two help me carry the flowers home, I'll make some for you tonight."
+          ]
         }
       ]
     }

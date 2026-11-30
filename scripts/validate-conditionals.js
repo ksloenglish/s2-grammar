@@ -14,7 +14,7 @@ const topic = data['First Term'].conditionals;
 assert.equal(topic.label, 'Conditional Sentences (Types 0, 1 and 2)');
 assert.equal(topic.type, 'passage'); assert.equal(topic.blankType, 'select');
 assert.ok(termKeys['First Term'].includes('conditionals'));
-assert.deepEqual(topic.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002'], 'Stable Conditional inventory and order');
+assert.deepEqual(topic.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002', 'conditionals-p-003'], 'Stable Conditional inventory and order');
 
 // Mechanical formation config per exercise: [base, present, past, participle, ing] for each blank.
 // `question` maps a blank index to the fixed words after the modal and the subject-appropriate be.
@@ -82,6 +82,41 @@ const CONFIGS = [
     skeletonIncludes: ['But what (4) __________ (happen) if I dropped the baton in the final?',
       'Mr Chan, (7) __________ (we / still have) Sports Day if it rains heavily that day?'],
     exact: { 0: ['been', 'being', 'would be'], 9: ['was not have', 'not having', 'would not have'] }
+  },
+  {
+    fixture: 'conditionals-exercise-3.json',
+    forms: [
+      ['get', 'get', 'got', 'got', 'getting'],
+      ['think', 'think', 'thought', 'thought', 'thinking'],
+      ['spend', 'spend', 'spent', 'spent', 'spending'],
+      ['have', 'have', 'had', 'had', 'having'],
+      ['earn', 'earns', 'earned', 'earned', 'earning'],
+      ['mind', 'do not mind', 'did not mind', 'minded', 'minding'],
+      ['wait', 'wait', 'waited', 'waited', 'waiting'],
+      ['be', 'are not', 'were not', 'been', 'being'],
+      ['happen', 'happens', 'happened', 'happened', 'happening'],
+      ['sweep', 'sweep', 'swept', 'swept', 'sweeping'],
+      ['sell', 'sell', 'sold', 'sold', 'selling'],
+      ['open', 'open', 'opened', 'opened', 'opening']
+    ],
+    negative: [5, 7], rule3: [4, 8],
+    question: { 0: { subject: verb => `I ${verb}`, be: 'am' }, 10: { subject: verb => `you ${verb}`, be: 'are' } },
+    swaps: {}, ifClauses: [2, 3, 6],
+    alternatives: { 5: ["wouldn't mind"], 7: ["won't be"] },
+    example: /e\.g\. is \(be\)/g,
+    // Do not label grammatical predictive, willingness or declarative-question readings wrong.
+    excluded: { 0: ['I get', 'do I get', 'would I get'], 1: ['will think', 'would think'],
+      2: ['will spend', 'would spend'], 3: ['would have'], 4: ['will earn'],
+      5: ['will not mind'], 6: ['will wait', 'would wait'], 7: ['are not', 'would not be'],
+      8: ['will happen', 'would happen'], 9: ['will sweep', 'would sweep'],
+      10: ['you sell', 'will you sell'], 11: ['will open'] },
+    skeletonIncludes: ['How much lai see (1) __________ (I / get) if I visit all our relatives this year?',
+      'Grandma, what (9) __________ (happen) to peach blossoms if they don\'t get enough water?',
+      'Grandma, if you had your own stall here, what (11) __________ (you / sell)?'],
+    exact: { 0: ['am I get', 'will I getting', 'would I got'],
+      7: ['not been', 'will not being', 'would not being'],
+      9: ['sweeping', 'will sweeping', 'would swept'],
+      10: ['are you sell', 'would you selling', 'will you sold'] }
   }
 ];
 

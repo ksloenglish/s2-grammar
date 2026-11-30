@@ -1069,6 +1069,16 @@ body {
   background: #FCE7F3;
 }
 
+.speaker-grandma {
+  color: #047857;
+  background: #D1FAE5;
+}
+
+.speaker-ryan {
+  color: #1D4ED8;
+  background: #DBEAFE;
+}
+
 .report-meta {
   display: grid;
   gap: 5px;

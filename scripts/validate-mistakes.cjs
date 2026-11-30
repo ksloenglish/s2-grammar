@@ -629,7 +629,7 @@ test('Adding Conditional Exercise 2 keeps every saved reference and records the 
     }
   }
   assert.deepEqual(before['First Term'].conditionals.exercises.map(e => e.id), ['conditionals-p-001']);
-  assert.deepEqual(production['First Term'].conditionals.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002']);
+  assert.deepEqual(production['First Term'].conditionals.exercises.slice(0, 2).map(e => e.id), ['conditionals-p-001', 'conditionals-p-002'], 'Historical Exercise 2 addition remains the unchanged first pair');
   const next = restore(production, snapshot(old));
   assert.deepEqual(next.list(), old.list(), 'Every saved reference survives, including Conditional Exercise 1');
   for (const record of next.list()) assert.ok(next.api.resolve(record), 'Saved reference still resolves: ' + record.id);
@@ -665,6 +665,32 @@ test('Restoring two teacher-approved Exercise 2 options invalidates only Conditi
   assert.equal(next.api.resolve(saved).item.id, item.id, 'New Exercise 2 revision resolves for whole-passage practice');
   next.api.record('First Term', 'conditionals', item, 12, 12);
   assert.deepEqual(next.list(), expected, 'Full marks remove only Exercise 2');
+});
+test('Adding Conditional Exercise 3 keeps every previous-release item and saved reference unchanged', () => {
+  const before = load(execFileSync('git', ['show', 'fe7286d453d91ccec5bdb13b1b93d00d9e852253:data.js'], { cwd: root, encoding: 'utf8' }));
+  const old = harness(before);
+  for (const [term, topics] of Object.entries(before)) for (const [topicKey, topic] of Object.entries(topics)) {
+    for (const item of topic.exercises || topic.questions || []) {
+      const max = topic.type === 'passage' ? item.segments.filter(b => typeof b === 'object').length : topic.type === 'builder' ? 3 : item.timeCorrect?.length ? 3 : 2;
+      old.api.record(term, topicKey, item, 0, max);
+      const current = (production[term][topicKey].exercises || production[term][topicKey].questions).find(x => x.id === item.id);
+      assert.deepEqual(current, item, 'Every previous item is unchanged: ' + item.id);
+    }
+    const { exercises: oldExercises, questions: oldQuestions, ...oldSettings } = topic;
+    const { exercises: currentExercises, questions: currentQuestions, ...currentSettings } = production[term][topicKey];
+    assert.deepEqual(currentSettings, oldSettings, 'Shared topic instructions/settings unchanged: ' + topicKey);
+  }
+  assert.deepEqual(production['First Term'].conditionals.exercises.map(e => e.id), ['conditionals-p-001', 'conditionals-p-002', 'conditionals-p-003']);
+  const next = restore(production, snapshot(old));
+  assert.deepEqual(next.list(), old.list(), 'Every saved reference survives, including both earlier Conditional exercises');
+  for (const record of next.list()) assert.ok(next.api.resolve(record), 'Saved reference still resolves: ' + record.id);
+  const item = production['First Term'].conditionals.exercises[2];
+  next.api.record('First Term', 'conditionals', item, 11, 12);
+  const saved = next.list().find(record => record.id === item.id);
+  assert.deepEqual([saved.type, saved.earned, saved.max], ['passage', 11, 12]);
+  assert.equal(next.api.resolve(saved).item.id, item.id, 'Exercise 3 resolves for whole-passage practice');
+  next.api.record('First Term', 'conditionals', item, 12, 12);
+  assert.deepEqual(next.list(), old.list(), 'Full marks remove only Exercise 3');
 });
 let passed = 0;
 const start = Date.now();
