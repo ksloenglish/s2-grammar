@@ -45,6 +45,8 @@
 #screen-revision .r-table { table-layout:fixed; border-collapse:collapse; width:100%; font-size:.92rem; line-height:1.5; margin:17px 0; }
 #screen-revision .r-table th, #screen-revision .r-table td { text-align:start; vertical-align:top; padding:8px 10px; border:1px solid var(--arc-line); }
 #screen-revision .r-table th { background:var(--arc-soft); color:var(--arc-ink); font-weight:750; }
+#screen-revision .r-table-caption { caption-side:top; text-align:start; padding:0 0 8px; color:var(--arc-purple); font-weight:800; font-size:1rem; line-height:1.5; overflow-wrap:anywhere; }
+#screen-revision .r-table-captioned :is(th,td) { white-space:pre-line; }
 #screen-revision .r-examples { margin-top:18px; }
 #screen-revision .r-examples h3 { font-size:.81rem; letter-spacing:.025em; margin:0 0 8px; color:var(--arc-muted); }
 #screen-revision .r-example { border-left:3px solid var(--arc-purple); padding:5px 0 5px 13px; }

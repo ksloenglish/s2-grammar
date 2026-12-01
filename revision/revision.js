@@ -33,11 +33,18 @@
   }
   function usable(data, key) {
     const pair = p => p && typeof p.en === 'string' && typeof p.zh === 'string';
+    const tablePair = p => pair(p) && p.en.trim().length > 0 && p.zh.trim().length > 0;
+    const validTable = (table, captionRequired = false) => table &&
+      (captionRequired || table.caption !== undefined ? tablePair(table.caption) : true) &&
+      Array.isArray(table.headers) && table.headers.length === 2 && table.headers.every(tablePair) &&
+      Array.isArray(table.rows) && table.rows.length >= 2 && table.rows.length <= 4 &&
+      table.rows.every(row => Array.isArray(row) && row.length === 2 && row.every(tablePair));
     const p = data?.pattern;
     const validPattern = !p || (pair(p.formula) && pair(p.note) && Array.isArray(p.example) && p.example.length === 3 && p.example.every(part => typeof part === 'string'));
     return data?.key === key && validPattern && pair(data.title) && Array.isArray(data.sections) && data.sections.length === 3 && data.sections.every(s =>
       pair(s.title) && pair(s.rule) && Array.isArray(s.examples) && s.examples.length && s.examples.every(x => typeof x.sentence === 'string' && pair(x.note)) &&
-      (!s.table || (s.table.headers?.length === 2 && s.table.headers.every(pair) && Array.isArray(s.table.rows) && s.table.rows.every(row => row.length === 2 && row.every(pair)))) &&
+      (s.table == null || validTable(s.table)) &&
+      (s.extraTables === undefined || (Array.isArray(s.extraTables) && s.extraTables.length <= 2 && s.extraTables.every(table => validTable(table, true)))) &&
       Array.isArray(s.questions) && s.questions.length === 10 && s.questions.every(q => typeof q.stem === 'string' && Array.isArray(q.choices) && q.choices.length === 3 && q.choices.every(x => typeof x === 'string') && new Set(q.choices).size === 3 && q.choices.includes(q.answer) && pair(q.why)));
   }
   async function open(context) {
@@ -85,7 +92,8 @@
   }
   function tableHTML(table) {
     if (!table) return '';
-    return `<table class="r-table"><caption class="r-sr">${t('Quick reference','重點對照')}</caption><thead><tr>${table.headers.map(h => `<th scope="col">${text(h)}</th>`).join('')}</tr></thead><tbody>${table.rows.map(row => `<tr>${row.map(cell => `<td>${text(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+    const captioned = table.caption !== undefined;
+    return `<table class="r-table${captioned ? ' r-table-captioned' : ''}"><caption class="${captioned ? 'r-table-caption' : 'r-sr'}">${captioned ? text(table.caption) : t('Quick reference','重點對照')}</caption><thead><tr>${table.headers.map(h => `<th scope="col">${text(h)}</th>`).join('')}</tr></thead><tbody>${table.rows.map(row => `<tr>${row.map(cell => `<td>${text(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
   }
   function patternHTML(pattern) {
     if (!pattern) return '';
@@ -96,7 +104,7 @@
   }
   function notes() {
     const s = section();
-    return `<article class="r-paper" aria-labelledby="r-section-title"><p class="r-kicker">${t('STEP','步驟')} ${pad(session.index + 1)} / ${pad(guide.sections.length)}</p><h2 id="r-section-title" tabindex="-1">${text(s.title)}</h2>${patternHTML(guide.pattern)}<p class="r-rule">${text(s.rule)}</p>${tableHTML(s.table)}<div class="r-examples"><h3>${t(s.examples.length === 1 ? 'Worked example' : 'Worked examples','例句解析')}</h3>${s.examples.map(x => `<div class="r-example"><p class="r-sentence" lang="en">${esc(x.sentence)}</p><p class="r-example-note">${text(x.note)}</p></div>`).join('')}</div></article>`;
+    return `<article class="r-paper" aria-labelledby="r-section-title"><p class="r-kicker">${t('STEP','步驟')} ${pad(session.index + 1)} / ${pad(guide.sections.length)}</p><h2 id="r-section-title" tabindex="-1">${text(s.title)}</h2>${patternHTML(guide.pattern)}<p class="r-rule">${text(s.rule)}</p>${[s.table, ...(s.extraTables || [])].map(tableHTML).join('')}<div class="r-examples"><h3>${t(s.examples.length === 1 ? 'Worked example' : 'Worked examples','例句解析')}</h3>${s.examples.map(x => `<div class="r-example"><p class="r-sentence" lang="en">${esc(x.sentence)}</p><p class="r-example-note">${text(x.note)}</p></div>`).join('')}</div></article>`;
   }
   function checkIntro() {
     const total = section().questions.length;

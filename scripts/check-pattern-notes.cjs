@@ -22,3 +22,25 @@ for (const [step, rows, words] of groups) {
 const conditionals = guide('conditionals');
 for (const [i, step] of conditionals.entries()) assert.match(step.title.en, new RegExp(`\\bType ${i}\\b`, 'i'));
 console.log(`${all.size} distinct reference verbs in their four pattern groups in both languages; conditional Types 0, 1 and 2 in order.`);
+
+// Verify the teacher's paired adjective/adverb spellings on the reading page, not in quiz feedback.
+const comparisons = guide('comparatives-superlatives');
+const forms = [
+  ['long','longer','longest'], ['hard','harder','hardest'], ['safe','safer','safest'], ['late','later','latest'],
+  ['happy','happier','happiest'], ['early','earlier','earliest'], ['big','bigger','biggest'], ['fat','fatter','fattest'],
+  ['good','better','best'], ['well','better','best'], ['bad','worse','worst'], ['badly','worse','worst'],
+  ['far','further / farther','furthest / farthest'],
+];
+for (const [step, degree] of [[0,1],[2,2]]) {
+  const s = comparisons[step];
+  for (const lang of ['en','zh']) {
+    const text = [s.table, ...s.extraTables].flatMap(t => t.rows.flatMap(row => row.map(c => c[lang]))).join('\n');
+    for (const f of forms) assert(text.includes(`${f[0]} → ${f[degree]}`), `Missing comparison form: ${f[0]} / ${lang}`);
+  }
+}
+for (const lang of ['en','zh']) {
+  const patterns = comparisons[2].extraTables[1].rows.map(row => row[1][lang]);
+  for (const re of [/one of the busiest streets/, /Of all the runners/, /among the runners/, /in her class/, /I have ever seen/])
+    assert(patterns.some(ex => re.test(ex)), `Missing superlative model ${re} in ${lang}`);
+}
+console.log('Comparative and superlative spelling, irregular alternatives and all four sentence patterns pass in both languages.');

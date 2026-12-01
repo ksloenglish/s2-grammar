@@ -11,8 +11,8 @@
         "zh": "比較兩個事物或動作"
       },
       "rule": {
-        "en": "Use a comparative to show a difference. If you name the other thing, use than. Add much or slightly to show how big the difference is.",
-        "zh": "比較有差異的兩者時，用比較級。如果說明與誰或甚麼比較，就用 than。可加 much 或 slightly 表示相差多少。"
+        "en": "A comparative shows a difference. Use than to name the other person or thing. Much means a big difference; slightly means a small one. Most one-syllable words and some two-syllable words, like happy and early, take -er.",
+        "zh": "比較級表示兩者的差異。用 than 引出比較對象。much 表示相差很大；slightly 表示只差一點。大多數單音節詞及部分雙音節詞（如 happy、early）加 -er。"
       },
       "examples": [
         {
@@ -31,55 +31,59 @@
         }
       ],
       "table": {
+        "caption": {
+          "en": "Spelling: how to add -er",
+          "zh": "拼法：怎樣加 -er"
+        },
         "headers": [
           {
-            "en": "Word pattern",
-            "zh": "字形類別"
+            "en": "Word ending",
+            "zh": "字尾"
           },
           {
-            "en": "Comparative examples",
-            "zh": "比較級例子"
+            "en": "Examples",
+            "zh": "例子"
           }
         ],
         "rows": [
           [
             {
-              "en": "Short adjectives: spelling changes",
-              "zh": "短形容詞：留意字尾變化"
+              "en": "Most one-syllable words: add -er.",
+              "zh": "大多數單音節詞：加 -er。"
             },
             {
-              "en": "nice → nicer; busy → busier; sad → sadder",
-              "zh": "nice → nicer；busy → busier；sad → sadder"
+              "en": "Adjective: long → longer\nAdverb: hard → harder",
+              "zh": "形容詞：long → longer\n副詞：hard → harder"
             }
           ],
           [
             {
-              "en": "Long adjectives and -ly adverbs",
-              "zh": "較長的形容詞及 -ly 副詞"
+              "en": "Already ends in -e? Add only -r.",
+              "zh": "字尾已有 -e：只加 -r。"
             },
             {
-              "en": "convenient → more convenient; easily → more easily",
-              "zh": "convenient → more convenient；easily → more easily"
+              "en": "Adjective: safe → safer\nAdverb: late → later",
+              "zh": "形容詞：safe → safer\n副詞：late → later"
             }
           ],
           [
             {
-              "en": "Short adverbs",
-              "zh": "短副詞"
+              "en": "Consonant + y: change y to i, then add -er (ending: -ier).",
+              "zh": "輔音字母＋y：把 y 改為 i，再加 -er（字尾變成 -ier）。"
             },
             {
-              "en": "fast → faster; hard → harder; early → earlier",
-              "zh": "fast → faster；hard → harder；early → earlier"
+              "en": "Adjective: happy → happier\nAdverb: early → earlier",
+              "zh": "形容詞：happy → happier\n副詞：early → earlier"
             }
           ],
           [
             {
-              "en": "Irregular forms",
-              "zh": "不規則變化"
+              "en": "One syllable ending in one short vowel + one consonant: double the last letter, then add -er. Do not double w, x or y.",
+              "zh": "單音節詞以一個短元音加一個輔音字母結尾：重複最後的字母，再加 -er。w、x、y 不重複。"
             },
             {
-              "en": "good/well → better; bad/badly → worse; far → farther/further",
-              "zh": "good／well → better；bad／badly → worse；距離的 far 可用 farther 或 further"
+              "en": "Adjectives: big → bigger; fat → fatter",
+              "zh": "形容詞：big → bigger；fat → fatter"
             }
           ]
         ]
@@ -214,6 +218,66 @@
             "en": "A lot strengthens the increased distance, so use farther; further would also be possible if offered.",
             "zh": "A lot 強調距離增加，所以用 farther；若選項提供 further，也可用來比較距離。"
           }
+        }
+      ],
+      "extraTables": [
+        {
+          "caption": {
+            "en": "Irregular forms and longer words",
+            "zh": "不規則變化及較長的詞"
+          },
+          "headers": [
+            {
+              "en": "Word type",
+              "zh": "詞的類別"
+            },
+            {
+              "en": "Comparative",
+              "zh": "比較級"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Good and well",
+                "zh": "形容詞 good 和副詞 well"
+              },
+              {
+                "en": "Adjective: good → better\nAdverb: well → better",
+                "zh": "形容詞：good → better\n副詞：well → better"
+              }
+            ],
+            [
+              {
+                "en": "Bad and badly",
+                "zh": "形容詞 bad 和副詞 badly"
+              },
+              {
+                "en": "Adjective: bad → worse\nAdverb: badly → worse",
+                "zh": "形容詞：bad → worse\n副詞：badly → worse"
+              }
+            ],
+            [
+              {
+                "en": "Far: either form can describe distance.",
+                "zh": "far：表示距離時，兩種形式都可以。"
+              },
+              {
+                "en": "Adjective or adverb: far → further / farther",
+                "zh": "形容詞或副詞：far → further / farther"
+              }
+            ],
+            [
+              {
+                "en": "Most longer adjectives and most -ly adverbs: use more.",
+                "zh": "大多數較長的形容詞及大多數以 -ly 結尾的副詞：用 more。"
+              },
+              {
+                "en": "Adjective: convenient → more convenient\nAdverb: easily → more easily",
+                "zh": "形容詞：convenient → more convenient\n副詞：easily → more easily"
+              }
+            ]
+          ]
         }
       ]
     },
@@ -435,75 +499,79 @@
         "zh": "找出最高或最低程度"
       },
       "rule": {
-        "en": "Compare one with the whole group: the fastest runner, but our fastest runner. Do not add the after our or my. With an adverb, both ran fastest and ran the fastest can be correct.",
-        "zh": "把一個和整組比較，用最高級：the fastest runner，但要說 our fastest runner。our 或 my 後不再加 the。副詞最高級有時可省略 the，例如 ran fastest。"
+        "en": "A superlative compares one with the whole group. Most one-syllable words and some two-syllable words take -est. Say the fastest runner or our fastest runner: do not add the after our. With an adverb, both ran fastest and ran the fastest can work.",
+        "zh": "最高級用來把一個人或事物與整組比較。大多數單音節詞及部分雙音節詞加 -est。可說 the fastest runner 或 our fastest runner；our 後不加 the。副詞最高級前有時可省略 the：ran fastest 和 ran the fastest 都可以。"
       },
       "examples": [
         {
-          "sentence": "Of the four teams, ours answered the questions the most accurately.",
+          "sentence": "It was one of the longest races I have ever run.",
           "note": {
-            "en": "Most accurately ranks how all four teams answered; the is optional with this superlative adverb.",
-            "zh": "Most accurately 比較全部四隊答題的準確程度；這裏副詞最高級前的 the 可以省略。"
+            "en": "Use races, not race, because it is one of several. Have ever run compares it with all my races up to now.",
+            "zh": "有好幾場比賽，所以 one of 後用複數 races。have ever run 表示與我至今跑過的所有比賽相比。"
           }
         },
         {
-          "sentence": "This is our best performance so far.",
+          "sentence": "Of the three teams, ours used the fewest cups and wasted the least water.",
           "note": {
-            "en": "So far compares all our performances up to now, and our already fills the place before best.",
-            "zh": "So far 表示與截至目前的所有表現比較，而 best 前已有 our，不再加 the。"
+            "en": "Use the fewest for things you can count (cups) and the least for an amount you cannot count (water).",
+            "zh": "可數的 cups（杯子）用 the fewest；不可數的 water（水）用 the least。"
           }
         }
       ],
       "table": {
+        "caption": {
+          "en": "Spelling: how to add -est",
+          "zh": "拼法：怎樣加 -est"
+        },
         "headers": [
           {
-            "en": "Word pattern",
-            "zh": "字形類別"
+            "en": "Word ending",
+            "zh": "字尾"
           },
           {
-            "en": "Superlative forms",
-            "zh": "最高級形式"
+            "en": "Examples",
+            "zh": "例子"
           }
         ],
         "rows": [
           [
             {
-              "en": "Short words: -est and spelling changes",
-              "zh": "短字：加 -est 及字尾變化"
+              "en": "Most one-syllable words: add -est.",
+              "zh": "大多數單音節詞：加 -est。"
             },
             {
-              "en": "fast → fastest; nice → nicest; busy → busiest; sad → saddest",
-              "zh": "fast → fastest；nice → nicest；busy → busiest；sad → saddest"
+              "en": "Adjective: long → longest\nAdverb: hard → hardest",
+              "zh": "形容詞：long → longest\n副詞：hard → hardest"
             }
           ],
           [
             {
-              "en": "Long adjectives and -ly adverbs",
-              "zh": "較長的形容詞及 -ly 副詞"
+              "en": "Already ends in -e? Add only -st.",
+              "zh": "字尾已有 -e：只加 -st。"
             },
             {
-              "en": "suitable → most suitable; reliably → most reliably",
-              "zh": "suitable → most suitable；reliably → most reliably"
+              "en": "Adjective: safe → safest\nAdverb: late → latest",
+              "zh": "形容詞：safe → safest\n副詞：late → latest"
             }
           ],
           [
             {
-              "en": "Irregular quality or performance",
-              "zh": "特質或表現的不規則變化"
+              "en": "Consonant + y: change y to i, then add -est (ending: -iest).",
+              "zh": "輔音字母＋y：把 y 改為 i，再加 -est（字尾變成 -iest）。"
             },
             {
-              "en": "good/well → best; bad/badly → worst",
-              "zh": "good／well → best；bad／badly → worst"
+              "en": "Adjective: happy → happiest\nAdverb: early → earliest",
+              "zh": "形容詞：happy → happiest\n副詞：early → earliest"
             }
           ],
           [
             {
-              "en": "Smallest number or amount",
-              "zh": "最少數目或分量"
+              "en": "One syllable ending in one short vowel + one consonant: double the last letter, then add -est. Do not double w, x or y.",
+              "zh": "單音節詞以一個短元音加一個輔音字母結尾：重複最後的字母，再加 -est。w、x、y 不重複。"
             },
             {
-              "en": "few → fewest: books; little → least: water",
-              "zh": "few → fewest：用於書本等可數事物；little → least：用於水等不可數的量"
+              "en": "Adjectives: big → biggest; fat → fattest",
+              "zh": "形容詞：big → biggest；fat → fattest"
             }
           ]
         ]
@@ -638,6 +706,124 @@
             "en": "Alone has the highest score rules out a tie and places Lea above everyone else, while the other sentences compare her only with Dan.",
             "zh": "Alone has the highest score 表示沒有其他人並列最高分，Lea 的分數高於全班其他人，而另外兩句只把她與 Dan 比較。"
           }
+        }
+      ],
+      "extraTables": [
+        {
+          "caption": {
+            "en": "Irregular forms and longer words",
+            "zh": "不規則變化及較長的詞"
+          },
+          "headers": [
+            {
+              "en": "Word type",
+              "zh": "詞的類別"
+            },
+            {
+              "en": "Superlative",
+              "zh": "最高級"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "Good and well",
+                "zh": "形容詞 good 和副詞 well"
+              },
+              {
+                "en": "Adjective: good → best\nAdverb: well → best",
+                "zh": "形容詞：good → best\n副詞：well → best"
+              }
+            ],
+            [
+              {
+                "en": "Bad and badly",
+                "zh": "形容詞 bad 和副詞 badly"
+              },
+              {
+                "en": "Adjective: bad → worst\nAdverb: badly → worst",
+                "zh": "形容詞：bad → worst\n副詞：badly → worst"
+              }
+            ],
+            [
+              {
+                "en": "Far: either form can describe distance.",
+                "zh": "far：表示距離時，兩種形式都可以。"
+              },
+              {
+                "en": "Adjective or adverb: far → furthest / farthest",
+                "zh": "形容詞或副詞：far → furthest / farthest"
+              }
+            ],
+            [
+              {
+                "en": "Most longer adjectives and most -ly adverbs: use most.",
+                "zh": "大多數較長的形容詞及大多數以 -ly 結尾的副詞：用 most。"
+              },
+              {
+                "en": "Adjective: suitable → most suitable\nAdverb: reliably → most reliably",
+                "zh": "形容詞：suitable → most suitable\n副詞：reliably → most reliably"
+              }
+            ]
+          ]
+        },
+        {
+          "caption": {
+            "en": "Four ways to use a superlative in a sentence",
+            "zh": "最高級的四種常見句式"
+          },
+          "headers": [
+            {
+              "en": "Pattern",
+              "zh": "句式"
+            },
+            {
+              "en": "Example",
+              "zh": "例句"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "one of + the + superlative + plural noun",
+                "zh": "one of + the + 最高級 + 複數名詞（其中之一）"
+              },
+              {
+                "en": "This is one of the busiest streets in our town.",
+                "zh": "This is one of the busiest streets in our town."
+              }
+            ],
+            [
+              {
+                "en": "of / among + plural noun: compare the members of a group",
+                "zh": "of 或 among + 複數名詞：比較同一組的成員"
+              },
+              {
+                "en": "Of all the runners, Jo is the fastest.\nJo is the fastest among the runners.",
+                "zh": "Of all the runners, Jo is the fastest.\nJo is the fastest among the runners."
+              }
+            ],
+            [
+              {
+                "en": "in + a place or group (often a singular noun)",
+                "zh": "in + 地方或組別（常用單數名詞）"
+              },
+              {
+                "en": "Lily studies the hardest in her class.",
+                "zh": "Lily studies the hardest in her class."
+              }
+            ],
+            [
+              {
+                "en": "the + superlative + noun + subject + has/have + ever + past participle (PP)",
+                "zh": "the + 最高級 + 名詞 + 主語 + has/have + ever + 過去分詞（PP）"
+              },
+              {
+                "en": "This is the best film I have ever seen.",
+                "zh": "This is the best film I have ever seen."
+              }
+            ]
+          ]
         }
       ]
     }

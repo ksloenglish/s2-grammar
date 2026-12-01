@@ -11,6 +11,12 @@ const dir = path.join(root, 'revision/topics');
 const errors = []; let sections = 0, questions = 0, tables = 0;
 const plain = txt => typeof txt === 'string' && txt.trim().length > 0 && !/<\/?[a-z][^>]*>/i.test(txt);
 const bilingual = o => plain(o?.en) && plain(o?.zh);
+function checkTable(table, ref, captionRequired = false) {
+  if (!table || (captionRequired || table.caption !== undefined ? !bilingual(table.caption) : false) ||
+      !Array.isArray(table.headers) || table.headers.length !== 2 || !table.headers.every(bilingual) ||
+      !Array.isArray(table.rows) || table.rows.length < 2 || table.rows.length > 4 ||
+      !table.rows.every(row => Array.isArray(row) && row.length === 2 && row.every(bilingual))) errors.push(ref + ': invalid reference table (bilingual caption, when required/present; two headers; 2–4 two-cell rows)');
+}
 const canonical = s => String(s).trim().replace(/\s+/g,' ').normalize('NFKC').toLowerCase();
 const names = fs.readdirSync(dir).filter(n=>n.endsWith('.json')).sort();
 if (names.join('|') !== topics.map(k=>k+'.json').join('|')) errors.push('Topic files must exactly match the challenge topic IDs.');
@@ -23,9 +29,16 @@ for(const key of topics) {
     sections++;const ref = `${key} / section ${i+1}`;
     if(!bilingual(s.title)||!bilingual(s.rule)) errors.push(ref+': missing note translation');
     if(!Array.isArray(s.examples)||s.examples.length<1||s.examples.length>2||!s.examples.every(x=>plain(x.sentence)&&bilingual(x.note))) errors.push(ref+': invalid worked examples');
-    if(s.table){
+    if(s.table != null){
       topicTables++;tables++;
-      if(s.table.headers?.length!==2||!s.table.headers.every(bilingual)||!Array.isArray(s.table.rows)||s.table.rows.length<2||s.table.rows.length>4||!s.table.rows.every(r=>r.length===2&&r.every(bilingual))) errors.push(ref+': invalid reference table');
+      checkTable(s.table, ref + ' / table');
+    }
+    if(s.extraTables !== undefined){
+      if(!Array.isArray(s.extraTables) || s.extraTables.length > 2) errors.push(ref+': extraTables must be an array of at most two tables');
+      if(Array.isArray(s.extraTables)) for(const [j,table] of s.extraTables.entries()) {
+        topicTables++;tables++;
+        checkTable(table, `${ref} / extraTables ${j+1}`, true);
+      }
     }
     if(s.questions?.length!==10) errors.push(ref+': expected exactly ten questions');
     for(const [j,q] of (s.questions||[]).entries()) {

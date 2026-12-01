@@ -32,7 +32,7 @@ const TOPICS = [
 ];
 if (FILTER && !TOPICS.some(t => t[1] === FILTER)) throw new Error(`Unknown --topic=${FILTER}`);
 const failures = [], warnings = [], content = new Map();
-let assertions = 0, checkpoints = 0, retries = 0, answered = 0, languageChecks = 0;
+let assertions = 0, checkpoints = 0, retries = 0, answered = 0, languageChecks = 0, tables = 0, supplementalTables = 0;
 const norm = value => String(value ?? '').replace(/\s+/g, ' ').trim();
 const plain = value => norm(String(value).replace(/<[^>]*>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'"));
 function check(condition, message) { assertions++; assert.ok(condition, message); }
@@ -42,11 +42,25 @@ function requireString(value, label) { check(typeof value === 'string' && value.
 function localized(value, label, maxEn = 500, maxZh = 300) {
   check(value && typeof value === 'object' && !Array.isArray(value), `${label}: expected {en, zh}`);
   requireString(value.en, `${label}.en`); requireString(value.zh, `${label}.zh`);
-  if (!label.includes(".table.rows[")) check(/[\u3400-\u9fff]/u.test(value.zh), `${label}.zh: must contain Chinese text, not an English placeholder`);
+  const tableCell = /\.(?:table|extraTables\[\d+\])\.rows\[/.test(label);
+  if (!tableCell) check(/[\u3400-\u9fff]/u.test(value.zh), `${label}.zh: must contain Chinese text, not an English placeholder`);
   check(!/[\u3400-\u9fff]/u.test(value.en), `${label}.en: Chinese found in English default content`);
-  if (!label.includes(".table.rows[")) check(norm(value.en) !== norm(value.zh), `${label}: EN and Chinese must not be identical`);
+  if (!tableCell) check(norm(value.en) !== norm(value.zh), `${label}: EN and Chinese must not be identical`);
   if (value.en.length > maxEn || value.zh.length > maxZh) warnings.push(`${label}: review concision (${value.en.length} EN / ${value.zh.length} Chinese characters)`);
   if (/[这们为说语习问个时会应过让与从对进体变还学]/u.test(value.zh)) warnings.push(`${label}.zh: possible simplified Chinese; review HK Traditional Chinese manually`);
+}
+function validateTable(table, label, captionRequired = false) {
+  check(table && typeof table === 'object' && !Array.isArray(table), `${label}: expected table object`);
+  if (captionRequired || table.caption !== undefined) localized(table.caption, `${label}.caption`, 150, 100);
+  check(Array.isArray(table.headers), `${label}.headers: expected array`);
+  eq(table.headers.length, 2, `${label}: expected 2 bilingual column headers`);
+  table.headers.forEach((cell, h) => localized(cell, `${label}.headers[${h}]`, 150, 100));
+  check(Array.isArray(table.rows) && table.rows.length >= 2 && table.rows.length <= 4, `${label}.rows: expected 2–4 rows`);
+  table.rows.forEach((row, r) => {
+    check(Array.isArray(row) && row.length === 2, `${label}.rows[${r}]: expected exactly 2 cells`);
+    row.forEach((cell, c) => localized(cell, `${label}.rows[${r}][${c}]`, 250, 160));
+  });
+  tables++; if (captionRequired) supplementalTables++;
 }
 function validateContent() {
   const allStems = new Map();
@@ -71,14 +85,11 @@ function validateContent() {
           localized(example.note, `${p}.examples[${e}].note`, 300, 180);
         });
         if (section.table != null) {
-          check(Array.isArray(section.table.headers), `${p}.table.headers: expected array`);
-          eq(section.table.headers.length, 2, `${p}.table: expected 2 bilingual column headers`);
-          section.table.headers.forEach((cell, h) => localized(cell, `${p}.table.headers[${h}]`, 150, 100));
-          check(Array.isArray(section.table.rows) && section.table.rows.length > 0, `${p}.table.rows: expected non-empty rows`);
-          section.table.rows.forEach((row, r) => {
-            check(Array.isArray(row) && row.length === 2, `${p}.table.rows[${r}]: expected exactly 2 cells`);
-            row.forEach((cell, c) => localized(cell, `${p}.table.rows[${r}][${c}]`, 250, 160));
-          });
+          validateTable(section.table, `${p}.table`);
+        }
+        if (section.extraTables !== undefined) {
+          check(Array.isArray(section.extraTables) && section.extraTables.length <= 2, `${p}.extraTables: expected array of at most 2 tables`);
+          section.extraTables.forEach((table, i) => validateTable(table, `${p}.extraTables[${i}]`, true));
         }
         check(Array.isArray(section.questions), `${p}.questions: expected array`);
         eq(section.questions.length, 10, `${p}: expected exactly 10 end-checkpoint questions`);
@@ -101,6 +112,7 @@ function validateContent() {
           localized(q.why, `${loc}.why`, 300, 180);
         }
       }
+      check(data.sections.some(section => section.table != null || section.extraTables?.length), `${label}: expected at least one comparison table`);
       content.set(key, data);
       console.log(`PASS ${label}: 3 bilingual sections, 30 distinct English questions`);
     } catch (e) { fail(label, e); }
@@ -275,10 +287,25 @@ function notes(h, section, lang, label) {
   eq(norm(must(h, '#r-section-title', revision(h)).textContent), plain(section.title[lang]), `${label}: wrong section title in ${lang}`);
   contains(h, section.rule[lang], `${label}: ${lang} rule`);
   section.examples.forEach((e, i) => { contains(h, e.sentence, `${label}: English example ${i + 1}`); contains(h, e.note[lang], `${label}: ${lang} example note ${i + 1}`); });
-  if (section.table) {
-    section.table.headers.forEach((c, i) => contains(h, c[lang], `${label}: ${lang} table header ${i + 1}`));
-    section.table.rows.forEach((row, i) => row.forEach((c, j) => contains(h, c[lang], `${label}: ${lang} table row ${i + 1} col ${j + 1}`)));
-  }
+  const expected = [section.table, ...(section.extraTables || [])].filter(table => table != null);
+  const rendered = [...revision(h).querySelectorAll('.r-paper .r-table')];
+  eq(rendered.length, expected.length, `${label}: ${lang} primary + supplemental table count`);
+  let previous = must(h, '.r-rule', revision(h));
+  const examples = must(h, '.r-examples', revision(h));
+  expected.forEach((table, i) => {
+    const element = rendered[i], caption = must(h, 'caption', element), captioned = table.caption !== undefined;
+    check(visible(element), `${label}: ${lang} table ${i + 1} must be visible`);
+    eq(previous.nextElementSibling, element, `${label}: ${lang} table ${i + 1} must follow rule/previous table immediately`);
+    previous = element;
+    eq(caption.textContent, captioned ? table.caption[lang] : lang === 'zh' ? '重點對照' : 'Quick reference', `${label}: ${lang} table ${i + 1} caption`);
+    eq(caption.classList.contains('r-sr'), !captioned, `${label}: ${lang} table ${i + 1} caption visibility`);
+    eq(caption.classList.contains('r-table-caption'), captioned, `${label}: ${lang} visible caption style`);
+    eq(element.classList.contains('r-table-captioned'), captioned, `${label}: ${lang} multiline table style`);
+    eq([...element.querySelectorAll('thead th')].map(c => [c.textContent, c.getAttribute('scope')]), table.headers.map(c => [c[lang], 'col']), `${label}: ${lang} table ${i + 1} column headers`);
+    eq([...element.querySelectorAll('tbody tr')].map(row => [...row.querySelectorAll('td')].map(c => c.textContent)), table.rows.map(row => row.map(c => c[lang])), `${label}: ${lang} table ${i + 1} exact rows/cells (including newlines)`);
+    check(!element.querySelector('caption *, th *, td *'), `${label}: ${lang} table content must remain escaped text`);
+  });
+  eq(previous.nextElementSibling, examples, `${label}: ${lang} all tables must precede examples immediately`);
 }
 function choiceSnapshot(h) {
   return [...revision(h).querySelectorAll(action('choice'))].map(e => ({
@@ -481,7 +508,7 @@ async function main() {
     }
   } else if (!CONTENT_ONLY) console.error('Runtime tests skipped because structural content failures prevent meaningful all-bank coverage.');
   for (const warning of warnings) console.warn(`REVIEW ${warning}`);
-  console.log(`\nSUMMARY: ${assertions} assertions; ${checkpoints} mixed checkpoints; ${retries} perfect retries; ${answered} answers; ${languageChecks} question/answer language round-trips; ${failures.length} failures; ${warnings.length} editorial review warnings.`);
+  console.log(`\nSUMMARY: ${assertions} assertions; ${tables} reference tables (${supplementalTables} supplemental); ${checkpoints} mixed checkpoints; ${retries} perfect retries; ${answered} answers; ${languageChecks} question/answer language round-trips; ${failures.length} failures; ${warnings.length} editorial review warnings.`);
   if (!CONTENT_ONLY && !FILTER && !failures.length) {
     try { eq(checkpoints, 27, 'Full run must cover all 27 checkpoints'); eq(retries, 27, 'Full run must reset/retry all 27 checkpoints'); eq(answered, 540, 'Full run must answer 270 initial + 270 retry questions'); } catch (e) { fail('COVERAGE', e); }
   }
