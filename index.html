@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
@@ -8,68 +8,64 @@
 <meta property="og:title" content="S2 Grammar Challenge – K S Lo English">
 <meta property="og:description" content="Practise grammar with fresh questions every time. Keep practising and beat your best score!">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=v261201-054726">
+<link rel="icon" type="image/png" href="KSLoEnglish(Blue).png">
+<link rel="stylesheet" href="style.css?v=v261201-223011">
+<link rel="stylesheet" href="assets/arcade-home.css?rev=v261201-223011">
+<link rel="stylesheet" href="assets/arcade-play.css?rev=v261201-223011">
 </head>
 <body>
 <!-- ========== TOP BAR ========== -->
 <header class="topbar">
   <div class="topbar-left">
     <img src="KSLoEnglish(Blue).png" alt="K S Lo English" class="topbar-logo">
-    <span class="topbar-title">S2 Grammar Challenge</span>
+    <span class="topbar-title" aria-hidden="true">K S Lo English</span>
   </div>
   <div class="topbar-right">
-    <button class="theme-btn" id="theme-btn" title="Toggle dark mode" aria-label="Toggle theme">
-      <span id="theme-icon">&#x1F319;</span>
+    <button class="theme-btn" id="theme-btn" type="button" title="Switch to dark mode" aria-label="Switch to dark mode" aria-pressed="false">
+      <span id="theme-icon" aria-hidden="true">☾</span>
     </button>
   </div>
 </header>
 
 <!-- ========== HOME SCREEN ========== -->
 <main id="screen-home" class="screen active">
-  <!-- Decorative background particles -->
-  <div class="bg-particles" aria-hidden="true">
-    <div class="particle p1"></div>
-    <div class="particle p2"></div>
-    <div class="particle p3"></div>
-    <div class="particle p4"></div>
-    <div class="particle p5"></div>
-  </div>
-
-  <section class="hero">
-    <div class="hero-badge">LEVEL UP YOUR GRAMMAR</div>
-    <h1 class="hero-title">S2 Grammar Challenge</h1>
-    <p class="hero-sub" id="hero-sub"></p>
+  <section class="hero" aria-labelledby="home-title">
+    <div class="hero-copy">
+      <p class="hero-eyebrow">K S Lo English</p>
+      <h1 class="hero-title" id="home-title"><span>S2 Grammar</span><span>Challenge</span></h1>
+      <p class="hero-tagline">Small steps. Stronger English.</p>
+      <span class="arcade-sparks" aria-hidden="true"></span>
+    </div>
   </section>
 
-  <!-- Config Panel -->
-  <section class="config-panel">
-    <!-- Term Selection -->
-    <div class="config-step">
-      <div class="config-label"><span class="step-num">1</span>School Term</div>
-      <div class="btn-group" id="term-group"></div>
+  <section class="config-panel" aria-label="Set up your challenge">
+    <div class="config-step term-step">
+      <h2 class="config-label" id="term-label">School term</h2>
+      <div class="btn-group" id="term-group" role="group" aria-labelledby="term-label"></div>
     </div>
 
-    <!-- Grammar Topic Selection -->
-    <div class="config-step">
-      <div class="config-label"><span class="step-num">2</span>Choose Your Quest</div>
-      <div class="quest-info-bar"><span class="qib-icon">✨</span>Behold! The questions will be different each time!</div>
-      <div class="topic-grid" id="topic-grid"></div>
+    <div class="config-step quest-step">
+      <div class="collection-heading">
+        <h2 id="quest-heading">Choose your quest</h2>
+        <p class="quest-info-bar" id="quest-info">Behold! The questions will be different each time!</p>
+      </div>
+      <div class="topic-grid" id="topic-grid" role="group" aria-labelledby="quest-heading" aria-describedby="quest-info"></div>
     </div>
 
-    <!-- Question Count (conditional) -->
     <div class="config-step hidden" id="qcount-section">
-      <div class="config-label"><span class="step-num">3</span>Number of Questions</div>
-      <div class="btn-group" id="qcount-group"></div>
+      <h2 class="config-label" id="qcount-label">Number of questions</h2>
+      <div class="btn-group" id="qcount-group" role="group" aria-labelledby="qcount-label"></div>
     </div>
   </section>
 
-  <button class="btn-start" id="btn-start" disabled>
-    <span class="btn-start-text">Select a Quest to Begin</span>
-    <span class="btn-start-glow"></span>
-  </button>
+  <div class="launch-row">
+    <button class="btn-start" id="btn-start" type="button" disabled aria-describedby="launch-note">
+      <span class="btn-start-text">Select a Quest to Begin</span>
+      <span class="btn-start-glow" aria-hidden="true"></span>
+    </button>
+    <a class="practice-shortcut" href="#mistake-practice">Mistake Practice <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="launch-note" id="launch-note">Choose a topic to begin. Passage quests use one complete exercise; question-based quests let you choose the length.</p>
 
   <section class="mistake-panel" id="mistake-practice" aria-labelledby="mistake-heading">
     <div class="mistake-header">
@@ -288,12 +284,12 @@
 
 <!-- ========== FOOTER ========== -->
 <footer class="site-footer">
-  <div style="font-size:0.7rem;color:var(--text-muted);opacity:0.5;margin-bottom:4px;">v261201-054726</div>
+  <div style="font-size:0.7rem;color:var(--text-muted);opacity:0.5;margin-bottom:4px;">v261201-223011</div>
   &copy; <span id="yr"></span> K S Lo English. All Rights Reserved.
 </footer>
 
-<script src="data.js?v=v261201-054726"></script>
-<script src="mistakes.js?v=v261201-054726"></script>
-<script src="app.js?v=v261201-054726"></script>
+<script src="data.js?v=v261201-223011"></script>
+<script src="mistakes.js?v=v261201-223011"></script>
+<script src="app.js?v=v261201-223011"></script>
 </body>
 </html>

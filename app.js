@@ -20,7 +20,6 @@
   const btnStartText = btnStart.querySelector('.btn-start-text');
   const themeBtn = $('theme-btn');
   const themeIcon = $('theme-icon');
-  const heroSub = $('hero-sub');
   const streakCount = $('streak-count') || { textContent: '' }; // badge removed; keep safe no-op
 
   // Exercise
@@ -142,45 +141,41 @@
   let rsChecked = false;            // whether the current RS question is checked (locked)
   let rsHasTime = false;            // whether current question uses Step 3
 
-  // --- GREETINGS ---
-  const GREETINGS = [
-    'Ready for the challenge?',
-    'Challenge time!',
-    'Ready to begin?',
-    "Let\u2019s get started!",
-    'Set your challenge!'
-  ];
-
   // --- INIT ---
   function init() {
     $('yr').textContent = new Date().getFullYear();
-    heroSub.textContent = GREETINGS[Math.floor(Math.random() * GREETINGS.length)];
     loadTheme();
     renderTermButtons();
     loadStats();
     bindEvents();
     renderMistakePractice();
     if (mistakeStore) mistakeStore.subscribe(renderMistakePractice);
-    // Auto-select Second Term if First Term is empty
-    if (TERM_KEYS["First Term"].length === 0) {
-      selectTerm("Second Term");
-    }
+    // Show the collection immediately, without choosing a topic for the student.
+    const firstAvailableTerm = ["First Term", "Second Term"].find(term => TERM_KEYS[term].length > 0);
+    if (firstAvailableTerm) selectTerm(firstAvailableTerm);
   }
 
   // --- THEME ---
   function loadTheme() {
     const value = safeStorageGet('kslo_grammar_theme');
-    const saved = value === 'dark' ? 'dark' : 'light';
-    document.documentElement.setAttribute('data-theme', saved);
-    themeIcon.textContent = saved === 'dark' ? '\u2600\uFE0F' : '\u{1F319}';
+    // Use the arcade’s dark palette on first visit; respect an explicit light choice.
+    applyTheme(value === 'light' ? 'light' : 'dark');
+  }
+
+  function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+    themeIcon.textContent = theme === 'dark' ? '☀' : '☾';
+    const label = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
+    themeBtn.setAttribute('aria-label', label);
+    themeBtn.setAttribute('title', label);
+    themeBtn.setAttribute('aria-pressed', String(theme === 'dark'));
   }
 
   function toggleTheme() {
     const current = document.documentElement.getAttribute('data-theme');
     const next = current === 'dark' ? 'light' : 'dark';
-    document.documentElement.setAttribute('data-theme', next);
+    applyTheme(next);
     safeStorageSet('kslo_grammar_theme', next);
-    themeIcon.textContent = next === 'dark' ? '\u2600\uFE0F' : '\u{1F319}';
   }
 
   // Optional browser storage must never block initialization or results.
@@ -233,10 +228,13 @@
     terms.forEach(term => {
       const btn = document.createElement('button');
       btn.className = 'opt-btn';
+      btn.type = 'button';
+      btn.setAttribute('aria-pressed', String(term === selectedTerm));
       btn.textContent = term;
       btn.dataset.term = term;
       if (TERM_KEYS[term].length === 0) {
         btn.classList.add('disabled');
+        btn.disabled = true;
       }
       if (term === selectedTerm) btn.classList.add('selected');
       btn.addEventListener('click', () => {
@@ -256,6 +254,7 @@
     // Update term button states
     termGroup.querySelectorAll('.opt-btn').forEach(b => {
       b.classList.toggle('selected', b.dataset.term === term);
+      b.setAttribute('aria-pressed', String(b.dataset.term === term));
     });
     renderTopicCards();
   }
@@ -278,15 +277,22 @@
     });
     orderedKeys.forEach((key, i) => {
       const t = topics[key];
-      const card = document.createElement('div');
+      const card = document.createElement('button');
+      card.type = 'button';
       card.className = 'topic-card';
+      card.setAttribute('aria-pressed', 'false');
       card.dataset.topic = key;
       card.innerHTML = `
-        <div class="topic-card-check"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></div>
-        <div class="topic-icon ${t.iconClass}">${t.icon}</div>
-        <div class="topic-name">${t.label}</div>
-        <div class="topic-desc">${t.desc}</div>
-        <div class="topic-progress"><div class="topic-progress-fill"></div></div>
+        <span class="topic-card-check" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg></span>
+        <span class="cartridge-stamp" aria-hidden="true"><span>KSLO / S2</span><span>QUEST ${String(i + 1).padStart(2, '0')}</span></span>
+        <span class="cartridge-label">
+          <img class="topic-art" src="assets/${escapeAttr(key)}.webp" alt="" loading="eager" decoding="async" width="540" height="359">
+          <span class="topic-label-copy">
+            <span class="topic-name">${t.label}</span>
+            <span class="topic-desc">${t.desc}</span>
+          </span>
+        </span>
+        <span class="cartridge-screws" aria-hidden="true"></span>
       `;
       card.style.animationDelay = `${i * 0.06}s`;
       card.addEventListener('click', () => selectTopic(key, card));
@@ -297,8 +303,12 @@
   function selectTopic(key, cardEl) {
     selectedTopic = key;
     selectedCount = null;
-    topicGrid.querySelectorAll('.topic-card').forEach(c => c.classList.remove('selected'));
+    topicGrid.querySelectorAll('.topic-card').forEach(c => {
+      c.classList.remove('selected');
+      c.setAttribute('aria-pressed', 'false');
+    });
     cardEl.classList.add('selected');
+    cardEl.setAttribute('aria-pressed', 'true');
 
     // Check topic type — show/hide question count
     const topicData = GRAMMAR_DATA[selectedTerm][key];
@@ -337,13 +347,20 @@
     counts.forEach(n => {
       const btn = document.createElement('button');
       btn.className = 'opt-btn mono';
+      btn.type = 'button';
+      btn.setAttribute('aria-pressed', String(n === selectedCount));
+      btn.setAttribute('aria-label', `${n} questions`);
       btn.textContent = n;
       btn.dataset.q = n;
       if (n === selectedCount) btn.classList.add('selected');
       btn.addEventListener('click', () => {
         selectedCount = n;
-        qcountGroup.querySelectorAll('.opt-btn').forEach(b => b.classList.remove('selected'));
+        qcountGroup.querySelectorAll('.opt-btn').forEach(b => {
+          b.classList.remove('selected');
+          b.setAttribute('aria-pressed', 'false');
+        });
         btn.classList.add('selected');
+        btn.setAttribute('aria-pressed', 'true');
         updateStartBtn();
       });
       qcountGroup.appendChild(btn);
@@ -631,7 +648,6 @@
     streak = 0;
     streakCount.textContent = '0';
     loadStats();
-    heroSub.textContent = GREETINGS[Math.floor(Math.random() * GREETINGS.length)];
     showScreen('home');
   }
 
@@ -950,6 +966,7 @@
           // Dropdown blank (articles or passive voice MC)
           const sel = document.createElement('select');
           sel.className = 'blank-select';
+          sel.setAttribute('aria-label', `Blank ${idx + 1}${seg.showPrompt && seg.prompt ? ': ' + seg.prompt : ''}`);
           sel.dataset.index = idx;
 
           const placeholder = document.createElement('option');
