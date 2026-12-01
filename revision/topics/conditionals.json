@@ -1,0 +1,645 @@
+{
+  "key": "conditionals",
+  "title": {
+    "en": "Conditional Sentences: Types 0, 1 and 2",
+    "zh": "條件句：零類、第一類及第二類"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Type 0: Facts and Habits",
+        "zh": "零類條件句：事實與習慣"
+      },
+      "rule": {
+        "en": "Use Type 0 for facts, rules and habits: the same condition usually gives the same result. Both parts usually use the present simple.",
+        "zh": "零類條件句用來表達事實、規律和習慣：同樣的條件通常帶來同樣的結果。兩部分通常都用一般現在式。"
+      },
+      "examples": [
+        {
+          "sentence": "If it rains at lunchtime, we eat indoors.",
+          "note": {
+            "en": "The if-part gives the condition; we eat indoors is our usual result, not a plan for one day.",
+            "zh": "if 子句提出條件；we eat indoors 是平時的結果，不是某一天的計劃。"
+          }
+        },
+        {
+          "sentence": "What happens if you do not bring your lunch?",
+          "note": {
+            "en": "This asks about a usual result. What is the subject, so use happens; you takes do not + base verb.",
+            "zh": "這句詢問平時的結果。What 是主語，所以用 happens；you 後用 do not 加動詞原形。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Use / part",
+            "zh": "用途／部分"
+          },
+          {
+            "en": "Pattern / example",
+            "zh": "句式／例句"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Basic complete pattern",
+              "zh": "基本完整句式"
+            },
+            {
+              "en": "If + subject + present-simple verb, subject + present-simple verb.",
+              "zh": "If + 主語 + 一般現在式動詞，主語 + 一般現在式動詞。"
+            }
+          ],
+          [
+            {
+              "en": "If-part / result: verb forms",
+              "zh": "條件／結果：動詞形式"
+            },
+            {
+              "en": "I / you / we / they wait / do not wait; he / she / it waits / does not wait. Be: am / is / are; add not directly.",
+              "zh": "I／you／we／they 用 wait／do not wait；he／she／it 用 waits／does not wait（否定後接動詞原形）。Be 用 am／is／are，否定直接加 not。"
+            }
+          ],
+          [
+            {
+              "en": "Usual result: ability / questions",
+              "zh": "平時的結果：能力／問句"
+            },
+            {
+              "en": "If I forget my glasses, I cannot read the board. Do you wait if it rains? What happens if it rains?",
+              "zh": "結果可用 can／cannot + 動詞原形。Do you wait …? 用 Do + 主語 + 動詞原形；What happens …? 中 what 是主語，所以 happens 加 -s。"
+            }
+          ],
+          [
+            {
+              "en": "Either part can come first",
+              "zh": "兩部分的次序可對調"
+            },
+            {
+              "en": "We eat indoors if it rains. Use a comma when the if-part comes first.",
+              "zh": "We eat indoors if it rains. if 子句放前面時用逗號；放後面時通常不用。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "'If our classroom door is open, we hear noise from the corridor. This happens every lesson.' What does the speaker describe?",
+          "choices": [
+            "A repeated result",
+            "An imaginary classroom",
+            "A single plan for tomorrow"
+          ],
+          "answer": "A repeated result",
+          "why": {
+            "en": "'Every lesson' shows that the same result happens repeatedly, rather than only on one future occasion.",
+            "zh": "Every lesson 表示相同結果反覆出現，而不是只談將來某一次的情況。"
+          }
+        },
+        {
+          "stem": "Describe the scanner's usual operation: If a card is damaged, the scanner ____ it. (reject)",
+          "choices": [
+            "reject",
+            "rejects",
+            "rejecting"
+          ],
+          "answer": "rejects",
+          "why": {
+            "en": "The scanner is singular, so this repeated result needs the present-simple form 'rejects'.",
+            "zh": "The scanner 是單數主語，因此這個反覆出現的結果要用一般現在式 rejects。"
+          }
+        },
+        {
+          "stem": "Describe a repeated result: If the hall is locked, students ____ outside. (wait)",
+          "choices": [
+            "waits",
+            "waiting",
+            "wait"
+          ],
+          "answer": "wait",
+          "why": {
+            "en": "The plural subject 'students' takes 'wait' without -s in this repeated result.",
+            "zh": "Students 是複數主語，因此這個反覆出現的結果用 wait，不加 -s。"
+          }
+        },
+        {
+          "stem": "Describe my usual problem: If I ____ my glasses, I cannot read the board clearly. (not bring)",
+          "choices": [
+            "do not bring",
+            "am not bring",
+            "does not bring"
+          ],
+          "answer": "do not bring",
+          "why": {
+            "en": "With I and the action verb 'bring', the present-simple negative is 'do not bring'.",
+            "zh": "主語是 I，而 bring 是表示動作的動詞，一般現在式的否定形式是 do not bring。"
+          }
+        },
+        {
+          "stem": "Describe the machine's usual operation: If the scanner ____ a card, the door stays closed. (not read)",
+          "choices": [
+            "is not read",
+            "does not read",
+            "do not read"
+          ],
+          "answer": "does not read",
+          "why": {
+            "en": "The singular scanner needs 'does not' followed by the base verb 'read' for this usual condition.",
+            "zh": "單數主語 the scanner 後要用 does not 加動詞原形 read，表達這個平時出現的條件。"
+          }
+        },
+        {
+          "stem": "Describe our usual seating rule: If both seats ____ free, we sit together. (be)",
+          "choices": [
+            "is",
+            "be",
+            "are"
+          ],
+          "answer": "are",
+          "why": {
+            "en": "'Both seats' is plural, so the present-simple form of be is 'are'.",
+            "zh": "Both seats 是複數主語，因此 be 的一般現在式要用 are。"
+          }
+        },
+        {
+          "stem": "Describe the screen's usual response: The screen lights up if you ____ this button. (press)",
+          "choices": [
+            "press",
+            "pressing",
+            "presses"
+          ],
+          "answer": "press",
+          "why": {
+            "en": "The repeated condition takes present-simple 'press' after you, even though the if-clause comes last.",
+            "zh": "這是反覆出現的條件，即使 if 子句放在後面，you 後仍用一般現在式 press。"
+          }
+        },
+        {
+          "stem": "Ask about this usual result: What ____ if a player breaks a rule in our club? (happen)",
+          "choices": [
+            "happen",
+            "happens",
+            "happening"
+          ],
+          "answer": "happens",
+          "why": {
+            "en": "Here 'what' is the singular subject, so the question about a usual result uses 'happens'.",
+            "zh": "這裏 what 是單數主語，因此詢問一般結果時要用 happens。"
+          }
+        },
+        {
+          "stem": "Describe our usual rule: If the room ____ ready, we wait in the corridor. (not be)",
+          "choices": [
+            "does not be",
+            "are not",
+            "is not"
+          ],
+          "answer": "is not",
+          "why": {
+            "en": "The singular room takes 'is', and be forms its negative by adding not directly.",
+            "zh": "單數主語 the room 要用 is，而 be 動詞的否定形式是直接加 not。"
+          }
+        },
+        {
+          "stem": "Describe the library's usual rule: If students leave their cards at home, they ____ the computers. (not use)",
+          "choices": [
+            "do not use",
+            "are not use",
+            "does not use"
+          ],
+          "answer": "do not use",
+          "why": {
+            "en": "This usual result takes present simple, so the plural subject 'they' needs 'do not' plus the base verb 'use'.",
+            "zh": "這個平時出現的結果用一般現在式，因此複數主語 they 後要用 do not 加動詞原形 use。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Type 1: Real Future Possibilities",
+        "zh": "第一類條件句：真實的將來可能"
+      },
+      "rule": {
+        "en": "Use Type 1 for a future situation that you think is possible. It can express a plan, prediction, warning or advice, depending on the result.",
+        "zh": "第一類條件句用來表達你認為有可能發生的將來情況。視乎結果部分，可表達計劃、預測、警告或建議。"
+      },
+      "examples": [
+        {
+          "sentence": "If it rains tomorrow, we will eat indoors.",
+          "note": {
+            "en": "Unlike Type 0, this is one real future possibility. The if-part uses rains, not will rain, for this condition.",
+            "zh": "不同於零類條件句，這是某一次真實的將來可能。這個條件的 if 子句用 rains，不用 will rain。"
+          }
+        },
+        {
+          "sentence": "Will we still need umbrellas if it does not rain tomorrow?",
+          "note": {
+            "en": "Put will before we to ask about the result. The later if-part uses does not + base verb.",
+            "zh": "詢問結果時，把 will 放在 we 前。後面的 if 子句用 does not 加動詞原形。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Use / part",
+            "zh": "用途／部分"
+          },
+          {
+            "en": "Pattern / example",
+            "zh": "句式／例句"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Basic complete pattern: prediction",
+              "zh": "基本完整句式：預測"
+            },
+            {
+              "en": "If + subject + present-simple verb, subject + will + base verb.",
+              "zh": "If + 主語 + 一般現在式動詞，主語 + will + 動詞原形。"
+            }
+          ],
+          [
+            {
+              "en": "If-part / result: negatives",
+              "zh": "條件／結果：否定句"
+            },
+            {
+              "en": "If she does not arrive / if I do not arrive / if the room is not ready, we will not start. Will not = won’t.",
+              "zh": "條件用一般現在式：單數 she 用 does not，I 用 do not，後接動詞原形；be 直接加 not。結果用 will not + 動詞原形，包括 be；will not = won’t。"
+            }
+          ],
+          [
+            {
+              "en": "Result: other useful choices",
+              "zh": "結果：其他常用句式"
+            },
+            {
+              "en": "If it rains, we can stay inside / may cancel the game / should take umbrellas. If it rains, bring an umbrella.",
+              "zh": "Can 表達可行選擇；may 表達可能；should 給建議，後面都接動詞原形。Bring an umbrella 是指示；結果不一定用 will。"
+            }
+          ],
+          [
+            {
+              "en": "Questions / result first",
+              "zh": "問句／結果在前"
+            },
+            {
+              "en": "What will you bring if it rains? If it rains, will we still play? We will eat indoors if it rains.",
+              "zh": "問句用 will + 主語 + 動詞原形；still 可放在動詞前。結果可放前面，形式不變；if 子句放前面時用逗號。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "'If the art club meets tomorrow, I will take my sketchbook.' What does this sentence present?",
+          "choices": [
+            "A rule that applies every day",
+            "A real future possibility",
+            "An imaginary change to the present"
+          ],
+          "answer": "A real future possibility",
+          "why": {
+            "en": "'Tomorrow' and 'will take' present the result of a possible future meeting, not a regular rule.",
+            "zh": "Tomorrow 和 will take 表達一次可能的將來聚會及其結果，而不是日常規律。"
+          }
+        },
+        {
+          "stem": "Complete this possible plan: If the ticket office ____ early tomorrow, we will buy our tickets before breakfast. (open)",
+          "choices": [
+            "opening",
+            "will opened",
+            "opens"
+          ],
+          "answer": "opens",
+          "why": {
+            "en": "A Type 1 condition uses present simple, and the singular ticket office takes 'opens'.",
+            "zh": "第一類條件句的條件子句用一般現在式，而單數主語 the ticket office 要用 opens。"
+          }
+        },
+        {
+          "stem": "Complete this warning about tomorrow: If I ____ the library book, I will have to pay a fine. (not return)",
+          "choices": [
+            "do not return",
+            "am not return",
+            "will not returning"
+          ],
+          "answer": "do not return",
+          "why": {
+            "en": "The possible future condition uses the present-simple negative 'I do not return'.",
+            "zh": "這個可能的將來條件要用一般現在式的否定形式 I do not return。"
+          }
+        },
+        {
+          "stem": "Use will to predict tomorrow's result: If the bus is full, we ____ the next one. (take)",
+          "choices": [
+            "will taking",
+            "will take",
+            "will took"
+          ],
+          "answer": "will take",
+          "why": {
+            "en": "Will must be followed by the base verb 'take' to express this predicted result.",
+            "zh": "Will 後必須接動詞原形 take，表達這個預測結果。"
+          }
+        },
+        {
+          "stem": "Use will to give a negative prediction: If the delivery is delayed tomorrow, the new books ____ here for our lesson. (not be)",
+          "choices": [
+            "will not being",
+            "not been",
+            "will not be"
+          ],
+          "answer": "will not be",
+          "why": {
+            "en": "The negative future result uses 'will not' followed by the base form 'be'.",
+            "zh": "否定的將來結果用 will not 加動詞原形 be。"
+          }
+        },
+        {
+          "stem": "Complete this possible plan: We will save you a seat if you ____ before six tonight. (arrive)",
+          "choices": [
+            "arrive",
+            "arriving",
+            "arrives"
+          ],
+          "answer": "arrive",
+          "why": {
+            "en": "The future condition still uses present-simple 'arrive' after you when the if-clause comes last.",
+            "zh": "即使 if 子句放在後面，這個將來條件在 you 後仍用一般現在式 arrive。"
+          }
+        },
+        {
+          "stem": "Ask a question with will about tomorrow: What ____ if the cookery club asks everyone for one ingredient? (you / bring)",
+          "choices": [
+            "are you bring",
+            "will you bring",
+            "will you bringing"
+          ],
+          "answer": "will you bring",
+          "why": {
+            "en": "The question needs will before the subject you and the base verb 'bring' after it.",
+            "zh": "這個問句要把 will 放在主語 you 前，後面再接動詞原形 bring。"
+          }
+        },
+        {
+          "stem": "Ask whether something will remain necessary tomorrow: If the coach lends us footballs, ____ our own? (we / still need)",
+          "choices": [
+            "will we still needing",
+            "are we still need",
+            "will we still need"
+          ],
+          "answer": "will we still need",
+          "why": {
+            "en": "Use will + we + still + base verb 'need' to ask whether the need continues tomorrow.",
+            "zh": "用 will 加 we、still 及動詞原形 need，詢問明天是否仍有這個需要。"
+          }
+        },
+        {
+          "stem": "Keep the same meaning as 'If it rains tonight, we will not use the outdoor court.' Choose the missing form: If it rains tonight, we ____ use the outdoor court.",
+          "choices": [
+            "won't",
+            "wouldn't",
+            "don't"
+          ],
+          "answer": "won't",
+          "why": {
+            "en": "'Won't' means 'will not', so it preserves the original negative future prediction.",
+            "zh": "Won't 是 will not 的縮寫，因此保留了原句否定的將來預測。"
+          }
+        },
+        {
+          "stem": "Complete this possible plan: If the teacher ____ the address tonight, I will ask for it tomorrow. (not send)",
+          "choices": [
+            "is not send",
+            "does not send",
+            "do not send"
+          ],
+          "answer": "does not send",
+          "why": {
+            "en": "The singular teacher takes 'does not' plus base verb 'send' in this Type 1 condition.",
+            "zh": "這個第一類條件句的條件子句中，單數主語 the teacher 後要用 does not 加動詞原形 send。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Type 2: Imaginary or Unlikely Situations",
+        "zh": "第二類條件句：假想或不大可能的情況"
+      },
+      "rule": {
+        "en": "Use Type 2 to imagine a different situation now or something unlikely in the future. The past form in the if-part shows imagination, not past time.",
+        "zh": "第二類條件句用來想像與現在不同的情況，或將來不大可能發生的事。if 子句的過去式表示假想，不是過去時間。"
+      },
+      "examples": [
+        {
+          "sentence": "If we had a bigger classroom, we would eat indoors.",
+          "note": {
+            "en": "Our classroom is too small now. Had imagines a different present; would eat gives the imagined result.",
+            "zh": "我們的課室現在太小。Had 想像與現在不同的情況；would eat 表達假想的結果。"
+          }
+        },
+        {
+          "sentence": "What would you do if you could choose any classroom?",
+          "note": {
+            "en": "This asks about an imagined choice now or in the future. Could means imagined ability; would comes before you.",
+            "zh": "這句詢問現在或將來的假想選擇。Could 表達假想的能力；問句把 would 放在 you 前。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Use / part",
+            "zh": "用途／部分"
+          },
+          {
+            "en": "Pattern / example",
+            "zh": "句式／例句"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Basic complete pattern",
+              "zh": "基本完整句式"
+            },
+            {
+              "en": "If + subject + past-simple verb, subject + would + base verb. Past forms: have → had; go → went.",
+              "zh": "If + 主語 + 一般過去式動詞，主語 + would + 動詞原形。Have → had；go → went，如 If I went abroad next summer … 仍是假想的將來。"
+            }
+          ],
+          [
+            {
+              "en": "Negatives / imagined be",
+              "zh": "否定句／假想的 be"
+            },
+            {
+              "en": "If I did not have homework, I would not stay home. If it were not so small … (formal); was not is common in everyday speech.",
+              "zh": "條件用 did not + 動詞原形；結果用 would not + 動詞原形（wouldn’t）。正式的假想句用 were／were not；日常口語中 I／he／she／it 也常用 was／was not。"
+            }
+          ],
+          [
+            {
+              "en": "Imagined ability / possibility / advice",
+              "zh": "假想的能力／可能性／建議"
+            },
+            {
+              "en": "If I could choose, I would stay. If I had time, I could help / might join. If I were you, I would ask for help.",
+              "zh": "If I could … 表達假想的能力。結果可用 could（能力或可行選擇）／might（可能）+ 動詞原形。If I were you, I would … 是「如果我是你，我會……」的建議。"
+            }
+          ],
+          [
+            {
+              "en": "Questions / result first / short form",
+              "zh": "問句／結果在前／縮寫"
+            },
+            {
+              "en": "What would you choose if you could? I’d eat indoors if we had more space. Here I’d = I would.",
+              "zh": "問句用 would + 主語 + 動詞原形。結果可放前面，形式不變；這裏 I’d = I would。if 子句放前面時用逗號。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "'I cannot afford a guitar. If I had enough money, I would buy one.' What does had express here?",
+          "choices": [
+            "A completed purchase yesterday",
+            "A fixed plan for tomorrow",
+            "An imagined situation different from now"
+          ],
+          "answer": "An imagined situation different from now",
+          "why": {
+            "en": "The speaker cannot afford the guitar now, so 'had' imagines the opposite rather than describing past ownership.",
+            "zh": "說話者現在買不起結他，因此 had 用來想像相反情況，而不是描述過去擁有的東西。"
+          }
+        },
+        {
+          "stem": "I have no free time today. Imagine a different situation: If I ____ a free hour, I would finish my poster. (have)",
+          "choices": [
+            "had",
+            "having",
+            "would had"
+          ],
+          "answer": "had",
+          "why": {
+            "en": "The imagined condition needs the past-simple form 'had' to match the result 'would finish'.",
+            "zh": "這個想像中的條件要用一般過去式 had，配合結果子句的 would finish。"
+          }
+        },
+        {
+          "stem": "I cannot afford a trip next summer. Imagine a different future: If I ____ to Scotland next summer, I would visit a castle. (go)",
+          "choices": [
+            "going",
+            "went",
+            "would went"
+          ],
+          "answer": "went",
+          "why": {
+            "en": "'Went' is the past-simple form of go used for this imagined future condition, not a past trip.",
+            "zh": "Went 是 go 的一般過去式，在此表達想像中的將來條件，而不是一次過去的旅行。"
+          }
+        },
+        {
+          "stem": "Our classroom is tiny. Use the formal unreal form of be: If it ____ larger, we would put a reading corner inside. (be)",
+          "choices": [
+            "been",
+            "will being",
+            "were"
+          ],
+          "answer": "were",
+          "why": {
+            "en": "'Were' is the formal unreal form requested for imagining a larger classroom.",
+            "zh": "題目要求較正式的非真實語氣，因此用 were 想像課室變大的情況。"
+          }
+        },
+        {
+          "stem": "My desk is very messy. Use the formal unreal negative of be: If it ____ so messy, I would find my ruler more easily. (not be)",
+          "choices": [
+            "were not",
+            "did not be",
+            "would not being"
+          ],
+          "answer": "were not",
+          "why": {
+            "en": "The requested formal unreal negative is 'were not', which imagines the opposite of the desk's present state.",
+            "zh": "題目要求較正式的非真實否定形式 were not，用來想像與書桌現況相反的情況。"
+          }
+        },
+        {
+          "stem": "I have a lot of homework today. Imagine the opposite: If I ____ so much homework, I would join the game. (not have)",
+          "choices": [
+            "was not have",
+            "did not have",
+            "would not having"
+          ],
+          "answer": "did not have",
+          "why": {
+            "en": "The imagined negative condition uses 'did not' plus the base verb 'have', not a form of be.",
+            "zh": "想像中的否定條件用 did not 加動詞原形 have，而不是 be 動詞。"
+          }
+        },
+        {
+          "stem": "I have no room for a model railway. Use would for the imagined result: I ____ one if I had a spare room. (build)",
+          "choices": [
+            "would building",
+            "would built",
+            "would build"
+          ],
+          "answer": "would build",
+          "why": {
+            "en": "The imagined result uses 'would' plus base verb 'build', even when it comes before the if-clause.",
+            "zh": "即使想像中的結果放在 if 子句前，仍用 would 加動詞原形 build。"
+          }
+        },
+        {
+          "stem": "I do not own a tablet. Give a negative imagined result: If I had my own tablet, I ____ my sister's. (not borrow)",
+          "choices": [
+            "would not borrow",
+            "would not borrowed",
+            "not borrowing"
+          ],
+          "answer": "would not borrow",
+          "why": {
+            "en": "The negative imagined result uses 'would not' followed by the base verb 'borrow'.",
+            "zh": "想像中的否定結果用 would not 加動詞原形 borrow。"
+          }
+        },
+        {
+          "stem": "Ask about an imagined choice: If you could learn any instrument, which one ____? (you / choose)",
+          "choices": [
+            "are you choose",
+            "would you choose",
+            "would you choosing"
+          ],
+          "answer": "would you choose",
+          "why": {
+            "en": "The imagined ability in 'if you could' leads to a question with would + you + base verb 'choose'.",
+            "zh": "If you could 表達想像中的能力，因此結果問句用 would 加 you 再加動詞原形 choose。"
+          }
+        },
+        {
+          "stem": "'I'd invite the whole class if I lived in a larger flat.' What does I'd mean in this sentence?",
+          "choices": [
+            "I did",
+            "I had",
+            "I would"
+          ],
+          "answer": "I would",
+          "why": {
+            "en": "Before the base verb 'invite', I'd means 'I would' and expresses the result of the imagined larger flat.",
+            "zh": "在動詞原形 invite 前，I'd 代表 I would，表達想像中住在較大單位的結果。"
+          }
+        }
+      ]
+    }
+  ]
+}

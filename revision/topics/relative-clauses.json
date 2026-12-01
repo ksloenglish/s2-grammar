@@ -1,0 +1,645 @@
+{
+  "key": "relative-clauses",
+  "title": {
+    "en": "Relative Clauses",
+    "zh": "關係子句"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Choose the Linking Word",
+        "zh": "選擇連接詞"
+      },
+      "rule": {
+        "en": "Find the noun both sentences share. Is it a person, a thing, an owner, a place or a time? Then check what the linking word does in the second sentence.",
+        "zh": "找出兩句共同提到的名詞。它是人、事物、物主、地點，還是時間？再看關係詞在第二句取代哪一部分。"
+      },
+      "examples": [
+        {
+          "sentence": "We chose a campsite which has showers. We chose a campsite where we can cook dinner.",
+          "note": {
+            "en": "Which is the subject of has; where means at the campsite and keeps we as the subject.",
+            "zh": "Which 是 has 的主語；where 表示「在營地」，子句仍以 we 作主語。"
+          }
+        },
+        {
+          "sentence": "I joined a club whose logo is a green leaf.",
+          "note": {
+            "en": "The logo belongs to the club; whose can show possession for things as well as people.",
+            "zh": "標誌屬於這個學會；whose 可表示人物或事物的所屬關係。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Clue in the second sentence",
+            "zh": "第二句的線索"
+          },
+          {
+            "en": "Linking word and role",
+            "zh": "連接詞及作用"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "A person does the action",
+              "zh": "人物做出動作"
+            },
+            {
+              "en": "who replaces that person",
+              "zh": "who 代替該人物"
+            }
+          ],
+          [
+            {
+              "en": "A thing does or receives the action",
+              "zh": "事物做出或承受動作"
+            },
+            {
+              "en": "which replaces that thing",
+              "zh": "which 代替該事物"
+            }
+          ],
+          [
+            {
+              "en": "his, her, its or a noun + 's",
+              "zh": "his、her、its 或名詞加 's"
+            },
+            {
+              "en": "whose + the thing belonging to it",
+              "zh": "whose 加所屬事物"
+            }
+          ],
+          [
+            {
+              "en": "there or then describes the action",
+              "zh": "there 或 then 說明動作的地點或時間"
+            },
+            {
+              "en": "where = there; when = then",
+              "zh": "where 對應地點；when 對應時間"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "The pupil ____ carries the class flag is in S2.",
+          "choices": [
+            "who",
+            "where",
+            "whose"
+          ],
+          "answer": "who",
+          "why": {
+            "en": "Who refers to the pupil and acts as the subject of carries.",
+            "zh": "Who 指該學生，並作 carries 的主語。"
+          }
+        },
+        {
+          "stem": "I spoke to a nurse ____ checks our eyes at school.",
+          "choices": [
+            "which",
+            "whose",
+            "who"
+          ],
+          "answer": "who",
+          "why": {
+            "en": "The nurse is a person doing the checking, so use who.",
+            "zh": "護士是做出檢查動作的人，因此用 who。"
+          }
+        },
+        {
+          "stem": "The board game ____ includes a map is on my desk.",
+          "choices": [
+            "where",
+            "which",
+            "whose"
+          ],
+          "answer": "which",
+          "why": {
+            "en": "Which refers to the game and is the subject of includes.",
+            "zh": "Which 指該桌上遊戲，並作 includes 的主語。"
+          }
+        },
+        {
+          "stem": "This is the bus stop ____ has a red roof.",
+          "choices": [
+            "which",
+            "where",
+            "when"
+          ],
+          "answer": "which",
+          "why": {
+            "en": "The bus stop itself has the roof, so which must be the subject of has.",
+            "zh": "有屋頂的是巴士站本身，因此用 which 作 has 的主語。"
+          }
+        },
+        {
+          "stem": "The boy ____ lunch box is blue sits beside me.",
+          "choices": [
+            "who",
+            "which",
+            "whose"
+          ],
+          "answer": "whose",
+          "why": {
+            "en": "The lunch box belongs to the boy, so use whose before lunch box.",
+            "zh": "飯盒屬於該男孩，因此在 lunch box 前用 whose。"
+          }
+        },
+        {
+          "stem": "We visited a school ____ playground has two basketball courts.",
+          "choices": [
+            "which",
+            "whose",
+            "who"
+          ],
+          "answer": "whose",
+          "why": {
+            "en": "The playground belongs to the school, so whose shows the connection.",
+            "zh": "操場屬於該學校，因此用 whose 表示所屬關係。"
+          }
+        },
+        {
+          "stem": "This is the bus stop ____ we wait for the number 8 bus.",
+          "choices": [
+            "where",
+            "which",
+            "whose"
+          ],
+          "answer": "where",
+          "why": {
+            "en": "We wait at the bus stop, so where gives the place of the action.",
+            "zh": "我們在該巴士站等車，因此用 where 表示動作發生的地點。"
+          }
+        },
+        {
+          "stem": "The kitchen ____ we make sandwiches is next to the hall.",
+          "choices": [
+            "when",
+            "which",
+            "where"
+          ],
+          "answer": "where",
+          "why": {
+            "en": "We make sandwiches in the kitchen, so where links the action to that place.",
+            "zh": "我們在廚房做三文治，因此用 where 把動作連繫到該地點。"
+          }
+        },
+        {
+          "stem": "Friday is the day ____ our chess club meets after school.",
+          "choices": [
+            "where",
+            "when",
+            "whose"
+          ],
+          "answer": "when",
+          "why": {
+            "en": "The club meets on that day, so when gives the time of the action.",
+            "zh": "學會在該天聚會，因此用 when 表示動作發生的時間。"
+          }
+        },
+        {
+          "stem": "Monday is the day ____ comes after Sunday.",
+          "choices": [
+            "when",
+            "where",
+            "which"
+          ],
+          "answer": "which",
+          "why": {
+            "en": "Which replaces the day as the subject of comes; when would describe when an action happens.",
+            "zh": "Which 代替 the day 作 comes 的主語；when 則表示動作發生的時間。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Build the Clause",
+        "zh": "組成關係子句"
+      },
+      "rule": {
+        "en": "Remove only the part the linking word replaces. Keep the other words in statement order. Compare She plays chess with who plays chess: do not keep she as well.",
+        "zh": "只刪去關係詞所取代的部分。其他字保留陳述句語序。比較 She plays chess 和 who plays chess：不要再保留 she。"
+      },
+      "examples": [
+        {
+          "sentence": "I found a jacket. It had been left on a bench. → I found a jacket which had been left on a bench.",
+          "note": {
+            "en": "Which replaces It; keep the whole passive verb group had been left.",
+            "zh": "Which 代替 It；保留完整的被動語態動詞組 had been left。"
+          }
+        },
+        {
+          "sentence": "This is the garden. We grow herbs there. → This is the garden where we grow herbs.",
+          "note": {
+            "en": "Where replaces there, not we; the people doing the action remain the subject.",
+            "zh": "Where 代替 there，而非 we；做出動作的人仍是子句的主語。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Second sentence",
+            "zh": "第二句"
+          },
+          {
+            "en": "Relative clause",
+            "zh": "關係子句"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "She can draw cartoons.",
+              "zh": "She 是重複提及的人物。"
+            },
+            {
+              "en": "who can draw cartoons",
+              "zh": "刪去 She，保留 can draw。"
+            }
+          ],
+          [
+            {
+              "en": "His bag has a yellow zip.",
+              "zh": "His 表示該人物的所屬關係。"
+            },
+            {
+              "en": "whose bag has a yellow zip",
+              "zh": "用 whose 代替 His，保留 bag。"
+            }
+          ],
+          [
+            {
+              "en": "Our class eats there.",
+              "zh": "There 指重複提及的地點。"
+            },
+            {
+              "en": "where our class eats",
+              "zh": "刪去 there，保留主語 our class。"
+            }
+          ],
+          [
+            {
+              "en": "The shop opens then.",
+              "zh": "Then 指重複提及的時間。"
+            },
+            {
+              "en": "when the shop opens",
+              "zh": "刪去 then，保留主語 the shop。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Combine using who: I met a pupil. The pupil walks to school. Choose the relative clause.",
+          "choices": [
+            "who the pupil walks to school",
+            "who walks to school",
+            "who walks the pupil to school"
+          ],
+          "answer": "who walks to school",
+          "why": {
+            "en": "Who replaces The pupil as the subject, so only walks to school follows it.",
+            "zh": "Who 代替 The pupil 作主語，因此後面只保留 walks to school。"
+          }
+        },
+        {
+          "stem": "Combine using which: We tried a new app. It can record our voices. Choose the relative clause.",
+          "choices": [
+            "which it can record our voices",
+            "which can our voices record",
+            "which can record our voices"
+          ],
+          "answer": "which can record our voices",
+          "why": {
+            "en": "Which replaces It, while can stays before the main verb record.",
+            "zh": "Which 代替 It，而 can 仍放在主要動詞 record 前。"
+          }
+        },
+        {
+          "stem": "Combine using whose: I thanked a girl. Her notes helped me revise. Choose the relative clause.",
+          "choices": [
+            "whose notes helped me revise",
+            "whose her notes helped me revise",
+            "whose helped me revise notes"
+          ],
+          "answer": "whose notes helped me revise",
+          "why": {
+            "en": "Whose replaces Her, but notes remains the subject of helped.",
+            "zh": "Whose 代替 Her，但 notes 仍是 helped 的主語。"
+          }
+        },
+        {
+          "stem": "Combine using whose: We entered a building. Its windows were broken. Choose the relative clause.",
+          "choices": [
+            "whose its windows were broken",
+            "whose windows were broken",
+            "whose were broken windows"
+          ],
+          "answer": "whose windows were broken",
+          "why": {
+            "en": "Whose replaces Its, and windows stays before were broken.",
+            "zh": "Whose 代替 Its，而 windows 仍放在 were broken 前。"
+          }
+        },
+        {
+          "stem": "Combine using where: This is the canteen. We eat lunch there. Choose the relative clause.",
+          "choices": [
+            "where we eat lunch there",
+            "where eat lunch",
+            "where we eat lunch"
+          ],
+          "answer": "where we eat lunch",
+          "why": {
+            "en": "Where replaces there, but we is still needed as the subject of eat.",
+            "zh": "Where 代替 there，但仍須保留 we 作 eat 的主語。"
+          }
+        },
+        {
+          "stem": "Combine using when: Tuesday is the day. Our club meets then. Choose the relative clause.",
+          "choices": [
+            "when our club meets",
+            "when our club meets then",
+            "when meets our club"
+          ],
+          "answer": "when our club meets",
+          "why": {
+            "en": "When replaces then, and our club remains before its verb meets.",
+            "zh": "When 代替 then，而 our club 仍放在動詞 meets 前。"
+          }
+        },
+        {
+          "stem": "Combine using which: The cups are dry now. They were washed this morning. Choose the relative clause.",
+          "choices": [
+            "which they were washed this morning",
+            "which were washed this morning",
+            "which washed were this morning"
+          ],
+          "answer": "which were washed this morning",
+          "why": {
+            "en": "Which replaces They, and the passive verb group keeps the order were washed.",
+            "zh": "Which 代替 They，而被動語態動詞組保留 were washed 的次序。"
+          }
+        },
+        {
+          "stem": "Combine using who: I helped a classmate. She had already finished her poster. Choose the relative clause.",
+          "choices": [
+            "who she had already finished her poster",
+            "who had already her poster finished",
+            "who had already finished her poster"
+          ],
+          "answer": "who had already finished her poster",
+          "why": {
+            "en": "Who replaces She, while had already finished and its object keep their original order.",
+            "zh": "Who 代替 She，而 had already finished 及其賓語保留原有次序。"
+          }
+        },
+        {
+          "stem": "Combine using which: The door looked bright. It had been painted green. Choose the relative clause.",
+          "choices": [
+            "which had been painted green",
+            "which it had been painted green",
+            "which had painted been green"
+          ],
+          "answer": "which had been painted green",
+          "why": {
+            "en": "Which replaces It, and had been painted keeps the complete passive verb group in its original order.",
+            "zh": "Which 代替 It，而 had been painted 保留完整被動語態動詞組的原有次序。"
+          }
+        },
+        {
+          "stem": "Combine using where: This is the square. I usually meet my friends there. Choose the relative clause.",
+          "choices": [
+            "where do I usually meet my friends",
+            "where I usually meet my friends",
+            "where I usually meet my friends there"
+          ],
+          "answer": "where I usually meet my friends",
+          "why": {
+            "en": "Where replaces there, and the clause keeps statement order rather than question order.",
+            "zh": "Where 代替 there，而子句須用陳述句語序，不用疑問句語序。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Place and Finish the Clause",
+        "zh": "放好子句，完成句子"
+      },
+      "rule": {
+        "en": "Put the clause just after the noun it describes. If it tells us which one, use no commas. If it only adds extra information, separate it with commas.",
+        "zh": "把子句放在它描述的名詞後。子句若說明「哪一個」，便不用逗號；若只是補充資料，便用逗號分隔。"
+      },
+      "examples": [
+        {
+          "sentence": "I lent a camera which takes clear photos to Dan.",
+          "note": {
+            "en": "The clause describes the camera, so it comes before to Dan; Dan still receives the camera.",
+            "zh": "子句修飾 camera，因此放在 to Dan 前；相機仍是借給 Dan 的。"
+          }
+        },
+        {
+          "sentence": "Ms Chan, who enjoys cycling, joined the ride.",
+          "note": {
+            "en": "Here Ms Chan already identifies the teacher, and the clause adds information, so two commas enclose it.",
+            "zh": "這裏 Ms Chan 已明確指出是哪位老師，子句只補充資料，因此前後各加一個逗號。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Decision cue",
+            "zh": "判斷線索"
+          },
+          {
+            "en": "What to do",
+            "zh": "處理方法"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "The shared noun is the first sentence's subject",
+              "zh": "共同名詞是第一句的主語"
+            },
+            {
+              "en": "Insert after that noun, before its main verb",
+              "zh": "放在該名詞後、主句動詞前"
+            }
+          ],
+          [
+            {
+              "en": "The shared noun comes before another phrase",
+              "zh": "共同名詞後還有其他詞組"
+            },
+            {
+              "en": "Insert after that noun and keep the later phrase",
+              "zh": "放在該名詞後，保留後面的詞組"
+            }
+          ],
+          [
+            {
+              "en": "The clause tells us which one",
+              "zh": "子句用來辨認是哪一個"
+            },
+            {
+              "en": "Do not add commas",
+              "zh": "不加逗號"
+            }
+          ],
+          [
+            {
+              "en": "The noun is identified; the clause adds information",
+              "zh": "名詞所指已明確；子句只補充資料"
+            },
+            {
+              "en": "Put a comma before the clause; add another if the main sentence continues",
+              "zh": "在子句前加逗號；若後面仍有主句內容，再加一個逗號"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "The pupil won a prize. The pupil made a paper boat. Where should who made a paper boat go in the first sentence?",
+          "choices": [
+            "After The pupil",
+            "After won",
+            "After a prize"
+          ],
+          "answer": "After The pupil",
+          "why": {
+            "en": "The clause describes the pupil, so it goes after that noun and before won a prize.",
+            "zh": "子句修飾該學生，因此放在 The pupil 後、won a prize 前。"
+          }
+        },
+        {
+          "stem": "I gave a torch to May. The torch runs on batteries. Where should which runs on batteries go?",
+          "choices": [
+            "After I",
+            "After May",
+            "After a torch"
+          ],
+          "answer": "After a torch",
+          "why": {
+            "en": "The clause describes the torch, and to May must remain after it to show the receiver.",
+            "zh": "子句修飾電筒，而 to May 須保留在子句後，說明誰收到電筒。"
+          }
+        },
+        {
+          "stem": "The boy carries a drum. The boy's sister is in our class. Where should whose sister is in our class go?",
+          "choices": [
+            "After a drum",
+            "After The boy",
+            "After carries"
+          ],
+          "answer": "After The boy",
+          "why": {
+            "en": "Whose links the sister to the boy, so the clause must follow The boy.",
+            "zh": "Whose 表示姐姐或妹妹與該男孩的關係，因此子句須放在 The boy 後。"
+          }
+        },
+        {
+          "stem": "The shelter is near our school. We wait for our parents at the shelter. Where should where we wait for our parents go in the first sentence?",
+          "choices": [
+            "After The shelter",
+            "After is",
+            "After our school"
+          ],
+          "answer": "After The shelter",
+          "why": {
+            "en": "The waiting happens at the shelter, so the clause follows The shelter rather than our school.",
+            "zh": "等候的地點是該避雨亭，因此子句放在 The shelter 後，而非 our school 後。"
+          }
+        },
+        {
+          "stem": "We collected food on Sunday. Our school held a charity fair then. Where should when our school held a charity fair go?",
+          "choices": [
+            "After food",
+            "After We",
+            "After Sunday"
+          ],
+          "answer": "After Sunday",
+          "why": {
+            "en": "Then refers to Sunday, so the time clause must follow Sunday.",
+            "zh": "Then 指星期日，因此表示時間的子句須放在 Sunday 後。"
+          }
+        },
+        {
+          "stem": "I showed a photo to my cousin. The photo's colours were bright. Choose the sentence that keeps both meanings.",
+          "choices": [
+            "I showed a photo to my cousin whose colours were bright.",
+            "I showed a photo whose colours were bright to my cousin.",
+            "I showed a photo whose colours were bright."
+          ],
+          "answer": "I showed a photo whose colours were bright to my cousin.",
+          "why": {
+            "en": "The clause must describe the photo, and to my cousin must remain to say who saw it.",
+            "zh": "子句須修飾照片，並保留 to my cousin，說明照片是給誰看的。"
+          }
+        },
+        {
+          "stem": "Several pupils are waiting. Only one has a red cap. Choose the sentence that uses the clause to identify that pupil.",
+          "choices": [
+            "The pupil who has a red cap can enter first.",
+            "The pupil, who has a red cap, can enter first.",
+            "The pupil who has a red cap, can enter first."
+          ],
+          "answer": "The pupil who has a red cap can enter first.",
+          "why": {
+            "en": "The clause picks out one pupil from several, so it follows pupil without commas.",
+            "zh": "子句從多名學生中指出其中一人，因此緊接 pupil，並不加逗號。"
+          }
+        },
+        {
+          "stem": "The coach is already identified. Add who teaches PE as extra information to The coach smiled. Choose the correctly punctuated sentence.",
+          "choices": [
+            "The coach, who teaches PE smiled.",
+            "The coach who teaches PE, smiled.",
+            "The coach, who teaches PE, smiled."
+          ],
+          "answer": "The coach, who teaches PE, smiled.",
+          "why": {
+            "en": "The extra-information clause is in the middle, so a comma is needed on each side.",
+            "zh": "補充資料的子句位於句中，因此前後各須一個逗號。"
+          }
+        },
+        {
+          "stem": "The school has only one library, already identified. Add which opens at eight as extra information to We visited the library. Choose the correctly punctuated sentence.",
+          "choices": [
+            "We visited, the library which opens at eight.",
+            "We visited the library, which opens at eight.",
+            "We visited the library which, opens at eight."
+          ],
+          "answer": "We visited the library, which opens at eight.",
+          "why": {
+            "en": "The extra-information clause comes at the end, so put one comma before which.",
+            "zh": "補充資料的子句位於句末，因此在 which 前加一個逗號。"
+          }
+        },
+        {
+          "stem": "Two rooms are available. We need to identify the one used for sewing. Combine: The room is upstairs. We sew bags there.",
+          "choices": [
+            "The room where we sew bags is upstairs.",
+            "The room where we sew bags there is upstairs.",
+            "The room where we sew bags upstairs."
+          ],
+          "answer": "The room where we sew bags is upstairs.",
+          "why": {
+            "en": "Where replaces there, and the identifying clause follows room before the main verb is.",
+            "zh": "Where 代替 there，而用來辨認房間的子句須放在 room 後、主句動詞 is 前。"
+          }
+        }
+      ]
+    }
+  ]
+}

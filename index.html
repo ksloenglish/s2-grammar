@@ -9,9 +9,10 @@
 <meta property="og:description" content="Practise grammar with fresh questions every time. Keep practising and beat your best score!">
 <meta property="og:type" content="website">
 <link rel="icon" type="image/png" href="KSLoEnglish(Blue).png">
-<link rel="stylesheet" href="style.css?v=v261201-223011">
-<link rel="stylesheet" href="assets/arcade-home.css?rev=v261201-223011">
-<link rel="stylesheet" href="assets/arcade-play.css?rev=v261201-223011">
+<link rel="stylesheet" href="style.css?v=v261201-234957">
+<link rel="stylesheet" href="assets/arcade-home.css?rev=v261201-234957">
+<link rel="stylesheet" href="assets/arcade-play.css?rev=v261201-234957">
+<link rel="stylesheet" href="revision/revision.css?rev=v261201-234957">
 </head>
 <body>
 <!-- ========== TOP BAR ========== -->
@@ -63,9 +64,10 @@
       <span class="btn-start-text">Select a Quest to Begin</span>
       <span class="btn-start-glow" aria-hidden="true"></span>
     </button>
+    <button type="button" id="btn-revision" class="revision-launch" disabled aria-describedby="launch-note"><span aria-hidden="true" class="revision-book-icon">▤</span> Revision notes</button>
     <a class="practice-shortcut" href="#mistake-practice">Mistake Practice <span aria-hidden="true">↗</span></a>
   </div>
-  <p class="launch-note" id="launch-note">Choose a topic to begin. Passage quests use one complete exercise; question-based quests let you choose the length.</p>
+  <p class="launch-note" id="launch-note">Choose a topic to revise or start an exercise. Revision is untimed; you do not need to choose a question count.</p>
 
   <section class="mistake-panel" id="mistake-practice" aria-labelledby="mistake-heading">
     <div class="mistake-header">
@@ -80,6 +82,9 @@
     <p id="mistake-status" class="mistake-status" role="status"></p>
   </section>
 </main>
+
+<!-- Separate learning space: never part of challenge scores or Mistake Practice. -->
+<main id="screen-revision" class="screen" aria-label="Topic revision"></main>
 
 <!-- ========== EXERCISE SCREEN ========== -->
 <main id="screen-exercise" class="screen">
@@ -284,12 +289,13 @@
 
 <!-- ========== FOOTER ========== -->
 <footer class="site-footer">
-  <div style="font-size:0.7rem;color:var(--text-muted);opacity:0.5;margin-bottom:4px;">v261201-223011</div>
+  <div style="font-size:0.7rem;color:var(--text-muted);opacity:0.5;margin-bottom:4px;">v261201-234957</div>
   &copy; <span id="yr"></span> K S Lo English. All Rights Reserved.
 </footer>
 
-<script src="data.js?v=v261201-223011"></script>
-<script src="mistakes.js?v=v261201-223011"></script>
-<script src="app.js?v=v261201-223011"></script>
+<script src="data.js?v=v261201-234957"></script>
+<script src="mistakes.js?v=v261201-234957"></script>
+<script src="revision/revision.js?rev=v261201-234957"></script>
+<script src="app.js?v=v261201-234957"></script>
 </body>
 </html>

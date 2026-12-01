@@ -1,0 +1,660 @@
+{
+  "key": "present-perfect",
+  "title": {
+    "en": "The Present Perfect",
+    "zh": "現在完成式"
+  },
+  "pattern": {
+    "formula": {
+      "en": "have or has + past participle (PP)",
+      "zh": "have 或 has + 過去分詞（PP）"
+    },
+    "example": [
+      "Maya ",
+      "has written",
+      " a story."
+    ],
+    "note": {
+      "en": "Maya is one person, so use has. Written is the PP of write.",
+      "zh": "Maya 是第三人稱單數，所以用 has。written 是 write 的過去分詞。"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Build the Verb Form",
+        "zh": "掌握動詞結構"
+      },
+      "rule": {
+        "en": "Use have with I, you, we and they. Use has with he, she and it. To make a negative, add not after have or has. To ask a question, put have or has before the subject.",
+        "zh": "I、you、we、they 配 have；he、she、it 配 has。否定句在 have 或 has 後加 not；疑問句把 have 或 has 放在主語前。"
+      },
+      "examples": [
+        {
+          "sentence": "The two players have chosen their team name.",
+          "note": {
+            "en": "Two players take have; chosen is the past participle of choose, not chose.",
+            "zh": "Two players 是複數主語，用 have；choose 的過去分詞是 chosen，不是 chose。"
+          }
+        },
+        {
+          "sentence": "Has Amy finished her poster? She has not finished it yet.",
+          "note": {
+            "en": "Amy takes has; the question starts with has, while the negative puts not after has.",
+            "zh": "Amy 是單數主語，用 has；疑問句以 Has 開始，否定句則在 has 後加 not。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Verb family",
+            "zh": "動詞類型"
+          },
+          {
+            "en": "Base → past → past participle",
+            "zh": "原形 → 過去式 → 過去分詞"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Regular",
+              "zh": "規則動詞"
+            },
+            {
+              "en": "help → helped → helped",
+              "zh": "help → helped → helped"
+            }
+          ],
+          [
+            {
+              "en": "Different past and participle",
+              "zh": "過去式與分詞不同"
+            },
+            {
+              "en": "drink → drank → drunk",
+              "zh": "drink → drank → drunk"
+            }
+          ],
+          [
+            {
+              "en": "Participle matches the base",
+              "zh": "分詞與原形相同"
+            },
+            {
+              "en": "run → ran → run",
+              "zh": "run → ran → run"
+            }
+          ],
+          [
+            {
+              "en": "All three forms match",
+              "zh": "三種形式相同"
+            },
+            {
+              "en": "put → put → put",
+              "zh": "put → put → put"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Use the present perfect of help: We ____ three younger pupils with their homework.",
+          "choices": [
+            "have helped",
+            "have help",
+            "has helped"
+          ],
+          "answer": "have helped",
+          "why": {
+            "en": "The present perfect uses have with we and the past participle helped.",
+            "zh": "主語 we 配 have，再加 help 的過去分詞 helped，構成現在完成式。"
+          }
+        },
+        {
+          "stem": "Use the present perfect of drink: Ben ____ all the water in his bottle.",
+          "choices": [
+            "has drank",
+            "has drunk",
+            "has drink"
+          ],
+          "answer": "has drunk",
+          "why": {
+            "en": "After has, drink needs its past participle drunk rather than its past form drank.",
+            "zh": "has 後要用 drink 的過去分詞 drunk，而不是過去式 drank。"
+          }
+        },
+        {
+          "stem": "Use the present perfect of run: I ____ five kilometres for the school charity.",
+          "choices": [
+            "have ran",
+            "was ran",
+            "have run"
+          ],
+          "answer": "have run",
+          "why": {
+            "en": "Run has the same base form and past participle, so have run is correctly formed.",
+            "zh": "run 的原形和過去分詞相同，所以 have run 是正確結構。"
+          }
+        },
+        {
+          "stem": "Use the present perfect of put: Sara ____ the sports bags by the door.",
+          "choices": [
+            "has put",
+            "put",
+            "was put"
+          ],
+          "answer": "has put",
+          "why": {
+            "en": "Put does not change as a past participle, but the requested present perfect still needs has.",
+            "zh": "put 的過去分詞不變，但題目要求現在完成式，仍須加 has。"
+          }
+        },
+        {
+          "stem": "Use the negative present perfect of break: I ____ any of the bowls.",
+          "choices": [
+            "have not broke",
+            "have not broken",
+            "have not break"
+          ],
+          "answer": "have not broken",
+          "why": {
+            "en": "The negative present perfect puts not after have and uses the past participle broken.",
+            "zh": "現在完成式的否定結構是 have not 加過去分詞 broken。"
+          }
+        },
+        {
+          "stem": "Use the negative simple past of take: Yesterday, we ____ the lift because it was broken.",
+          "choices": [
+            "were not take",
+            "have not taken",
+            "did not take"
+          ],
+          "answer": "did not take",
+          "why": {
+            "en": "Yesterday sets a finished past time, and did not is followed by the base form take.",
+            "zh": "Yesterday 表示已結束的過去時間，did not 後要用原形 take。"
+          }
+        },
+        {
+          "stem": "Use a present-perfect question: ____ your own story for the school magazine?",
+          "choices": [
+            "Have you ever written",
+            "Have you ever wrote",
+            "Were you ever wrote"
+          ],
+          "answer": "Have you ever written",
+          "why": {
+            "en": "A present-perfect question uses have before you and the past participle written after the subject and ever.",
+            "zh": "現在完成式疑問句把 have 放在 you 前，並在主語和 ever 後使用過去分詞 written。"
+          }
+        },
+        {
+          "stem": "Ask about a completed action using the present perfect: ____ the new song?",
+          "choices": [
+            "Has your sister learn",
+            "Has your sister learnt",
+            "Was your sister learn"
+          ],
+          "answer": "Has your sister learnt",
+          "why": {
+            "en": "Your sister takes has, and learnt is a British English past participle of learn.",
+            "zh": "Your sister 配 has，而 learnt 是英式英語中 learn 的過去分詞。"
+          }
+        },
+        {
+          "stem": "Choose the correctly formed present-perfect sentence about a ticket purchase.",
+          "choices": [
+            "The boys have buy their tickets.",
+            "The boys were buy their tickets.",
+            "The boys have bought their tickets."
+          ],
+          "answer": "The boys have bought their tickets.",
+          "why": {
+            "en": "Bought is both the past form and the past participle of buy, so it is correct after have.",
+            "zh": "bought 既是 buy 的過去式，也是過去分詞，因此可以接在 have 後。"
+          }
+        },
+        {
+          "stem": "Use the present perfect of be: I ____ a library helper for two months and still enjoy the job.",
+          "choices": [
+            "have been",
+            "have was",
+            "was be"
+          ],
+          "answer": "have been",
+          "why": {
+            "en": "The past participle of be is been, so the present-perfect form with I is have been.",
+            "zh": "be 的過去分詞是 been，所以主語 I 的現在完成式是 have been。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Choose the Time Meaning",
+        "zh": "分辨時間含義"
+      },
+      "rule": {
+        "en": "Is the past connected to now? Use the present perfect for an experience, a result now, or something that is still true. Use the past simple for an event at a finished past time.",
+        "zh": "過去的事與現在有關嗎？經歷、現在的結果或延續至今的情況可用現在完成式。在已結束的過去時間發生的事，用一般過去式。"
+      },
+      "examples": [
+        {
+          "sentence": "I have known Leo for three years, and we are still friends.",
+          "note": {
+            "en": "For gives a length of time; knowing Leo continues now, so have known links past and present.",
+            "zh": "for 表示一段時間；認識 Leo 的狀態持續至今，所以 have known 連繫過去和現在。"
+          }
+        },
+        {
+          "sentence": "I played badminton for two years, until I stopped last June.",
+          "note": {
+            "en": "For does not choose the tense by itself; stopped last June shows that this period is over.",
+            "zh": "不能單憑 for 決定時態；stopped last June 表明這段打羽毛球的時間已結束。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Clue",
+            "zh": "線索"
+          },
+          {
+            "en": "Meaning to check",
+            "zh": "要判斷的意思"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "since / for",
+              "zh": "since / for"
+            },
+            {
+              "en": "Since marks a starting point; for gives a length, which may be finished or continuing.",
+              "zh": "since 指起點；for 指長度，而該時段可能已結束，也可能仍持續。"
+            }
+          ],
+          [
+            {
+              "en": "ever / never",
+              "zh": "ever / never"
+            },
+            {
+              "en": "Ever asks about any experience; never means no experience in the stated period.",
+              "zh": "ever 問有沒有任何經驗；never 表示在所述時段內從未有該經驗。"
+            }
+          ],
+          [
+            {
+              "en": "already / just / yet",
+              "zh": "already / just / yet"
+            },
+            {
+              "en": "Already means before now; just means very recently; yet asks or says whether an expected action has happened by now.",
+              "zh": "already 表示已經；just 表示剛剛；yet 用來問或說明預期的事情到現在是否已發生。"
+            }
+          ],
+          [
+            {
+              "en": "so far / last night / ago",
+              "zh": "so far / last night / ago"
+            },
+            {
+              "en": "So far counts up to now; last night and ago locate an event at a finished past time.",
+              "zh": "so far 表示截至現在；last night 和 ago 把事件放在已結束的過去時間。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Rita says, 'I have never used a sewing machine in my life so far.' What does she mean?",
+          "choices": [
+            "She used one yesterday.",
+            "She has no experience of using one up to now.",
+            "She will certainly never use one."
+          ],
+          "answer": "She has no experience of using one up to now.",
+          "why": {
+            "en": "Never with in my life so far describes no past experience up to now, not a promise about the future.",
+            "zh": "never 配 in my life so far 表示截至現在沒有該經驗，並不是對未來的承諾。"
+          }
+        },
+        {
+          "stem": "Choose the sentence that gives a total from the start of the sale up to now.",
+          "choices": [
+            "We sold twelve badges at yesterday's sale.",
+            "We will sell twelve badges tomorrow.",
+            "We have sold twelve badges so far."
+          ],
+          "answer": "We have sold twelve badges so far.",
+          "why": {
+            "en": "So far with have sold gives the number sold up to now rather than a finished sale or a future plan.",
+            "zh": "so far 配 have sold 表示截至現在售出的數量，而非已結束的售賣活動或未來計劃。"
+          }
+        },
+        {
+          "stem": "My cousin ____ her first race in 2021.",
+          "choices": [
+            "won",
+            "has won",
+            "was win"
+          ],
+          "answer": "won",
+          "why": {
+            "en": "In 2021 locates the completed race at a finished past time, so use won.",
+            "zh": "In 2021 把已完成的賽事放在已結束的過去時間，因此用 won。"
+          }
+        },
+        {
+          "stem": "Ken ____ a bike for several years, until he sold it last winter.",
+          "choices": [
+            "has had",
+            "had",
+            "was have"
+          ],
+          "answer": "had",
+          "why": {
+            "en": "Until he sold it last winter ends the period of ownership, so for several years does not require the present perfect.",
+            "zh": "until he sold it last winter 表明擁有單車的時段已結束，因此 for several years 不一定要配現在完成式。"
+          }
+        },
+        {
+          "stem": "Use the present perfect for an ongoing state: We ____ in this flat since 2020, and it is still our home.",
+          "choices": [
+            "have live",
+            "were live",
+            "have lived"
+          ],
+          "answer": "have lived",
+          "why": {
+            "en": "Since 2020 gives the starting point of a state that continues now, and have needs lived.",
+            "zh": "Since 2020 指出持續至今的居住狀態的起點，have 後要用 lived。"
+          }
+        },
+        {
+          "stem": "Mia says, 'I have already packed my PE kit.' Which reply matches her meaning?",
+          "choices": [
+            "Good, that job is done now.",
+            "Please pack it for the first time tomorrow.",
+            "So you have not packed it yet."
+          ],
+          "answer": "Good, that job is done now.",
+          "why": {
+            "en": "Have already packed means the packing is complete before the present moment.",
+            "zh": "have already packed 表示收拾工作在目前這一刻之前已完成。"
+          }
+        },
+        {
+          "stem": "Use the present perfect to report a very recent action: The bell ____, so hurry to class.",
+          "choices": [
+            "has just rang",
+            "has just rung",
+            "has just ring"
+          ],
+          "answer": "has just rung",
+          "why": {
+            "en": "Just marks a very recent action, and the past participle of ring after has is rung.",
+            "zh": "just 表示剛剛發生的動作，has 後要用 ring 的過去分詞 rung。"
+          }
+        },
+        {
+          "stem": "Dan says, 'I have not sent the form yet.' What is still true now?",
+          "choices": [
+            "He sent the form last night.",
+            "He has decided never to send it.",
+            "He has not sent the form by now."
+          ],
+          "answer": "He has not sent the form by now.",
+          "why": {
+            "en": "Not sent yet means the expected action has not happened by now, without ruling out sending it later.",
+            "zh": "not sent yet 表示預期的動作到現在仍未完成，但不代表以後不會寄出。"
+          }
+        },
+        {
+          "stem": "Choose the question about any camping experience in a person's life up to now.",
+          "choices": [
+            "Have you ever camped on an island?",
+            "Did you camp on an island last July?",
+            "Will you camp on an island next July?"
+          ],
+          "answer": "Have you ever camped on an island?",
+          "why": {
+            "en": "Have you ever camped asks about experience up to now without naming a finished trip or a future trip.",
+            "zh": "Have you ever camped 問截至現在有沒有該經驗，沒有指定已結束或未來的一次旅程。"
+          }
+        },
+        {
+          "stem": "Use the present perfect to describe a result now: I ____ my glasses; they are not in my bag, so I cannot read the board.",
+          "choices": [
+            "have lose",
+            "have lost",
+            "was lose"
+          ],
+          "answer": "have lost",
+          "why": {
+            "en": "The missing glasses affect reading now, and the present perfect uses the past participle lost.",
+            "zh": "眼鏡不見了，影響現在看黑板；現在完成式要用過去分詞 lost。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Follow the Whole Context",
+        "zh": "留意整體語境"
+      },
+      "rule": {
+        "en": "Read the sentence before the gap. Is it still the same past event, or is the writer talking about now? Inside a quotation, use the speaker’s time.",
+        "zh": "先讀空格前一句：仍在說同一件過去的事，還是已轉到現在？引號內的話要以說話者當時的時間為準。"
+      },
+      "examples": [
+        {
+          "sentence": "Since we moved here in 2023, I have practised the piano every week.",
+          "note": {
+            "en": "Moved names the past starting event; have practised sums up repeated practice to now, and have been practising can also describe that activity.",
+            "zh": "moved 指過去的起點；have practised 概括截至現在的反覆練習，have been practising 也可描述這項持續活動。"
+          }
+        },
+        {
+          "sentence": "Yesterday, the teacher said, 'You have worked hard since Monday.'",
+          "note": {
+            "en": "Said belongs to yesterday; have worked connects Monday to the teacher's time of speaking, not today's reporting time.",
+            "zh": "said 屬於昨天；引語中的 have worked 把星期一連繫至老師說話的時刻，而非今天敘述的時刻。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Passage detail",
+            "zh": "篇章細節"
+          },
+          {
+            "en": "Decision",
+            "zh": "判斷方法"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "A date earlier in the paragraph",
+              "zh": "段落前文的日期"
+            },
+            {
+              "en": "If later actions belong to the same finished event, carry that past time forward.",
+              "zh": "如果後續動作屬於同一件已結束的事件，就沿用前文的過去時間。"
+            }
+          ],
+          [
+            {
+              "en": "A specific time today",
+              "zh": "今天內的指定時間"
+            },
+            {
+              "en": "A completed event at a stated past time can use the simple past even though today is not over.",
+              "zh": "即使今天尚未結束，在指定的過去時刻已完成的事件仍可用簡單過去式。"
+            }
+          ],
+          [
+            {
+              "en": "Inside quotation marks",
+              "zh": "引號內的說話"
+            },
+            {
+              "en": "Read now and since from the original speaker's time.",
+              "zh": "從原來說話者當時的角度理解 now 和 since。"
+            }
+          ],
+          [
+            {
+              "en": "Several possible English forms",
+              "zh": "英語可能有多種形式"
+            },
+            {
+              "en": "Check the requested tense and meaning; just or an unfinished term alone does not rule out every past form.",
+              "zh": "看清題目要求的時態和意思；不能單憑 just 或尚未結束的學期，就排除所有過去式。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Use the simple past for the starting event: Since Lily ____ the art club last October, she has learnt three new painting skills.",
+          "choices": [
+            "has joined",
+            "was join",
+            "joined"
+          ],
+          "answer": "joined",
+          "why": {
+            "en": "Joined names the finished event last October that starts the period measured by has learnt.",
+            "zh": "joined 指去年十月已完成的入會事件，是 has learnt 所涵蓋時段的起點。"
+          }
+        },
+        {
+          "stem": "Use the present perfect simple to sum up repeated practice: Since the music course began, I ____ the guitar every evening.",
+          "choices": [
+            "have practised",
+            "have practise",
+            "was practise"
+          ],
+          "answer": "have practised",
+          "why": {
+            "en": "Have practised uses the requested simple perfect to sum up repeated practice from the course's start to now.",
+            "zh": "have practised 符合題目要求，以現在完成式概括從課程開始至今的反覆練習。"
+          }
+        },
+        {
+          "stem": "Last Sunday, Omar visited his aunt. Before he left her flat that day, she ____ him a bag of oranges.",
+          "choices": [
+            "has given",
+            "gave",
+            "was gave"
+          ],
+          "answer": "gave",
+          "why": {
+            "en": "Before he left her flat that day keeps the gift inside the completed visit last Sunday, so use gave.",
+            "zh": "before he left her flat that day 把送橙的動作放在上星期日已結束的探訪中，所以用 gave。"
+          }
+        },
+        {
+          "stem": "It is six o'clock this evening. At eight o'clock this morning, I ____ my lunch box on the bus.",
+          "choices": [
+            "have left",
+            "was leave",
+            "left"
+          ],
+          "answer": "left",
+          "why": {
+            "en": "At eight o'clock this morning gives a specific past time for the completed event, even though today continues.",
+            "zh": "At eight o'clock this morning 指出已完成事件的具體過去時間，即使今天未結束，也用 left。"
+          }
+        },
+        {
+          "stem": "Yesterday, Zoe said, 'I ____ much more confident since my first drama lesson.' Complete her words using the present perfect.",
+          "choices": [
+            "have become",
+            "have became",
+            "was become"
+          ],
+          "answer": "have become",
+          "why": {
+            "en": "Inside Zoe's speech, have become links her first lesson to her time of speaking and uses the participle become.",
+            "zh": "在 Zoe 的引語內，have become 把第一課連繫至她說話的時刻，並使用過去分詞 become。"
+          }
+        },
+        {
+          "stem": "Before I started secondary school in 2024, I ____ that every lesson would be difficult; that belief ended during my first week.",
+          "choices": [
+            "have thought",
+            "thought",
+            "have think"
+          ],
+          "answer": "thought",
+          "why": {
+            "en": "The belief belongs to a finished period before secondary school, and the context says it ended.",
+            "zh": "這個想法屬於升中前已結束的時段，而且語境明確說明想法後來已改變。"
+          }
+        },
+        {
+          "stem": "A storm damaged our tent last August. We ____ to sleep in the village hall that night.",
+          "choices": [
+            "have had",
+            "were have",
+            "had"
+          ],
+          "answer": "had",
+          "why": {
+            "en": "That night refers back to last August, so had to expresses a need during that finished past event.",
+            "zh": "That night 指回去年八月的那一晚，所以 had to 表示該過去事件中的需要。"
+          }
+        },
+        {
+          "stem": "Use the negative present perfect: Our rabbit ____ much since it arrived yesterday, and we are watching it carefully.",
+          "choices": [
+            "has not eaten",
+            "has not ate",
+            "has not eat"
+          ],
+          "answer": "has not eaten",
+          "why": {
+            "en": "The sentence covers the period from arrival to now, and the negative perfect needs has not + eaten.",
+            "zh": "句子涵蓋兔子抵達至今的時段，否定完成式要用 has not 加 eaten。"
+          }
+        },
+        {
+          "stem": "It is still the spring term. Choose the sentence that reports one finished event at a specific time, rather than a total up to now.",
+          "choices": [
+            "We have collected forty books so far this term.",
+            "We collected forty books at yesterday's meeting.",
+            "We have collected forty books since the term began."
+          ],
+          "answer": "We collected forty books at yesterday's meeting.",
+          "why": {
+            "en": "Yesterday's meeting fixes a finished past event, while the other sentences measure collections up to now.",
+            "zh": "yesterday's meeting 指定一件已結束的過去事件，其餘兩句則計算截至現在收集的數量。"
+          }
+        },
+        {
+          "stem": "The trip is tomorrow. Ask about your two friends' ticket purchase using the present perfect: ____ their tickets yet?",
+          "choices": [
+            "Have your two friends buy",
+            "Has your two friends bought",
+            "Have your two friends bought"
+          ],
+          "answer": "Have your two friends bought",
+          "why": {
+            "en": "Yet asks whether the expected purchase has happened by now, and the plural subject takes have before it with bought afterwards.",
+            "zh": "yet 問預期的購票行動到現在是否已完成；複數主語前用 have，後接過去分詞 bought。"
+          }
+        }
+      ]
+    }
+  ]
+}

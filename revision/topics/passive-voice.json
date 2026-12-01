@@ -1,0 +1,650 @@
+{
+  "key": "passive-voice",
+  "title": {
+    "en": "Passive Voice",
+    "zh": "被動語態"
+  },
+  "pattern": {
+    "formula": {
+      "en": "be + past participle (PP)",
+      "zh": "be + 過去分詞（PP）"
+    },
+    "example": [
+      "The story ",
+      "was written",
+      " by Maya."
+    ],
+    "note": {
+      "en": "Was is the past form of be for one story. Written is the PP of write.",
+      "zh": "The story 是單數，這裏用 be 的過去式 was。written 是 write 的過去分詞。"
+    }
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Who Does the Action?",
+        "zh": "誰做出動作？"
+      },
+      "rule": {
+        "en": "Does the subject do the action or receive it? In Amy repairs the bikes, Amy does the work. In The bikes are repaired by Amy, the bikes receive the action.",
+        "zh": "主語是做動作的一方，還是接受動作的一方？Amy repairs the bikes 的主語 Amy 是修理的人；The bikes are repaired by Amy 的主語 the bikes 是被修理的東西。"
+      },
+      "examples": [
+        {
+          "sentence": "The librarian checks our cards every Monday.",
+          "note": {
+            "en": "The librarian does the checking, so checks is active.",
+            "zh": "圖書館管理員做出檢查的動作，所以用主動語態 checks。"
+          }
+        },
+        {
+          "sentence": "Our cards are checked every Monday.",
+          "note": {
+            "en": "The cards receive the action; the person doing it need not be named.",
+            "zh": "借書證接受檢查，因此用被動語態；句子不一定要交代由誰檢查。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Decision cue",
+            "zh": "判斷線索"
+          },
+          {
+            "en": "What to choose",
+            "zh": "如何選擇"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "The subject does the action",
+              "zh": "主語做出動作"
+            },
+            {
+              "en": "Active verb: Amy repairs bikes.",
+              "zh": "用主動語態：Amy repairs bikes."
+            }
+          ],
+          [
+            {
+              "en": "One thing receives a routine action",
+              "zh": "一件事物定期接受動作"
+            },
+            {
+              "en": "is + past participle",
+              "zh": "is 加過去分詞"
+            }
+          ],
+          [
+            {
+              "en": "Several things receive a routine action",
+              "zh": "多件事物定期接受動作"
+            },
+            {
+              "en": "are + past participle",
+              "zh": "are 加過去分詞"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "In 'The badges are checked by a prefect', who does the checking?",
+          "choices": [
+            "The badges",
+            "A prefect",
+            "No one"
+          ],
+          "answer": "A prefect",
+          "why": {
+            "en": "By a prefect names the person who checks the badges.",
+            "zh": "by a prefect 指出檢查襟章的人是風紀。"
+          }
+        },
+        {
+          "stem": "A coach trains the players every Tuesday. Which sentence keeps this meaning?",
+          "choices": [
+            "The coach is trained by the players every Tuesday.",
+            "The players train the coach every Tuesday.",
+            "The players are trained by a coach every Tuesday."
+          ],
+          "answer": "The players are trained by a coach every Tuesday.",
+          "why": {
+            "en": "The players receive the training, so they become the subject of the passive sentence.",
+            "zh": "球員接受訓練，所以被動句以球員為主語。"
+          }
+        },
+        {
+          "stem": "At our school, the lunch menu ____ by the cook every Monday. Use the present simple form of 'change'.",
+          "choices": [
+            "is changed",
+            "changes",
+            "is change"
+          ],
+          "answer": "is changed",
+          "why": {
+            "en": "The singular menu receives a regular action, so use is plus changed.",
+            "zh": "menu 是單數，定期被更改，因此用 is 加 changed。"
+          }
+        },
+        {
+          "stem": "The library doors ____ by an assistant each evening. Use the present simple form of 'lock'.",
+          "choices": [
+            "lock",
+            "are locked",
+            "are lock"
+          ],
+          "answer": "are locked",
+          "why": {
+            "en": "The plural doors receive the locking, so the present simple passive uses are locked.",
+            "zh": "doors 是複數並接受上鎖的動作，所以一般現在式被動語態用 are locked。"
+          }
+        },
+        {
+          "stem": "Yesterday, Kelly ____ two new players some advice. Use the past simple form of 'give'.",
+          "choices": [
+            "was given",
+            "give",
+            "gave"
+          ],
+          "answer": "gave",
+          "why": {
+            "en": "Kelly gave the advice rather than received it, so use the active past form gave.",
+            "zh": "Kelly 提供而非接受建議，因此用主動語態的過去式 gave。"
+          }
+        },
+        {
+          "stem": "On school days, our teacher ____ the homework before lunch. Use the present simple form of 'collect'.",
+          "choices": [
+            "collects",
+            "is collected",
+            "is collect"
+          ],
+          "answer": "collects",
+          "why": {
+            "en": "The teacher regularly does the collecting, so the singular subject takes collects.",
+            "zh": "老師定期做出收集的動作，因此單數主語用 collects。"
+          }
+        },
+        {
+          "stem": "Use the present simple passive of 'wash': The football shirts ____ after every match.",
+          "choices": [
+            "washed",
+            "are washed",
+            "are wash"
+          ],
+          "answer": "are washed",
+          "why": {
+            "en": "The shirts receive the washing, and a complete passive verb needs are plus washed.",
+            "zh": "球衣接受清洗，完整的被動語態需要 are 加 washed。"
+          }
+        },
+        {
+          "stem": "The music room ____ by the caretaker at eight every morning. Use the present simple form of 'open'.",
+          "choices": [
+            "open",
+            "are opened",
+            "is opened"
+          ],
+          "answer": "is opened",
+          "why": {
+            "en": "The music room is one room receiving a routine action, so use is opened.",
+            "zh": "music room 是單數並定期被打開，因此用 is opened。"
+          }
+        },
+        {
+          "stem": "In 'Ella is helped by Sam with her homework', which statement is true?",
+          "choices": [
+            "Sam helps Ella.",
+            "Ella helps Sam.",
+            "Ella is helped by nobody."
+          ],
+          "answer": "Sam helps Ella.",
+          "why": {
+            "en": "Ella receives help, while by Sam identifies the helper.",
+            "zh": "Ella 接受幫助，而 by Sam 指出提供幫助的是 Sam。"
+          }
+        },
+        {
+          "stem": "Last night, the two boys ____ to the coach carefully. Use the past simple form of 'listen'.",
+          "choices": [
+            "were listened",
+            "listened",
+            "listen"
+          ],
+          "answer": "listened",
+          "why": {
+            "en": "The boys did the listening last night, so use the past active verb listened.",
+            "zh": "兩名男生昨晚做出聆聽的動作，因此用過去式主動語態 listened。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Build the Past Passive",
+        "zh": "組成過去式被動語態"
+      },
+      "rule": {
+        "en": "For a past action received by the subject, use was or were + past participle. Match was or were to the subject. For a negative, add not after was or were.",
+        "zh": "主語在過去接受某個動作，用 was 或 were 加過去分詞。按主語選 was 或 were；否定句在 was 或 were 後加 not。"
+      },
+      "examples": [
+        {
+          "sentence": "The equipment was carried upstairs yesterday.",
+          "note": {
+            "en": "Equipment is uncountable and takes was, even when it includes several items.",
+            "zh": "equipment 是不可數名詞，即使包括多件物品，也用 was。"
+          }
+        },
+        {
+          "sentence": "The stage lights were not switched on last night.",
+          "note": {
+            "en": "Lights is plural; put not after were and keep on with switched.",
+            "zh": "lights 是複數；not 放在 were 後，並保留 switched on 中的 on。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Past-passive check",
+            "zh": "過去式被動語態檢查"
+          },
+          {
+            "en": "Useful forms",
+            "zh": "常用形式"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Singular or uncountable noun subject",
+              "zh": "單數或不可數名詞主語"
+            },
+            {
+              "en": "was / was not + past participle",
+              "zh": "was／was not 加過去分詞"
+            }
+          ],
+          [
+            {
+              "en": "Plural noun subject",
+              "zh": "複數名詞主語"
+            },
+            {
+              "en": "were / were not + past participle",
+              "zh": "were／were not 加過去分詞"
+            }
+          ],
+          [
+            {
+              "en": "Irregular participles",
+              "zh": "不規則過去分詞"
+            },
+            {
+              "en": "draw → drawn; take → taken; write → written",
+              "zh": "draw → drawn；take → taken；write → written"
+            }
+          ],
+          [
+            {
+              "en": "Unchanged forms and verb parts",
+              "zh": "不變的形式及動詞各部分"
+            },
+            {
+              "en": "put → put; set up → set up; put up → put up",
+              "zh": "put → put；set up → set up；put up → put up"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Yesterday, each quiz winner ____ a notebook by the teacher. Use the past simple passive of 'give'.",
+          "choices": [
+            "were given",
+            "was give",
+            "was given"
+          ],
+          "answer": "was given",
+          "why": {
+            "en": "Each winner is singular and receives a notebook, so use was plus the past participle given.",
+            "zh": "each winner 是單數並接受筆記簿，因此用 was 加過去分詞 given。"
+          }
+        },
+        {
+          "stem": "Last Saturday, three cartoons ____ by the art teacher. Use the past simple passive of 'draw'.",
+          "choices": [
+            "were drawn",
+            "were drew",
+            "drew"
+          ],
+          "answer": "were drawn",
+          "why": {
+            "en": "The plural cartoons need were, followed by the past participle drawn rather than drew.",
+            "zh": "cartoons 是複數，要用 were，後面接過去分詞 drawn，而不是 drew。"
+          }
+        },
+        {
+          "stem": "The money ____ by the coach after yesterday's charity match. Use the past simple passive of 'count'.",
+          "choices": [
+            "were counted",
+            "was counted",
+            "was count"
+          ],
+          "answer": "was counted",
+          "why": {
+            "en": "Money is uncountable, so the past passive uses was counted.",
+            "zh": "money 是不可數名詞，因此過去式被動語態用 was counted。"
+          }
+        },
+        {
+          "stem": "Two pictures ____ by the photographer after the match yesterday. Use the past simple passive of 'take'.",
+          "choices": [
+            "were took",
+            "took",
+            "were taken"
+          ],
+          "answer": "were taken",
+          "why": {
+            "en": "The pictures receive the action, and take has the past participle taken.",
+            "zh": "相片接受拍攝的動作，而 take 的過去分詞是 taken。"
+          }
+        },
+        {
+          "stem": "Yesterday, the spare key ____ in a drawer by the caretaker. Use the past simple passive of 'put'.",
+          "choices": [
+            "was put",
+            "were put",
+            "being put"
+          ],
+          "answer": "was put",
+          "why": {
+            "en": "The singular key needs was, and the past participle of put is still put.",
+            "zh": "key 是單數，要用 was，而 put 的過去分詞仍是 put。"
+          }
+        },
+        {
+          "stem": "Our science display stands ____ in the hall yesterday. Use the past simple passive of 'set up', meaning prepare for use.",
+          "choices": [
+            "set up",
+            "were set up",
+            "were set"
+          ],
+          "answer": "were set up",
+          "why": {
+            "en": "The plural stands need were, and set up keeps up to mean prepare for use.",
+            "zh": "stands 是複數，要用 were，set up 須保留 up 才表示設置供使用。"
+          }
+        },
+        {
+          "stem": "Choose the negative past simple passive of 'use': The school camera ____ on Monday because its battery was flat.",
+          "choices": [
+            "was not use",
+            "were not used",
+            "was not used"
+          ],
+          "answer": "was not used",
+          "why": {
+            "en": "One camera receives no use, so place not between was and the participle used.",
+            "zh": "一部相機沒有被使用，所以 not 放在 was 與過去分詞 used 之間。"
+          }
+        },
+        {
+          "stem": "Choose the negative past simple passive of 'include': The final two songs ____ in yesterday's concert.",
+          "choices": [
+            "were not included",
+            "not included",
+            "were not include"
+          ],
+          "answer": "were not included",
+          "why": {
+            "en": "The plural songs need were not plus included to say they were left out.",
+            "zh": "songs 是複數，要用 were not 加 included 表示沒有被列入。"
+          }
+        },
+        {
+          "stem": "The basketball scores ____ on the board by a referee yesterday. Use the past simple passive of 'write'.",
+          "choices": [
+            "were wrote",
+            "were written",
+            "wrote"
+          ],
+          "answer": "were written",
+          "why": {
+            "en": "The scores receive the writing, so use were with the past participle written.",
+            "zh": "比分接受書寫的動作，因此用 were 加過去分詞 written。"
+          }
+        },
+        {
+          "stem": "The club notices ____ on the wall yesterday. Use the past simple passive of 'put up', meaning display on a wall.",
+          "choices": [
+            "put up",
+            "were put",
+            "were put up"
+          ],
+          "answer": "were put up",
+          "why": {
+            "en": "Were makes the plural passive, and up is needed for the requested meaning of displaying notices.",
+            "zh": "were 組成複數主語的被動語態，而題目要求張貼告示的意思，所以要保留 up。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Plans, Rules and Time Clues",
+        "zh": "計劃、規則與時間線索"
+      },
+      "rule": {
+        "en": "For a future passive, use will be + past participle. For a rule, use must be or should be + past participle. In a negative, put not before be.",
+        "zh": "將來的被動動作用 will be 加過去分詞。說明規定或建議，可用 must be 或 should be 加過去分詞。否定句的 not 放在 be 前。"
+      },
+      "examples": [
+        {
+          "sentence": "The quiz results will be emailed to us tomorrow.",
+          "note": {
+            "en": "The results receive a future action; will is followed by be, not are.",
+            "zh": "測驗成績將接受傳送的動作；will 後接 be，而不是 are。"
+          }
+        },
+        {
+          "sentence": "Students must not share passwords; passwords must not be shared.",
+          "note": {
+            "en": "The same rule is active when students are the subject and passive when passwords are the subject.",
+            "zh": "同一項規則以學生為主語時用主動語態，以密碼為主語時則用被動語態。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Meaning and time",
+            "zh": "意思與時間"
+          },
+          {
+            "en": "Passive pattern",
+            "zh": "被動語態形式"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Regular present action",
+              "zh": "現在的慣常動作"
+            },
+            {
+              "en": "is/are + past participle",
+              "zh": "is／are 加過去分詞"
+            }
+          ],
+          [
+            {
+              "en": "Past event or routine in a finished period",
+              "zh": "過去事件或已結束時段內的慣常動作"
+            },
+            {
+              "en": "was/were + past participle",
+              "zh": "was／were 加過去分詞"
+            }
+          ],
+          [
+            {
+              "en": "Future action",
+              "zh": "將來的動作"
+            },
+            {
+              "en": "will be + past participle",
+              "zh": "will be 加過去分詞"
+            }
+          ],
+          [
+            {
+              "en": "Advice or a firm rule against an action",
+              "zh": "不應或不得做某事的建議或規則"
+            },
+            {
+              "en": "should/must not be + past participle",
+              "zh": "should／must not be 加過去分詞"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Tomorrow, the new club badges ____ to members by the secretary. Use the future passive with 'will' and 'give'.",
+          "choices": [
+            "will give",
+            "will be given",
+            "will be give"
+          ],
+          "answer": "will be given",
+          "why": {
+            "en": "The badges receive the future action, so use will be plus the participle given.",
+            "zh": "襟章將接受派發的動作，因此用 will be 加過去分詞 given。"
+          }
+        },
+        {
+          "stem": "The swimming results ____ on Friday. Use the future passive with 'will' and 'announce'.",
+          "choices": [
+            "will are announced",
+            "will be announce",
+            "will be announced"
+          ],
+          "answer": "will be announced",
+          "why": {
+            "en": "After will, the passive needs be even with a plural subject, followed by announced.",
+            "zh": "即使主語是複數，will 後的被動語態仍用 be，再接 announced。"
+          }
+        },
+        {
+          "stem": "In tomorrow's lesson, Ryan ____ the safety rules to us. Use the future form with 'will' and 'explain'.",
+          "choices": [
+            "will explain",
+            "will be explained",
+            "will be explain"
+          ],
+          "answer": "will explain",
+          "why": {
+            "en": "Ryan will do the explaining, so use the active form will explain.",
+            "zh": "Ryan 將做出解釋的動作，所以用主動語態 will explain。"
+          }
+        },
+        {
+          "stem": "Complete this passive advice: Cracked plates should ____ at the cooking club. Use the negative form of 'use'.",
+          "choices": [
+            "not used",
+            "not be used",
+            "not be use"
+          ],
+          "answer": "not be used",
+          "why": {
+            "en": "The plates receive the action, so negative passive advice needs should not be plus used.",
+            "zh": "碟子接受使用的動作，所以被動否定建議用 should not be 加 used。"
+          }
+        },
+        {
+          "stem": "Complete this passive rule: Exam answers must ____ to other pupils. Use the negative form of 'send'.",
+          "choices": [
+            "not send",
+            "not be send",
+            "not be sent"
+          ],
+          "answer": "not be sent",
+          "why": {
+            "en": "The answers must not receive the action, so use not be and the participle sent after must.",
+            "zh": "答案不得被傳送，所以 must 後用 not be 加過去分詞 sent。"
+          }
+        },
+        {
+          "stem": "Choose the sentence that says someone must not photograph the exam paper.",
+          "choices": [
+            "The exam paper must not be photographed.",
+            "The exam paper must be photographed.",
+            "Pupils may photograph the exam paper."
+          ],
+          "answer": "The exam paper must not be photographed.",
+          "why": {
+            "en": "Must not be photographed forbids taking a photograph of the paper, which receives the action.",
+            "zh": "must not be photographed 表示禁止拍攝試卷，而試卷是接受動作的事物。"
+          }
+        },
+        {
+          "stem": "Use the present simple passive of 'deliver' for a current routine: Fresh fruit ____ to our tuck shop every school morning.",
+          "choices": [
+            "was delivered",
+            "is delivered",
+            "will be delivered"
+          ],
+          "answer": "is delivered",
+          "why": {
+            "en": "The task asks for a current routine, and uncountable fruit takes is delivered.",
+            "zh": "題目要求描述現在的慣常情況，而 fruit 是不可數名詞，所以用 is delivered。"
+          }
+        },
+        {
+          "stem": "Use the past simple passive of 'send' for a finished event: The invitation ____ by the school office last Thursday.",
+          "choices": [
+            "will be sent",
+            "is sent",
+            "was sent"
+          ],
+          "answer": "was sent",
+          "why": {
+            "en": "Last Thursday marks a finished past event, so the singular invitation needs was sent.",
+            "zh": "last Thursday 指已完成的過去事件，因此單數 invitation 用 was sent。"
+          }
+        },
+        {
+          "stem": "Complete the rule about what pupils must not do: Pupils must ____ other players during a match. Use the negative form of 'push'.",
+          "choices": [
+            "not push",
+            "not be pushed",
+            "not be push"
+          ],
+          "answer": "not push",
+          "why": {
+            "en": "The rule forbids pupils from doing the pushing, so use the active form not push after must.",
+            "zh": "規則禁止學生做出推人的動作，所以 must 後用主動語態 not push。"
+          }
+        },
+        {
+          "stem": "The trip ended last Friday. Every morning during the trip, our packed lunches ____ by the hotel staff. Use the past simple form of 'prepare'.",
+          "choices": [
+            "prepared",
+            "were prepared",
+            "were prepare"
+          ],
+          "answer": "were prepared",
+          "why": {
+            "en": "Every morning describes a routine in a finished trip, and the lunches receive the action, so use were prepared.",
+            "zh": "every morning 指已結束旅程中的慣常動作，而午餐接受準備的動作，因此用 were prepared。"
+          }
+        }
+      ]
+    }
+  ]
+}

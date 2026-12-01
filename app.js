@@ -10,6 +10,8 @@
   // --- DOM REFS ---
   const $ = id => document.getElementById(id);
   const screenHome = $('screen-home');
+  const screenRevision = $('screen-revision');
+  const btnRevision = $('btn-revision');
   const screenExercise = $('screen-exercise');
   const screenResults = $('screen-results');
   const termGroup = $('term-group');
@@ -368,6 +370,7 @@
   }
 
   function updateStartBtn() {
+    if (btnRevision) btnRevision.disabled = !selectedTopic;
     const topicData = selectedTopic ? GRAMMAR_DATA[selectedTerm][selectedTopic] : null;
 
     if (selectedTopic && topicData && topicData.type === 'passage') {
@@ -604,9 +607,10 @@
 
   // --- SCREEN NAVIGATION ---
   function showScreen(name) {
-    [screenHome, screenExercise, screenPassage, screenBuilder, screenBuilderRS, screenResults].forEach(s => s.classList.remove('active'));
+    [screenHome, screenExercise, screenPassage, screenBuilder, screenBuilderRS, screenResults, screenRevision].forEach(s => s?.classList.remove('active'));
     const map = {
       home: screenHome,
+      revision: screenRevision,
       exercise: screenExercise,
       passage: screenPassage,
       builder: screenBuilder,
@@ -620,7 +624,7 @@
       renderMistakePractice();
     } else if (name === 'results') {
       updateRetryActions();
-    } else {
+    } else if (name !== 'revision') {
       let banner = activeScreen.querySelector('.practice-banner');
       if (!banner) {
         banner = document.createElement('p');
@@ -2004,6 +2008,16 @@
   function bindEvents() {
     themeBtn.addEventListener('click', toggleTheme);
     btnStart.addEventListener('click', startExercise);
+    btnRevision?.addEventListener('click', () => {
+      if (!selectedTopic || !screenRevision || !window.KSLORevision) return;
+      const title = GRAMMAR_DATA[selectedTerm][selectedTopic].label;
+      const toHome = () => {
+        showScreen('home');
+        btnRevision.focus();
+      };
+      showScreen('revision');
+      window.KSLORevision.open({key: selectedTopic, title, term: selectedTerm, home: toHome});
+    });
     btnNext.addEventListener('click', nextQuestion);
     hudQuit.addEventListener('click', quitToHome);
     btnAgain.addEventListener('click', playAgain);

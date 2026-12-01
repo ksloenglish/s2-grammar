@@ -1,0 +1,645 @@
+{
+  "key": "gerunds-to-infinitives",
+  "title": {
+    "en": "Gerunds and To-Infinitives",
+    "zh": "動名詞與帶 to 不定詞"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "When to use -ing",
+        "zh": "何時用動詞 -ing"
+      },
+      "rule": {
+        "en": "Look at the first verb. After enjoy, use a gerund: I enjoy drawing. After like, both forms work: I like drawing or I like to draw.",
+        "zh": "先看第一個動詞。enjoy 後用動名詞：I enjoy drawing。like 後則兩種形式都可以：I like drawing 或 I like to draw。"
+      },
+      "examples": [
+        {
+          "sentence": "Would you mind me opening the window?",
+          "note": {
+            "en": "Use mind + -ing. You can put a person before -ing: me tells you who will open the window.",
+            "zh": "mind 後用 -ing。也可以在 -ing 前指出做動作的人：me 表示開窗的人是我。"
+          }
+        },
+        {
+          "sentence": "I dislike waiting for the bus. I prefer walking to school.",
+          "note": {
+            "en": "Dislike takes waiting here. With prefer, I prefer to walk to school also works.",
+            "zh": "dislike 後用 waiting。prefer 後亦可用不定詞：I prefer to walk to school。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Pattern",
+            "zh": "句式"
+          },
+          {
+            "en": "Verbs and phrases",
+            "zh": "動詞與短語"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Verb + -ing (enjoy playing)",
+              "zh": "動詞＋-ing（enjoy playing）"
+            },
+            {
+              "en": "admit, avoid, consider, deny, dislike, enjoy, finish, imagine, keep, mind, miss, practise, suggest",
+              "zh": "admit、avoid、consider、deny、dislike、enjoy、finish、imagine、keep、mind、miss、practise、suggest"
+            }
+          ],
+          [
+            {
+              "en": "Other common -ing patterns",
+              "zh": "其他常見的 -ing 搭配"
+            },
+            {
+              "en": "feel like doing; cannot help doing; give up doing; spend time doing; stop doing (= end the activity)",
+              "zh": "feel like doing（想做）；cannot help doing（忍不住做）；give up doing（放棄做）；spend time doing（花時間做）；stop doing（停止做）"
+            }
+          ],
+          [
+            {
+              "en": "Likes and dislikes: -ing or to + base verb",
+              "zh": "喜好：-ing 或 to＋動詞原形"
+            },
+            {
+              "en": "hate, like, love, prefer. Both forms can express a preference.",
+              "zh": "hate、like、love、prefer。兩種形式都可以表達喜好。"
+            }
+          ],
+          [
+            {
+              "en": "Starting or continuing: -ing or to + base verb",
+              "zh": "開始或繼續：-ing 或 to＋動詞原形"
+            },
+            {
+              "en": "begin, continue, start. We started singing = We started to sing.",
+              "zh": "begin、continue、start。We started singing 和 We started to sing 都表示「我們開始唱歌」。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Our art club members enjoy ____ posters for school events.",
+          "choices": [
+            "making",
+            "to make",
+            "make"
+          ],
+          "answer": "making",
+          "why": {
+            "en": "Enjoy takes verb-ing to name the activity the members like.",
+            "zh": "enjoy 後接動詞 -ing，指出會員喜歡的活動。"
+          }
+        },
+        {
+          "stem": "Before the school concert, I practised ____ the violin every evening.",
+          "choices": [
+            "play",
+            "playing",
+            "to play"
+          ],
+          "answer": "playing",
+          "why": {
+            "en": "Practised takes verb-ing to name the skill you worked on.",
+            "zh": "practised 後接動詞 -ing，指出你反覆練習的技能。"
+          }
+        },
+        {
+          "stem": "Please avoid ____ across the wet floor; someone might slip.",
+          "choices": [
+            "to run",
+            "run",
+            "running"
+          ],
+          "answer": "running",
+          "why": {
+            "en": "Avoid takes verb-ing to name the action you should not do.",
+            "zh": "avoid 後接動詞 -ing，指出應避免做的事。"
+          }
+        },
+        {
+          "stem": "Have you finished ____ your science report, or do you need more time?",
+          "choices": [
+            "writing",
+            "write",
+            "to write"
+          ],
+          "answer": "writing",
+          "why": {
+            "en": "Finished takes verb-ing to name the task that may now be complete.",
+            "zh": "finished 後接動詞 -ing，指出可能已完成的工作。"
+          }
+        },
+        {
+          "stem": "The bus fare is high, so I suggest ____ to the nearby park.",
+          "choices": [
+            "to walk",
+            "walking",
+            "walk"
+          ],
+          "answer": "walking",
+          "why": {
+            "en": "Suggest takes verb-ing when it is followed directly by an activity rather than a full clause.",
+            "zh": "suggest 後直接接活動而非完整子句時，要用動詞 -ing。"
+          }
+        },
+        {
+          "stem": "The chess club meets on Tuesdays; will you consider ____ it?",
+          "choices": [
+            "join",
+            "to join",
+            "joining"
+          ],
+          "answer": "joining",
+          "why": {
+            "en": "Consider takes verb-ing for an action you are thinking about doing.",
+            "zh": "consider 後接動詞 -ing，表示正在考慮做的事。"
+          }
+        },
+        {
+          "stem": "Can you imagine ____ a whole week without your phone?",
+          "choices": [
+            "spending",
+            "to spend",
+            "spend"
+          ],
+          "answer": "spending",
+          "why": {
+            "en": "Imagine takes verb-ing for the experience you picture in your mind.",
+            "zh": "imagine 後接動詞 -ing，表示你在腦海中想像的經歷。"
+          }
+        },
+        {
+          "stem": "Would you mind me ____ the window? This room is very warm.",
+          "choices": [
+            "open",
+            "opening",
+            "to open"
+          ],
+          "answer": "opening",
+          "why": {
+            "en": "In mind me doing something, me identifies the person and verb-ing names the action.",
+            "zh": "mind me doing something 中，me 指出做事的人，動詞 -ing 則指出所做的事。"
+          }
+        },
+        {
+          "stem": "The puppy fell asleep inside my shoe, and I could not help ____.",
+          "choices": [
+            "laughed",
+            "to laughing",
+            "laughing"
+          ],
+          "answer": "laughing",
+          "why": {
+            "en": "Could not help takes verb-ing and means you could not prevent that reaction.",
+            "zh": "could not help 後接動詞 -ing，表示忍不住作出該反應。"
+          }
+        },
+        {
+          "stem": "The teacher said, 'Stop talking and listen.' What should the pupils do?",
+          "choices": [
+            "End their conversation.",
+            "Pause another activity to have a chat.",
+            "Continue their conversation."
+          ],
+          "answer": "End their conversation.",
+          "why": {
+            "en": "Stop talking means end the talking, while stop to talk means pause another activity in order to talk.",
+            "zh": "stop talking 是停止說話；stop to talk 則是暫停另一項活動，以便說話。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Who does the action?",
+        "zh": "誰做這個動作？"
+      },
+      "rule": {
+        "en": "A to-infinitive is to + base verb. Compare I hope to sing (I want to be the singer) with I invited Mia to sing (Mia is the singer). In the second pattern, put the person before to.",
+        "zh": "帶 to 不定詞是 to＋動詞原形。比較 I hope to sing（我希望自己唱）和 I invited Mia to sing（我邀請 Mia 唱）。第二種句式在 to 前加上做動作的人。"
+      },
+      "examples": [
+        {
+          "sentence": "I need to wash my shirt. My shirt needs washing.",
+          "note": {
+            "en": "I do the washing in the first sentence. In the second, the shirt needs someone to wash it.",
+            "zh": "第一句中，洗衣服的人是我。第二句用 needs washing，表示這件襯衫需要有人去洗。"
+          }
+        },
+        {
+          "sentence": "I would like everyone to listen. The coach warned us not to enter the pool.",
+          "note": {
+            "en": "Everyone does the listening. The coach is speaking to us: warn + person + not to + base verb tells someone what not to do.",
+            "zh": "聆聽的人是 everyone。教練向我們說話：warn＋人＋not to＋動詞原形，表示警告對方不要做某事。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Pattern",
+            "zh": "句式"
+          },
+          {
+            "en": "Verbs and phrases",
+            "zh": "動詞與短語"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Verb + to + base verb (hope to play)",
+              "zh": "動詞＋to＋動詞原形（hope to play）"
+            },
+            {
+              "en": "agree, choose, decide, hope, learn, need, offer, plan, promise, refuse, seem, want, wish",
+              "zh": "agree、choose、decide、hope、learn、need、offer、plan、promise、refuse、seem、want、wish"
+            }
+          ],
+          [
+            {
+              "en": "More verbs with the same pattern",
+              "zh": "其他同樣接 to 的搭配"
+            },
+            {
+              "en": "expect to do, threaten to do, cannot wait to do; manage to do = succeed in doing",
+              "zh": "expect to do（預期會做）、threaten to do（威脅要做）、cannot wait to do（迫不及待想做）；manage to do 表示成功做到"
+            }
+          ],
+          [
+            {
+              "en": "Verb + person + to + base verb (ask us to play)",
+              "zh": "動詞＋人＋to＋動詞原形（ask us to play）"
+            },
+            {
+              "en": "advise, allow, ask, enable, encourage, invite, persuade, remind, teach, tell, warn",
+              "zh": "advise、allow、ask、enable、encourage、invite、persuade、remind、teach、tell、warn"
+            }
+          ],
+          [
+            {
+              "en": "Method, place or purpose",
+              "zh": "方法、地點或目的"
+            },
+            {
+              "en": "how to play (method); where to play (place); We went outside to play. (Why? To play.)",
+              "zh": "how to play（怎樣玩）；where to play（在哪裏玩）；We went outside to play.（為甚麼出去？為了玩。）"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "I promised ____ my little sister with her spelling tonight.",
+          "choices": [
+            "helping",
+            "to help",
+            "help"
+          ],
+          "answer": "to help",
+          "why": {
+            "en": "Promised takes to + base verb for the action you said you would do.",
+            "zh": "promised 後接 to＋動詞原形，表示你答應會做的事。"
+          }
+        },
+        {
+          "stem": "Ben refused ____ his password with anyone because he wanted to protect his account.",
+          "choices": [
+            "share",
+            "sharing",
+            "to share"
+          ],
+          "answer": "to share",
+          "why": {
+            "en": "Refused takes to + base verb for the action Ben would not do.",
+            "zh": "refused 後接 to＋動詞原形，指出 Ben 不願做的事。"
+          }
+        },
+        {
+          "stem": "Our teacher agreed ____ our new comic during the lunch break.",
+          "choices": [
+            "to read",
+            "reading",
+            "read"
+          ],
+          "answer": "to read",
+          "why": {
+            "en": "Agreed takes to + base verb for the action the teacher accepted.",
+            "zh": "agreed 後接 to＋動詞原形，表示老師同意做的事。"
+          }
+        },
+        {
+          "stem": "The box was heavy, but Ada managed to lift it onto the table; what happened?",
+          "choices": [
+            "Ada only planned to lift it.",
+            "Ada successfully lifted it.",
+            "Ada refused to lift it."
+          ],
+          "answer": "Ada successfully lifted it.",
+          "why": {
+            "en": "Managed to lift means Ada succeeded despite the difficulty, not merely that she planned the action.",
+            "zh": "managed to lift 表示 Ada 克服困難成功搬起箱子，不只是打算這樣做。"
+          }
+        },
+        {
+          "stem": "The team captain threatened ____ the match if the players kept arguing.",
+          "choices": [
+            "cancel",
+            "cancelling",
+            "to cancel"
+          ],
+          "answer": "to cancel",
+          "why": {
+            "en": "Threatened takes to + base verb for an action used as a warning.",
+            "zh": "threatened 後接 to＋動詞原形，表示用來警告別人的行動。"
+          }
+        },
+        {
+          "stem": "Please ask the librarian ____ us find a book about space.",
+          "choices": [
+            "to help",
+            "help",
+            "helping"
+          ],
+          "answer": "to help",
+          "why": {
+            "en": "Ask + person + to + base verb makes the librarian the person who should help.",
+            "zh": "ask＋某人＋to＋動詞原形，表示請該人做事，這裏是請圖書館管理員幫忙。"
+          }
+        },
+        {
+          "stem": "The coach encouraged the new players ____ questions during training.",
+          "choices": [
+            "asking",
+            "to ask",
+            "ask"
+          ],
+          "answer": "to ask",
+          "why": {
+            "en": "Encourage + person takes to + base verb for the action that person is encouraged to do.",
+            "zh": "encourage＋某人後接 to＋動詞原形，表示鼓勵該人做的事。"
+          }
+        },
+        {
+          "stem": "For the class photo, I would like everyone ____ near the stairs.",
+          "choices": [
+            "stand",
+            "to standing",
+            "to stand"
+          ],
+          "answer": "to stand",
+          "why": {
+            "en": "Would like + person + to + base verb expresses what you want that person to do.",
+            "zh": "would like＋某人＋to＋動詞原形，表示你希望該人做甚麼。"
+          }
+        },
+        {
+          "stem": "The older pupils showed us how ____ the school tablets.",
+          "choices": [
+            "to use",
+            "using",
+            "use"
+          ],
+          "answer": "to use",
+          "why": {
+            "en": "How to + base verb describes the method of doing something, here using the tablets.",
+            "zh": "how to＋動詞原形表示做事的方法，這裏是使用平板電腦的方法。"
+          }
+        },
+        {
+          "stem": "Complete the sentence to explain why we went there: We went to the sports shop ____ a new basketball.",
+          "choices": [
+            "buy",
+            "to buy",
+            "to buying"
+          ],
+          "answer": "to buy",
+          "why": {
+            "en": "To buy gives the purpose of visiting the shop: getting a new basketball.",
+            "zh": "to buy 說明到商店的目的，就是購買一個新籃球。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Read the Whole Pattern",
+        "zh": "看清整個句式"
+      },
+      "rule": {
+        "en": "Is to part of a phrase like look forward to? It is a preposition here, so use the -ing form after it. After can or should, use the base verb without to.",
+        "zh": "如果 to 屬於 look forward to 這類片語，它就是介詞，後面的動詞要用 -ing 形式。can 或 should 後則直接用動詞原形，不加 to。"
+      },
+      "examples": [
+        {
+          "sentence": "After packing my bag, I checked the route; I cannot wait to explore the island.",
+          "note": {
+            "en": "After is a preposition here and takes verb-ing; cannot wait takes to + base verb to show excitement.",
+            "zh": "這裏 after 是介詞，後接動詞 -ing；cannot wait 後接 to＋動詞原形，表示迫不及待。"
+          }
+        },
+        {
+          "sentence": "I decided to enter the race, and I am looking forward to racing with my friends.",
+          "note": {
+            "en": "Decide uses an infinitive, but the to in look forward to is a preposition followed by verb-ing.",
+            "zh": "decide 後用不定詞，但 look forward to 的 to 是介詞，所以後接動詞 -ing。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Whole-sentence clue",
+            "zh": "全句線索"
+          },
+          {
+            "en": "Decision",
+            "zh": "怎樣判斷"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "before / after / without / instead of",
+              "zh": "之前／之後／沒有做／代替"
+            },
+            {
+              "en": "+ verb-ing when the next words name an activity",
+              "zh": "後面的詞表示活動時，接動詞 -ing"
+            }
+          ],
+          [
+            {
+              "en": "interested in / good at / afraid of / in charge of / think about / look forward to",
+              "zh": "感興趣／擅長／害怕／負責／考慮／期待"
+            },
+            {
+              "en": "The final word is a preposition: use verb-ing, even after this to.",
+              "zh": "最後一個詞是介詞：後接動詞 -ing，這裏的 to 也一樣。"
+            }
+          ],
+          [
+            {
+              "en": "An activity as subject; too + adjective; careful not",
+              "zh": "活動作主語；too＋形容詞；careful not"
+            },
+            {
+              "en": "Gerunds can be subjects; too ... to shows a limit; careful not to warns against an action.",
+              "zh": "動名詞可作主語；too ... to 表示程度過高而不能做；careful not to 提醒避免某行動。"
+            }
+          ],
+          [
+            {
+              "en": "do not forget; can / could / should",
+              "zh": "不要忘記；can／could／should"
+            },
+            {
+              "en": "Forget to do: fail to do a task; modal + base verb: no to.",
+              "zh": "forget to do：忘記做某事；情態動詞＋動詞原形：不用 to。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Before ____ the school hall, please switch your phone to silent mode.",
+          "choices": [
+            "enter",
+            "to enter",
+            "entering"
+          ],
+          "answer": "entering",
+          "why": {
+            "en": "Before is followed directly by an activity here, so use verb-ing rather than an infinitive.",
+            "zh": "這裏 before 後直接接活動，所以用動詞 -ing，而不是不定詞。"
+          }
+        },
+        {
+          "stem": "As class librarian, I am in charge of ____ the books after lunch.",
+          "choices": [
+            "sorting",
+            "sort",
+            "to sort"
+          ],
+          "answer": "sorting",
+          "why": {
+            "en": "Of is a preposition in in charge of, so sorting names the activity you are responsible for.",
+            "zh": "in charge of 中的 of 是介詞，所以用 sorting 表示你負責的活動。"
+          }
+        },
+        {
+          "stem": "We made a birthday card without ____ any money.",
+          "choices": [
+            "to spend",
+            "spending",
+            "spend"
+          ],
+          "answer": "spending",
+          "why": {
+            "en": "Without is a preposition, so the action after it uses verb-ing.",
+            "zh": "without 是介詞，所以後面的行動要用動詞 -ing 表示。"
+          }
+        },
+        {
+          "stem": "I am thinking about ____ a small book club for our class.",
+          "choices": [
+            "start",
+            "to start",
+            "starting"
+          ],
+          "answer": "starting",
+          "why": {
+            "en": "About is a preposition in thinking about, so it takes verb-ing.",
+            "zh": "thinking about 中的 about 是介詞，所以後接動詞 -ing。"
+          }
+        },
+        {
+          "stem": "The tickets are booked, and we are looking forward to ____ the new museum.",
+          "choices": [
+            "visiting",
+            "visit",
+            "visited"
+          ],
+          "answer": "visiting",
+          "why": {
+            "en": "The to in looking forward to is a preposition, so visiting must follow it.",
+            "zh": "looking forward to 中的 to 是介詞，所以後面要用 visiting。"
+          }
+        },
+        {
+          "stem": "Use a gerund to name the activity as the subject: ____ model boats takes patience.",
+          "choices": [
+            "Build",
+            "Building",
+            "Built"
+          ],
+          "answer": "Building",
+          "why": {
+            "en": "Building model boats is an activity used as the subject, and the task specifically asks for a gerund.",
+            "zh": "Building model boats 表示活動並作主語，而題目明確要求使用動名詞。"
+          }
+        },
+        {
+          "stem": "The shelf is too high for me to reach; what does this mean?",
+          "choices": [
+            "I can reach it easily.",
+            "I choose not to reach it although I can.",
+            "I cannot reach it because of its height."
+          ],
+          "answer": "I cannot reach it because of its height.",
+          "why": {
+            "en": "Too high to reach means the height prevents you from reaching the shelf, not that you simply refuse.",
+            "zh": "too high to reach 表示架子高得令你碰不到，不是你單純不願意伸手。"
+          }
+        },
+        {
+          "stem": "The poster is still wet, so be careful not ____ it.",
+          "choices": [
+            "to touch",
+            "touching",
+            "touch"
+          ],
+          "answer": "to touch",
+          "why": {
+            "en": "Careful not to + base verb warns you to avoid the action of touching the wet poster.",
+            "zh": "careful not to＋動詞原形，提醒你避免觸碰未乾的海報。"
+          }
+        },
+        {
+          "stem": "You must bring your PE kit tomorrow, so do not forget ____ it tonight.",
+          "choices": [
+            "packing",
+            "to pack",
+            "pack"
+          ],
+          "answer": "to pack",
+          "why": {
+            "en": "Do not forget to pack is a reminder to complete a task that still needs doing.",
+            "zh": "do not forget to pack 是提醒你完成一項仍未做的工作。"
+          }
+        },
+        {
+          "stem": "We could ____ the chairs into the hall before the show starts.",
+          "choices": [
+            "to carry",
+            "carrying",
+            "carry"
+          ],
+          "answer": "carry",
+          "why": {
+            "en": "Could is a modal verb, so the following verb stays in its base form without to.",
+            "zh": "could 是情態動詞，後面的動詞用原形，不加 to。"
+          }
+        }
+      ]
+    }
+  ]
+}

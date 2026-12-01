@@ -1,0 +1,625 @@
+{
+  "key": "present-past",
+  "title": {
+    "en": "The Present and the Past",
+    "zh": "現在與過去時態"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Habits, States and Actions Now",
+        "zh": "習慣、狀態與當下動作"
+      },
+      "rule": {
+        "en": "Does it happen regularly, or is it happening now? Use the present simple for habits and timetables. For an action in progress now, use am, is or are + verb-ing.",
+        "zh": "事情是經常發生，還是現在正在進行？習慣和固定時間表用一般現在式。現在正在進行的動作用 am、is 或 are 加動詞 -ing 形式。"
+      },
+      "examples": [
+        {
+          "sentence": "Ella usually cycles to school, but she is walking there now.",
+          "note": {
+            "en": "Usually describes a habit; now describes an action in progress.",
+            "zh": "usually 表示習慣；now 在這裏表示此刻正在進行的動作。"
+          }
+        },
+        {
+          "sentence": "I know the answer, but I am checking my spelling.",
+          "note": {
+            "en": "Know expresses a state; checking is an action happening now.",
+            "zh": "know 表示知道的狀態；checking 表示此刻正在做的動作。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Meaning to check",
+            "zh": "要辨別的意思"
+          },
+          {
+            "en": "Useful form",
+            "zh": "適用形式"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "A regular habit",
+              "zh": "經常做的事"
+            },
+            {
+              "en": "He trains; they train; my family train/trains.",
+              "zh": "he 配 trains；they 配 train；英式英語中，family 指成員時可配 train，指整體時可配 trains。"
+            }
+          ],
+          [
+            {
+              "en": "A state or feeling",
+              "zh": "狀態或感受"
+            },
+            {
+              "en": "She does not like it; it is not safe.",
+              "zh": "一般動詞用 does not 加原形；be 動詞直接加 not。"
+            }
+          ],
+          [
+            {
+              "en": "An action in progress now",
+              "zh": "此刻正在進行的動作"
+            },
+            {
+              "en": "I am / she is / they are reading.",
+              "zh": "按主語選 am、is 或 are，再加 reading。"
+            }
+          ],
+          [
+            {
+              "en": "A fixed timetable",
+              "zh": "固定時間表"
+            },
+            {
+              "en": "The lesson starts at four.",
+              "zh": "即使課堂尚未開始，固定時間表也可用一般現在式。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "On every school day, Leo ____ (carry) his lunch in a small bag.",
+          "choices": [
+            "carry",
+            "carries",
+            "is carry"
+          ],
+          "answer": "carries",
+          "why": {
+            "en": "Every school day describes a habit, and the singular subject Leo takes carries.",
+            "zh": "every school day 表示習慣，而 Leo 是單數主語，所以用 carries。"
+          }
+        },
+        {
+          "stem": "Complete the present-simple sentence, treating the family as individual members: My family ____ (eat) together every Sunday.",
+          "choices": [
+            "eat",
+            "eating",
+            "are eat"
+          ],
+          "answer": "eat",
+          "why": {
+            "en": "British English allows eat when family means its members; eats is also possible when it means one group.",
+            "zh": "英式英語中，family 指家庭成員時可用 eat；若視為一個整體，也可用 eats。"
+          }
+        },
+        {
+          "stem": "Ask about a regular habit: '____ your pencils with your classmates every day?'",
+          "choices": [
+            "Does you share",
+            "Do you shares",
+            "Do you share"
+          ],
+          "answer": "Do you share",
+          "why": {
+            "en": "A present-simple question with you uses do followed by the base verb share.",
+            "zh": "以 you 為主語的一般現在式問句用 do，後面的 share 要用原形。"
+          }
+        },
+        {
+          "stem": "Complete the sentence about a lasting preference: Nina ____ (not like) noisy computer games.",
+          "choices": [
+            "does not likes",
+            "does not like",
+            "do not like"
+          ],
+          "answer": "does not like",
+          "why": {
+            "en": "Nina is one person, so a present-simple negative uses does not followed by the base verb like.",
+            "zh": "Nina 是一個人，因此一般現在式否定句用 does not 加原形動詞 like。"
+          }
+        },
+        {
+          "stem": "I ____ (want) a quieter seat because this room is too noisy.",
+          "choices": [
+            "want",
+            "wants",
+            "am want"
+          ],
+          "answer": "want",
+          "why": {
+            "en": "Want expresses a present feeling here, and the subject I takes want without -s.",
+            "zh": "want 在這裏表示現在的意願，而主語 I 後面的動詞不用加 -s。"
+          }
+        },
+        {
+          "stem": "Our coach gives a general safety rule: 'It ____ (not be) safe to run on a wet floor.'",
+          "choices": [
+            "does not be",
+            "are not",
+            "is not"
+          ],
+          "answer": "is not",
+          "why": {
+            "en": "The general rule uses present-simple be, and the singular subject it takes is not.",
+            "zh": "這項一般規則用現在式 be 動詞，而單數主語 it 配 is not。"
+          }
+        },
+        {
+          "stem": "Which sentence describes painting that is in progress now?",
+          "choices": [
+            "I paint class posters every term.",
+            "I am painting our class poster right now.",
+            "I painted our class poster yesterday."
+          ],
+          "answer": "I am painting our class poster right now.",
+          "why": {
+            "en": "Am painting describes an action happening right now, whereas paint describes a habit and painted describes a finished past action.",
+            "zh": "am painting 描述此刻正在進行的動作，paint 在這裏表示習慣，painted 則表示過去已完成的動作。"
+          }
+        },
+        {
+          "stem": "Look through the classroom window: two pupils ____ (clean) the board right now.",
+          "choices": [
+            "are cleaning",
+            "is cleaning",
+            "are clean"
+          ],
+          "answer": "are cleaning",
+          "why": {
+            "en": "Right now points to an action in progress, and two pupils takes are cleaning.",
+            "zh": "right now 表示此刻正在進行的動作，而 two pupils 是複數，所以用 are cleaning。"
+          }
+        },
+        {
+          "stem": "Ask about the action happening now: 'Why ____ (whisper) during my talk?'",
+          "choices": [
+            "is you whispering",
+            "do you whispering",
+            "are you whispering"
+          ],
+          "answer": "are you whispering",
+          "why": {
+            "en": "A present-continuous question about you puts are before you and uses whispering.",
+            "zh": "以 you 為主語的現在進行式問句把 are 放在 you 前面，動詞用 whispering。"
+          }
+        },
+        {
+          "stem": "It is 3 p.m. According to the fixed timetable, the next school bus ____ (not leave) until 4 p.m.; use the simple present.",
+          "choices": [
+            "do not leave",
+            "does not leave",
+            "does not leaves"
+          ],
+          "answer": "does not leave",
+          "why": {
+            "en": "The fixed timetable uses the simple present, and the singular bus takes does not plus the base verb leave.",
+            "zh": "固定時間表用一般現在式，而 bus 是單數，所以用 does not 加原形動詞 leave。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Completed Events in the Past",
+        "zh": "過去已完成的事件"
+      },
+      "rule": {
+        "en": "For a finished past event, use the past form. After did or did not, use the base verb, not the past form again. With be, use was or were instead of did.",
+        "zh": "已完結的過去事件用過去式。did 或 did not 後用動詞原形，不要再用過去式。動詞是 be 時，用 was 或 were，不用 did。"
+      },
+      "examples": [
+        {
+          "sentence": "Yesterday, Zoe opened her locker, took out her coat and left the classroom.",
+          "note": {
+            "en": "The past forms tell a sequence of completed actions; took and left are irregular.",
+            "zh": "過去式交代一連串已完成的動作；took 和 left 是不規則過去式。"
+          }
+        },
+        {
+          "sentence": "Did Zoe lock the door? No, she did not lock it.",
+          "note": {
+            "en": "Did already marks the past, so lock stays in its base form in both sentences.",
+            "zh": "did 已表示過去，因此問句和否定句中的 lock 都保留原形。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Sentence type",
+            "zh": "句子類型"
+          },
+          {
+            "en": "Past form to use",
+            "zh": "應用的過去式形式"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Positive action",
+              "zh": "肯定句中的動作"
+            },
+            {
+              "en": "She visited; he went; I put.",
+              "zh": "visited 是規則變化；went 是不規則變化；put 的原形與過去式相同。"
+            }
+          ],
+          [
+            {
+              "en": "Negative or question, except be",
+              "zh": "be 以外動詞的否定句或問句"
+            },
+            {
+              "en": "She did not visit. Did he go?",
+              "zh": "did not 和 did 後面的動詞用原形，不再用過去式。"
+            }
+          ],
+          [
+            {
+              "en": "Past state with be",
+              "zh": "用 be 表示過去狀態"
+            },
+            {
+              "en": "I/he was; you/we/they were.",
+              "zh": "I 和 he 配 was；you、we 和 they 配 were。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Yesterday afternoon, I ____ (have) my key with me; I used it to open the classroom door.",
+          "choices": [
+            "have",
+            "had",
+            "was have"
+          ],
+          "answer": "had",
+          "why": {
+            "en": "The speaker had the key at a finished past time, so have becomes had.",
+            "zh": "句子表示昨天下午持有鎖匙的狀態，因此 have 要用過去式 had。"
+          }
+        },
+        {
+          "stem": "It is noon now. We ____ (watch) a short film in our English lesson at 9 a.m. today, then discussed its ending.",
+          "choices": [
+            "watched",
+            "watch",
+            "did watched"
+          ],
+          "answer": "watched",
+          "why": {
+            "en": "The lesson at 9 a.m. is already over, so the completed viewing uses watched even though today has not ended.",
+            "zh": "上午九時的課堂已結束，所以已完成的觀看動作用 watched，即使今天尚未完結。"
+          }
+        },
+        {
+          "stem": "Last Saturday, Ava ____ (take) a photograph of the class display and sent it to her friend.",
+          "choices": [
+            "takes",
+            "taken",
+            "took"
+          ],
+          "answer": "took",
+          "why": {
+            "en": "Last Saturday places the completed action in the past, so use took, not the present form takes or the participle taken.",
+            "zh": "last Saturday 表示過去已完成的動作，因此用 took，而不是現在式 takes 或過去分詞 taken。"
+          }
+        },
+        {
+          "stem": "Yesterday evening, Sam ____ (write) one page of his story and then closed his notebook.",
+          "choices": [
+            "write",
+            "wrote",
+            "did wrote"
+          ],
+          "answer": "wrote",
+          "why": {
+            "en": "Sam completed the writing before closing his notebook, so use the irregular past form wrote.",
+            "zh": "Sam 寫完後才合上簿，所以這個已完成的動作用不規則過去式 wrote。"
+          }
+        },
+        {
+          "stem": "Complete the finished past action: Before yesterday's match, I ____ (put) my bag under a bench.",
+          "choices": [
+            "put",
+            "was put",
+            "am putting"
+          ],
+          "answer": "put",
+          "why": {
+            "en": "The past form of put is also put, and here I performed the action before yesterday's match.",
+            "zh": "put 的過去式仍是 put，而句子表示 I 在昨天比賽前做了這個動作。"
+          }
+        },
+        {
+          "stem": "I ____ (not eat) the sandwich at yesterday's picnic because I dropped it in the mud.",
+          "choices": [
+            "did not ate",
+            "does not eat",
+            "did not eat"
+          ],
+          "answer": "did not eat",
+          "why": {
+            "en": "Yesterday's missed action uses did not, which must be followed by the base verb eat.",
+            "zh": "昨天沒有做的動作用 did not，後面的 eat 必須保留原形。"
+          }
+        },
+        {
+          "stem": "Ask about yesterday's completed visit: '____ (visit) the new bookshop after school?'",
+          "choices": [
+            "Did you visited",
+            "Did you visit",
+            "Do you visited"
+          ],
+          "answer": "Did you visit",
+          "why": {
+            "en": "A question about yesterday uses did before you and the base verb visit after it.",
+            "zh": "問及昨天的事用 did 放在 you 前面，後面的 visit 要用原形。"
+          }
+        },
+        {
+          "stem": "The question concerns last Monday's lesson: 'Why ____ (not bring) your reading book that day?'",
+          "choices": [
+            "did you not bring",
+            "did you not brought",
+            "were you not bring"
+          ],
+          "answer": "did you not bring",
+          "why": {
+            "en": "The past negative question uses did you not followed by the base verb bring.",
+            "zh": "過去式否定問句用 did you not，後面的 bring 要用原形。"
+          }
+        },
+        {
+          "stem": "After yesterday's long hike, my younger brother ____ (be) very tired and went straight to bed.",
+          "choices": [
+            "were",
+            "is",
+            "was"
+          ],
+          "answer": "was",
+          "why": {
+            "en": "The tiredness was a past state, and the singular subject my younger brother takes was.",
+            "zh": "疲倦是過去的狀態，而 my younger brother 是單數主語，所以用 was。"
+          }
+        },
+        {
+          "stem": "We ____ (be) at the swimming pool at noon yesterday, but it was closed.",
+          "choices": [
+            "was",
+            "were",
+            "are"
+          ],
+          "answer": "were",
+          "why": {
+            "en": "At noon yesterday identifies a past state, and the subject we takes were.",
+            "zh": "at noon yesterday 指出過去的狀態，而主語 we 配 were。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Background Actions and Changing Time",
+        "zh": "背景動作與時間轉換"
+      },
+      "rule": {
+        "en": "Which action was already happening? Use was or were + verb-ing for that action. Use the past simple for the finished event that happened during it.",
+        "zh": "哪個動作當時已在進行？那個動作用 was 或 were 加動詞 -ing 形式。期間發生並已完成的事件則用一般過去式。"
+      },
+      "examples": [
+        {
+          "sentence": "We were rehearsing in the hall when a bird flew through the open window.",
+          "note": {
+            "en": "The rehearsal was already in progress; the bird's arrival is the completed event.",
+            "zh": "排練是當時已在進行的背景動作；鳥飛進來則是已發生的事件。"
+          }
+        },
+        {
+          "sentence": "Yesterday, the teacher asked, 'Why are you standing outside?' Today, I am sitting in class again.",
+          "note": {
+            "en": "The quotation describes the teacher's present moment yesterday; today starts a new time frame.",
+            "zh": "引號內的問句描述老師昨天說話那一刻的情況；today 則把時間轉到今天。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Context clue",
+            "zh": "語境線索"
+          },
+          {
+            "en": "Decision",
+            "zh": "判斷方法"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Already in progress at a past moment",
+              "zh": "過去某刻已在進行"
+            },
+            {
+              "en": "Use was/were + verb-ing, matching the subject.",
+              "zh": "用 was/were 加動詞的 -ing 形式，並配合主語。"
+            }
+          ],
+          [
+            {
+              "en": "A completed event during that action",
+              "zh": "背景動作期間發生的已完成事件"
+            },
+            {
+              "en": "Use the simple past; when or while alone does not decide the tense.",
+              "zh": "用一般過去式；不能單憑 when 或 while 決定時態。"
+            }
+          ],
+          [
+            {
+              "en": "A quotation or a return to now",
+              "zh": "直接引語或回到現在"
+            },
+            {
+              "en": "Check whose moment is being described, not only the story's date.",
+              "zh": "要看句子描述誰的哪一刻，不能只看故事的日期。"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "At 8 p.m. yesterday, I was halfway through making a model. Complete the background action: I ____ (build) a small bridge.",
+          "choices": [
+            "were building",
+            "was building",
+            "was build"
+          ],
+          "answer": "was building",
+          "why": {
+            "en": "The model was still being made at that past moment, so I takes was building.",
+            "zh": "模型在過去那一刻仍在製作中，因此 I 配 was building。"
+          }
+        },
+        {
+          "stem": "At four yesterday, we were halfway through our warm-up. Complete the action in progress at that past moment: We ____ (jog) around the playground.",
+          "choices": [
+            "were jogging",
+            "are jogging",
+            "were jog"
+          ],
+          "answer": "were jogging",
+          "why": {
+            "en": "The jogging was in progress yesterday, not now, so use were jogging with the subject we.",
+            "zh": "慢跑是在昨天而非現在進行的動作，因此主語 we 配 were jogging。"
+          }
+        },
+        {
+          "stem": "Ask about an action in progress at a past moment: 'What ____ (read) when the librarian came over yesterday?'",
+          "choices": [
+            "was you reading",
+            "did you reading",
+            "were you reading"
+          ],
+          "answer": "were you reading",
+          "why": {
+            "en": "The question asks about ongoing reading in the past, so put were before you and use reading.",
+            "zh": "問句問及過去正在進行的閱讀動作，所以 were 放在 you 前面，動詞用 reading。"
+          }
+        },
+        {
+          "stem": "Describe what was not in progress at 9 p.m. yesterday: The twins ____ (not sleep); they were still doing their project.",
+          "choices": [
+            "was not sleeping",
+            "were not sleeping",
+            "were not sleep"
+          ],
+          "answer": "were not sleeping",
+          "why": {
+            "en": "The negative past continuous uses were not plus sleeping because the twins are plural.",
+            "zh": "twins 是複數主語，因此過去進行式否定句用 were not 加 sleeping。"
+          }
+        },
+        {
+          "stem": "Yesterday, I was already in the middle of washing my trainers when the phone rang. Describe that background action: I ____ (wash) my trainers when it rang.",
+          "choices": [
+            "was washing",
+            "am washing",
+            "were washing"
+          ],
+          "answer": "was washing",
+          "why": {
+            "en": "The washing was already in progress before the past phone call, so use was washing with I.",
+            "zh": "洗鞋在昨天電話響起前已在進行，因此 I 配 was washing。"
+          }
+        },
+        {
+          "stem": "While we were queuing for lunch yesterday, a pupil ____ (drop) a tray with a loud crash; describe the single completed event.",
+          "choices": [
+            "drops",
+            "was drop",
+            "dropped"
+          ],
+          "answer": "dropped",
+          "why": {
+            "en": "The single crash is a completed event during the ongoing queue, so use the simple past dropped.",
+            "zh": "托盤跌下是排隊期間發生的一次已完成事件，所以用一般過去式 dropped。"
+          }
+        },
+        {
+          "stem": "While Mei was packing yesterday, her pen rolled under the bed. What does 'was packing' tell us?",
+          "choices": [
+            "Mei packs her bag every day.",
+            "Mei's packing was in progress when the pen rolled away.",
+            "Mei had finished packing before the pen rolled away."
+          ],
+          "answer": "Mei's packing was in progress when the pen rolled away.",
+          "why": {
+            "en": "Was packing presents the packing as an ongoing background action at the time the pen rolled away.",
+            "zh": "was packing 把收拾物品描述為筆滾走時仍在進行的背景動作。"
+          }
+        },
+        {
+          "stem": "Yesterday, Ben saw me holding a camera and asked, 'Why ____ (film) me right now?' Complete his question about the action at that moment.",
+          "choices": [
+            "are you filming",
+            "is you filming",
+            "are you film"
+          ],
+          "answer": "are you filming",
+          "why": {
+            "en": "Inside Ben's direct speech, right now means his speaking moment, so the question uses are you filming.",
+            "zh": "Ben 的直接引語中，right now 指他說話的那一刻，所以問句用 are you filming。"
+          }
+        },
+        {
+          "stem": "Last night I made a paper mask. As I write this message, I ____ (decorate) it with coloured stars; describe the action in progress now.",
+          "choices": [
+            "was decorating",
+            "am decorate",
+            "am decorating"
+          ],
+          "answer": "am decorating",
+          "why": {
+            "en": "As I write this message changes the focus from last night to an action happening now, so use am decorating.",
+            "zh": "as I write this message 把焦點從昨晚轉到此刻正在做的動作，所以用 am decorating。"
+          }
+        },
+        {
+          "stem": "Yesterday, a club leader explained a regular practice: 'We ____ (check) the equipment before every meeting.' Use the simple present inside the quotation.",
+          "choices": [
+            "checks",
+            "check",
+            "are check"
+          ],
+          "answer": "check",
+          "why": {
+            "en": "Before every meeting describes the club's regular practice, and we takes the base verb check inside the quotation.",
+            "zh": "before every meeting 表示學會的慣常做法，而引語中的 we 配原形動詞 check。"
+          }
+        }
+      ]
+    }
+  ]
+}

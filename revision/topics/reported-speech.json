@@ -1,0 +1,645 @@
+{
+  "key": "reported-speech",
+  "title": {
+    "en": "Reported Speech",
+    "zh": "間接引語"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Choose the Frame and People",
+        "zh": "選擇引述結構，辨清人物"
+      },
+      "rule": {
+        "en": "Who spoke, and who listened? For a statement, use said or told someone. For a request, use asked someone. Choose pronouns that still point to the right people.",
+        "zh": "誰說話？誰在聽？轉述陳述句可用 said 或 told someone；轉述請求則用 asked someone。選用代名詞時，要確保仍指原來的人。"
+      },
+      "examples": [
+        {
+          "sentence": "Eva said to her brother Max, ‘I have your ruler.’ → Eva told Max that she had his ruler.",
+          "note": {
+            "en": "In this report, she refers to Eva, and his refers to her brother Max, who owns the ruler.",
+            "zh": "這句引述中的 she 指 Eva，his 則指擁有直尺的哥哥或弟弟 Max。"
+          }
+        },
+        {
+          "sentence": "The girls said, ‘Our bags are too heavy for us.’ → The girls said their bags were too heavy for them.",
+          "note": {
+            "en": "An outside reporter uses their and them for the girls; the statement does not need that.",
+            "zh": "不屬於這群女孩的人引述她們的話時，用 their 和 them 指她們；陳述內容前的 that 可省略。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Message",
+            "zh": "說話內容"
+          },
+          {
+            "en": "Reporting frame",
+            "zh": "引述結構"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "A statement",
+              "zh": "陳述"
+            },
+            {
+              "en": "said (to someone) / told someone",
+              "zh": "said（可加 to + 對象）／told + 對象"
+            }
+          ],
+          [
+            {
+              "en": "A polite request",
+              "zh": "禮貌請求"
+            },
+            {
+              "en": "asked someone",
+              "zh": "asked + 對象"
+            }
+          ],
+          [
+            {
+              "en": "An order / a warning",
+              "zh": "命令／警告"
+            },
+            {
+              "en": "ordered someone / warned someone",
+              "zh": "ordered + 對象／warned + 對象"
+            }
+          ],
+          [
+            {
+              "en": "A reminder",
+              "zh": "提醒"
+            },
+            {
+              "en": "reminded someone",
+              "zh": "reminded + 對象"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Complete the statement without adding a listener: Leo ____ that the bus was full.",
+          "choices": [
+            "told",
+            "said",
+            "said him"
+          ],
+          "answer": "said",
+          "why": {
+            "en": "Said can introduce a statement without naming a listener, whereas told needs a person here.",
+            "zh": "Said 可直接引出陳述內容，不必寫出聽話者；這裏的 told 後則須有對象。"
+          }
+        },
+        {
+          "stem": "Choose the correct frame: Hana ____ me that the lunch queue was long.",
+          "choices": [
+            "told to",
+            "said",
+            "told"
+          ],
+          "answer": "told",
+          "why": {
+            "en": "Told takes the listener me directly, without to.",
+            "zh": "Told 後直接接聽話者 me，不加 to。"
+          }
+        },
+        {
+          "stem": "Keep the reporting verb said: Amir ____ his cousin that the film was funny.",
+          "choices": [
+            "said to",
+            "said",
+            "said that"
+          ],
+          "answer": "said to",
+          "why": {
+            "en": "With said, use to before the listener his cousin.",
+            "zh": "使用 said 時，要在聽話者 his cousin 前加 to。"
+          }
+        },
+        {
+          "stem": "‘Please hold my bag,’ Rosa said to Kim. Report this as a polite request: Rosa ____ Kim to hold her bag.",
+          "choices": [
+            "said",
+            "asked to",
+            "asked"
+          ],
+          "answer": "asked",
+          "why": {
+            "en": "Asked Kim to hold reports a request and places the listener directly after asked.",
+            "zh": "Asked Kim to hold 用來引述請求，聽話者 Kim 直接放在 asked 後。"
+          }
+        },
+        {
+          "stem": "A teacher said, ‘Do not touch the hot tray; it could burn you.’ Which verb clearly reports the danger? The teacher ____ the pupils not to touch it.",
+          "choices": [
+            "reminded",
+            "warned",
+            "asked"
+          ],
+          "answer": "warned",
+          "why": {
+            "en": "Warned expresses the teacher's message about the risk of being burnt.",
+            "zh": "Warned 表達老師指出燙傷危險的意思。"
+          }
+        },
+        {
+          "stem": "The deadline was already known. ‘Remember to return the form,’ the secretary said. Which verb highlights the reminder? She ____ us to return it.",
+          "choices": [
+            "reminded",
+            "ordered",
+            "warned"
+          ],
+          "answer": "reminded",
+          "why": {
+            "en": "Reminded highlights remembering a task that we already knew about.",
+            "zh": "Reminded 強調提醒我們記得完成一項已知的任務。"
+          }
+        },
+        {
+          "stem": "‘Leave the court at once!’ the guard said firmly. Which verb clearly reports a firm order? The guard ____ the boys to leave.",
+          "choices": [
+            "asked",
+            "reminded",
+            "ordered"
+          ],
+          "answer": "ordered",
+          "why": {
+            "en": "Ordered matches the guard's firm instruction to leave immediately.",
+            "zh": "Ordered 配合保安堅決要求男孩們立即離開的語氣。"
+          }
+        },
+        {
+          "stem": "The twins said, ‘We are ready.’ You are not one of the twins. Complete your report: The twins said that ____ were ready.",
+          "choices": [
+            "we",
+            "they",
+            "he"
+          ],
+          "answer": "they",
+          "why": {
+            "en": "We refers to both twins, so a reporter outside their group uses they.",
+            "zh": "We 指兩名雙胞胎；不屬於他們一組的引述者應用 they。"
+          }
+        },
+        {
+          "stem": "I am Jo. Bella said to me, ‘I can help you.’ Complete my report: Bella told me that she could help ____.",
+          "choices": [
+            "me",
+            "her",
+            "him"
+          ],
+          "answer": "me",
+          "why": {
+            "en": "You originally addressed Jo, who now reports the message using me.",
+            "zh": "原句的 you 指 Jo；Jo 現在親自引述，便用 me。"
+          }
+        },
+        {
+          "stem": "Nora said to her brother, ‘Your shoes are muddy.’ Nora’s friend, who is not her brother, reports: Nora told her brother that ____ shoes were muddy.",
+          "choices": [
+            "her",
+            "my",
+            "his"
+          ],
+          "answer": "his",
+          "why": {
+            "en": "Your refers to the brother's shoes, so the friend uses his.",
+            "zh": "Your 指哥哥或弟弟的鞋，所以朋友引述時用 his。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Build the Reported Clause",
+        "zh": "組成間接引述內容"
+      },
+      "rule": {
+        "en": "After a past reporting verb, the tense often moves back. It can stay the same if the message is still true. For instructions, use told someone to do or not to do something.",
+        "zh": "轉述動詞是過去式時，所述內容的時態常會向後移。如果內容仍然屬實，時態也可不變。轉述指示用 told someone to do 或 not to do something。"
+      },
+      "examples": [
+        {
+          "sentence": "Owen said, ‘I am drawing a map.’ → Owen said that he was drawing a map.",
+          "note": {
+            "en": "Was drawing is the usual shift here; had been drawing needs a suitable context about an earlier activity.",
+            "zh": "這裏通常改為 was drawing；had been drawing 則需要適合引述較早活動的語境。"
+          }
+        },
+        {
+          "sentence": "Miss Chan told the girls, ‘Give me your bags before you leave.’ → Miss Chan told the girls to give her their bags before they left.",
+          "note": {
+            "en": "To give reports the instruction, her and their identify the people, and before they left is a clause; before leaving is also possible.",
+            "zh": "To give 引述指示，her 和 their 辨明人物，而 before they left 是分句；也可用 before leaving。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Direct form",
+            "zh": "直接引語形式"
+          },
+          {
+            "en": "Past report or instruction",
+            "zh": "過去式引述或指示"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "is tired / is working / is not going to play",
+              "zh": "原句：is tired／is working／is not going to play"
+            },
+            {
+              "en": "Usually was tired / was working / was not going to play; had been forms need a suitable context",
+              "zh": "通常改為 was tired／was working／was not going to play；had been 的形式須配合語境"
+            }
+          ],
+          [
+            {
+              "en": "has finished / bought",
+              "zh": "已完成（現在完成式）／買了（過去式）"
+            },
+            {
+              "en": "had finished / bought or had bought",
+              "zh": "引述：had finished／bought 或 had bought"
+            }
+          ],
+          [
+            {
+              "en": "will / can / may / should",
+              "zh": "將會／能夠／可能／應該"
+            },
+            {
+              "en": "would / could / might / should",
+              "zh": "改為 would／could／might；should 不變"
+            }
+          ],
+          [
+            {
+              "en": "Wait. / Do not wait.",
+              "zh": "Wait.／Do not wait.（指示）"
+            },
+            {
+              "en": "told someone to wait / not to wait",
+              "zh": "told + 對象 + to wait／not to wait"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "‘I am painting a sign,’ said Ruth. Use the past continuous in the report: Ruth said that she ____ a sign.",
+          "choices": [
+            "was painting",
+            "was paint",
+            "were painting"
+          ],
+          "answer": "was painting",
+          "why": {
+            "en": "The requested past continuous for the singular subject she is was painting.",
+            "zh": "題目要求過去進行式，單數主語 she 應配 was painting。"
+          }
+        },
+        {
+          "stem": "‘I have packed my lunch,’ said Finn. Use the past perfect in the report: Finn said that he ____ his lunch.",
+          "choices": [
+            "had pack",
+            "has packed",
+            "had packed"
+          ],
+          "answer": "had packed",
+          "why": {
+            "en": "The past perfect uses had followed by the past participle packed.",
+            "zh": "過去完成式用 had 加過去分詞 packed。"
+          }
+        },
+        {
+          "stem": "‘I bought a ticket,’ said Ada. Choose the pair containing a simple past form and a past perfect form that can report the same event: Ada said that she ____ a ticket.",
+          "choices": [
+            "buys / had bought",
+            "bought / had bought",
+            "bought / has bought"
+          ],
+          "answer": "bought / had bought",
+          "why": {
+            "en": "A simple past event can remain bought or be shifted to the past perfect had bought in this report.",
+            "zh": "這句引述中的過去事件可保留 bought，或改為過去完成式 had bought。"
+          }
+        },
+        {
+          "stem": "‘I am not going to enter the race,’ said Yusuf. Change am to its past form and keep the negative plan: Yusuf said that he ____ to enter the race.",
+          "choices": [
+            "was not going",
+            "was not go",
+            "were not going"
+          ],
+          "answer": "was not going",
+          "why": {
+            "en": "Was not going keeps the negative going to plan and agrees with he.",
+            "zh": "Was not going 保留否定的 going to 計劃，並與 he 配合。"
+          }
+        },
+        {
+          "stem": "‘I will carry the box,’ said Mei. Shift will to its past reporting form: Mei said that she ____ the box.",
+          "choices": [
+            "would carried",
+            "will carry",
+            "would carry"
+          ],
+          "answer": "would carry",
+          "why": {
+            "en": "Will shifts to would, and the verb after would stays in the base form carry.",
+            "zh": "Will 改為 would，would 後的動詞仍用原形 carry。"
+          }
+        },
+        {
+          "stem": "‘I cannot open the locker,’ said Sam. Shift can to its past form and keep the negative meaning: Sam said that he ____ the locker.",
+          "choices": [
+            "could open",
+            "could not open",
+            "could not opened"
+          ],
+          "answer": "could not open",
+          "why": {
+            "en": "Could not open changes can to could while preserving Sam's inability to open it.",
+            "zh": "Could not open 把 can 改為 could，並保留 Sam 無法打開儲物櫃的意思。"
+          }
+        },
+        {
+          "stem": "‘I may enter the quiz,’ said Pia. Shift may to its past reporting form: Pia said that she ____ the quiz.",
+          "choices": [
+            "might enter",
+            "might entered",
+            "may enter"
+          ],
+          "answer": "might enter",
+          "why": {
+            "en": "May shifts to might, followed by the base form enter.",
+            "zh": "May 改為 might，後面接動詞原形 enter。"
+          }
+        },
+        {
+          "stem": "Dad told me, ‘You should rest.’ Keep the advice in the report: Dad told me that I ____.",
+          "choices": [
+            "shall rest",
+            "should rested",
+            "should rest"
+          ],
+          "answer": "should rest",
+          "why": {
+            "en": "Should stays should in reported advice and takes the base form rest.",
+            "zh": "引述勸告時 should 不變，後面接動詞原形 rest。"
+          }
+        },
+        {
+          "stem": "Miss Ho asked a boy called Al, ‘Please close the window before you leave.’ Report this later using the simple past after before: Miss Ho asked Al to close the window before ____.",
+          "choices": [
+            "he leaves",
+            "he left",
+            "him left"
+          ],
+          "answer": "he left",
+          "why": {
+            "en": "He left supplies the subject and the requested simple past verb after before.",
+            "zh": "He left 在 before 後提供主語和題目要求的過去式動詞。"
+          }
+        },
+        {
+          "stem": "‘Do not run on the stairs,’ the teacher told us. Report the same instruction: The teacher told us ____ on the stairs.",
+          "choices": [
+            "not to run",
+            "to run",
+            "do not run"
+          ],
+          "answer": "not to run",
+          "why": {
+            "en": "Not to run reports the negative instruction after told us.",
+            "zh": "Told us 後用 not to run 引述否定指示。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Shift the Time and Viewpoint",
+        "zh": "調整時間與引述角度"
+      },
+      "rule": {
+        "en": "Imagine when and where each person speaks. Today may become that day, and here may become there. Only change a word if the time or place it points to has changed.",
+        "zh": "先想想兩次說話的時間和地點。today 可改為 that day，here 可改為 there。只有在時間或地點的參照改變時，才需要改字。"
+      },
+      "examples": [
+        {
+          "sentence": "On Monday, Tess said, ‘I will return next week.’ In a later report: Tess said that she would return the following week.",
+          "note": {
+            "en": "The following week means the week after Tess spoke; the next week is another possible wording.",
+            "zh": "The following week 指 Tess 說話後的下一個星期；也可寫成 the next week。"
+          }
+        },
+        {
+          "sentence": "At the pool, the boys said, ‘These seats are wet here.’ Later, at school: The boys said that those seats were wet there.",
+          "note": {
+            "en": "The reporter is now away from the pool and seats, so these and here become those and there.",
+            "zh": "引述者現在不在泳池和那些座位旁，所以 these 和 here 改為 those 和 there。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Original viewpoint",
+            "zh": "原來的角度"
+          },
+          {
+            "en": "Later or more distant viewpoint",
+            "zh": "較後時間或較遠位置的角度"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "now / today / tonight",
+              "zh": "現在／今天／今晚"
+            },
+            {
+              "en": "then or at that moment / that day / that night",
+              "zh": "當時／那天／那晚"
+            }
+          ],
+          [
+            {
+              "en": "tomorrow / yesterday",
+              "zh": "明天／昨天"
+            },
+            {
+              "en": "the next or following day / the day before or previous day",
+              "zh": "原來說話日的翌日／前一天"
+            }
+          ],
+          [
+            {
+              "en": "two days ago / next Friday",
+              "zh": "兩天前／下星期五"
+            },
+            {
+              "en": "two days before or previously / the next or following Friday",
+              "zh": "比原來說話時間早兩天／原來說話日之後的星期五"
+            }
+          ],
+          [
+            {
+              "en": "this / these / here / come",
+              "zh": "這個／這些／這裏／來"
+            },
+            {
+              "en": "that / those / there when the reference is distant; come may become go if the movement viewpoint changes",
+              "zh": "所指的人、物或地方較遠時可用 that／those／there；移動角度改變時，come 可改為 go"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "At 4 p.m., Ben said, ‘I am waiting now.’ At 8 p.m., report the 4 p.m. moment: Ben said that he was waiting ____.",
+          "choices": [
+            "tomorrow",
+            "now",
+            "then"
+          ],
+          "answer": "then",
+          "why": {
+            "en": "Then points back to the 4 p.m. speaking moment, not the reporter's current 8 p.m.",
+            "zh": "Then 指回下午四時的說話時刻，而不是引述時的晚上八時。"
+          }
+        },
+        {
+          "stem": "On Tuesday, May said, ‘I can stay today.’ On Friday, report the Tuesday offer: May said that she could stay ____.",
+          "choices": [
+            "that day",
+            "today",
+            "tomorrow"
+          ],
+          "answer": "that day",
+          "why": {
+            "en": "That day refers to Tuesday, while today and tomorrow would refer to Friday and Saturday in this report.",
+            "zh": "That day 指星期二；這次引述中的 today 和 tomorrow 則指星期五和星期六。"
+          }
+        },
+        {
+          "stem": "On Monday afternoon, Ray said, ‘I will phone tonight.’ On Thursday, report his plan for Monday night: Ray said that he would phone ____.",
+          "choices": [
+            "tonight",
+            "that night",
+            "tomorrow night"
+          ],
+          "answer": "that night",
+          "why": {
+            "en": "That night preserves the planned Monday night rather than moving the call to Thursday or Friday night.",
+            "zh": "That night 保留原定的星期一晚上，不會把通話改成星期四或星期五晚上。"
+          }
+        },
+        {
+          "stem": "On Monday, Liv said, ‘I will swim tomorrow.’ On Friday, report the Tuesday plan using an expression relative to Monday: Liv said that she would swim ____.",
+          "choices": [
+            "the day before",
+            "tomorrow",
+            "the following day"
+          ],
+          "answer": "the following day",
+          "why": {
+            "en": "The following day means the day after Liv spoke on Monday, so it preserves Tuesday.",
+            "zh": "The following day 指 Liv 在星期一說話後的一天，因此仍是星期二。"
+          }
+        },
+        {
+          "stem": "On Wednesday, Joe said, ‘I lost my cap yesterday.’ On Saturday, report the Tuesday loss relative to his speaking day: Joe said that he had lost his cap ____.",
+          "choices": [
+            "the day before",
+            "yesterday",
+            "the next day"
+          ],
+          "answer": "the day before",
+          "why": {
+            "en": "The day before points to Tuesday, the day before Joe's Wednesday statement.",
+            "zh": "The day before 指 Joe 在星期三說話之前的一天，即星期二。"
+          }
+        },
+        {
+          "stem": "On Friday, Ali said, ‘I sent the email two days ago.’ On Monday, report the Wednesday email relative to Friday: Ali said that he had sent it ____.",
+          "choices": [
+            "in two days",
+            "two days before",
+            "two days ago"
+          ],
+          "answer": "two days before",
+          "why": {
+            "en": "Two days before counts back from Ali's Friday statement, keeping the email on Wednesday.",
+            "zh": "Two days before 從 Ali 在星期五說話的時間倒數兩天，保留星期三寄電郵的意思。"
+          }
+        },
+        {
+          "stem": "On Monday 3 May, the teacher said, ‘Return the books by next Friday.’ On Monday 10 May, report the 7 May deadline relative to the original instruction: The teacher told us to return the books by ____.",
+          "choices": [
+            "next Friday",
+            "the following Monday",
+            "the following Friday"
+          ],
+          "answer": "the following Friday",
+          "why": {
+            "en": "The following Friday is the Friday after the original 3 May instruction, so it refers to 7 May.",
+            "zh": "The following Friday 指原來五月三日指示之後的星期五，即五月七日。"
+          }
+        },
+        {
+          "stem": "At a shop, Nia said, ‘I will not buy this hat.’ Later, away from the shop, use the singular demonstrative for a hat distant from the reporter: Nia said that she would not buy ____ hat.",
+          "choices": [
+            "this",
+            "that",
+            "those"
+          ],
+          "answer": "that",
+          "why": {
+            "en": "That is the singular distant form requested here; this is the near form and those is plural.",
+            "zh": "That 是題目要求的單數遠指形式；this 是近指形式，those 則是複數。"
+          }
+        },
+        {
+          "stem": "At the beach, Mo said, ‘I can practise here.’ Later, at school, report the beach location: Mo said that he could practise ____.",
+          "choices": [
+            "there",
+            "here",
+            "then"
+          ],
+          "answer": "there",
+          "why": {
+            "en": "There refers to the beach away from the reporter, while here would mean the school and then gives a time.",
+            "zh": "There 指引述者不在的海灘；here 會指學校，而 then 表示時間。"
+          }
+        },
+        {
+          "stem": "At home, Elsie told her sister, ‘I will come home after training.’ A friend at school reports the journey as movement away from the friend’s location: Elsie told her sister that she would ____ home after training.",
+          "choices": [
+            "come",
+            "stay",
+            "go"
+          ],
+          "answer": "go",
+          "why": {
+            "en": "Go fits the requested school viewpoint; come can be valid when adopting the home viewpoint, while stay means no journey.",
+            "zh": "Go 配合題目指定的學校角度；採用家人的角度時 come 也可成立，而 stay 表示留下，沒有前往的意思。"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "key": "articles",
+  "title": {
+    "en": "Nouns With and Without Articles",
+    "zh": "名詞與冠詞"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Start with the Noun and Sound",
+        "zh": "先看名詞，再聽讀音"
+      },
+      "rule": {
+        "en": "Can you count the noun? Use a or an for one thing that is not yet identified. Listen to the next sound: a uniform, but an umbrella.",
+        "zh": "先看名詞是否可數。首次提到一件未指明的事物，可用 a 或 an。看下一個字的開首讀音：a uniform，但要說 an umbrella。"
+      },
+      "examples": [
+        {
+          "sentence": "For the trip, I packed a uniform and an extra shirt.",
+          "note": {
+            "en": "Uniform starts with a consonant sound, but extra starts with a vowel sound; listen to the word immediately after the article.",
+            "zh": "uniform 以輔音開頭，extra 則以元音開頭；要聽冠詞後緊接的字，而不是只看名詞的首個字母。"
+          }
+        },
+        {
+          "sentence": "We need paper for the posters and a sheet of paper for each label.",
+          "note": {
+            "en": "Paper is uncountable here, but sheet is a singular countable unit, so it can take a.",
+            "zh": "這裏的 paper 是不可數名詞，但 sheet 是可數的單位，單數時可用 a。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Check",
+            "zh": "檢查重點"
+          },
+          {
+            "en": "Useful contrast",
+            "zh": "實用對比"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "The next sound, not the letter",
+              "zh": "看下一個字的讀音，不只看字母"
+            },
+            {
+              "en": "a useful tool / an unusual tool",
+              "zh": "a useful tool：輔音開頭；an unusual tool：元音開頭"
+            }
+          ],
+          [
+            {
+              "en": "An adjective can change the sound",
+              "zh": "形容詞可改變緊接的讀音"
+            },
+            {
+              "en": "a bag / an empty bag",
+              "zh": "bag 前用 a；empty bag 前用 an"
+            }
+          ],
+          [
+            {
+              "en": "A countable unit",
+              "zh": "可數的單位"
+            },
+            {
+              "en": "juice / a bottle of juice",
+              "zh": "juice 不可數；bottle 是可數的容器"
+            }
+          ],
+          [
+            {
+              "en": "Plural or uncountable, not specific",
+              "zh": "非特指的複數或不可數名詞"
+            },
+            {
+              "en": "collect stamps / need advice",
+              "zh": "stamps 是複數；advice 不可數，這裏兩者都不用冠詞"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Sam needs one tool, not a particular one: 'I need ____ useful tool for this model.'",
+          "choices": [
+            "an",
+            "a",
+            "X"
+          ],
+          "answer": "a",
+          "why": {
+            "en": "Use a because tool is singular and countable, and useful begins with a consonant sound like the start of you.",
+            "zh": "tool 是單數可數名詞，而 useful 的開頭讀音跟 you 一樣是輔音，所以用 a。"
+          }
+        },
+        {
+          "stem": "Describe the length of the wait: 'We waited for ____ hour before the concert.'",
+          "choices": [
+            "an",
+            "X",
+            "a"
+          ],
+          "answer": "an",
+          "why": {
+            "en": "Use an because hour is a singular countable unit and its h is silent, leaving a vowel sound first.",
+            "zh": "hour 是單數可數的時間單位，h 不發音，因此以元音開頭，要用 an。"
+          }
+        },
+        {
+          "stem": "No particular university has been chosen: 'My brother hopes to study at ____ university.'",
+          "choices": [
+            "X",
+            "an",
+            "a"
+          ],
+          "answer": "a",
+          "why": {
+            "en": "Use a for one unspecified university because university begins with a consonant sound like you.",
+            "zh": "這裏沒有指定哪間大學，而 university 以 you 的輔音開頭，所以用 a。"
+          }
+        },
+        {
+          "stem": "Introduce one new activity: 'Our club has planned ____ exciting game for Friday.'",
+          "choices": [
+            "an",
+            "a",
+            "X"
+          ],
+          "answer": "an",
+          "why": {
+            "en": "Use an because the singular countable noun game follows exciting, which starts with a vowel sound.",
+            "zh": "game 是單數可數名詞，而冠詞後緊接的 exciting 以元音開頭，所以用 an。"
+          }
+        },
+        {
+          "stem": "Choose the sentence that introduces one previously unmentioned snack.",
+          "choices": [
+            "I bought sandwich after practice.",
+            "I bought an sandwich after practice.",
+            "I bought a sandwich after practice."
+          ],
+          "answer": "I bought a sandwich after practice.",
+          "why": {
+            "en": "A sandwich introduces one countable snack, and sandwich begins with a consonant sound.",
+            "zh": "a sandwich 用來首次提及一份可數的小食，sandwich 以輔音開頭，所以用 a。"
+          }
+        },
+        {
+          "stem": "Which phrase correctly describes one container of milk?",
+          "choices": [
+            "an bottle of milk",
+            "a bottle of milk",
+            "a bottles of milk"
+          ],
+          "answer": "a bottle of milk",
+          "why": {
+            "en": "Bottle is a singular countable container, while milk here names the uncountable drink inside it.",
+            "zh": "bottle 是單數可數的容器，milk 在這裏則指容器內不可數的飲品。"
+          }
+        },
+        {
+          "stem": "You want one suggestion from your teacher: 'Could you give me ____ about my project?'",
+          "choices": [
+            "an advice",
+            "a advice",
+            "a piece of advice"
+          ],
+          "answer": "a piece of advice",
+          "why": {
+            "en": "Advice is uncountable, so use the countable unit a piece of advice for one suggestion.",
+            "zh": "advice 是不可數名詞，要表示一項建議，可用可數單位 a piece of advice。"
+          }
+        },
+        {
+          "stem": "Talk about collecting stickers generally, not a particular set: 'I collect ____ stickers.'",
+          "choices": [
+            "the",
+            "X",
+            "a"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Use no article because stickers is plural and the sentence does not identify a particular set.",
+            "zh": "stickers 是複數，而且句子沒有指定哪一組貼紙，所以不用冠詞。"
+          }
+        },
+        {
+          "stem": "State a general fact, not a fact about a particular supply: 'For our bodies, ____ water is essential.'",
+          "choices": [
+            "X",
+            "the",
+            "a"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Use no article because water is uncountable and this statement is about water in general.",
+            "zh": "water 是不可數名詞，而且這句泛指水的重要性，所以不用冠詞。"
+          }
+        },
+        {
+          "stem": "Talk about practice in general, not one session: 'For beginners, ____ regular practice helps them play better.'",
+          "choices": [
+            "a",
+            "the",
+            "X"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Use no article because practice means the general uncountable activity, not a particular session.",
+            "zh": "practice 在這裏泛指不可數的練習活動，並非某次練習，所以不用冠詞。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Identify Which One with The",
+        "zh": "用 the 指明哪一個"
+      },
+      "rule": {
+        "en": "Can the reader tell which one you mean? Use the if you mentioned it before, described it clearly, or both people know it.",
+        "zh": "讀者知道你指的是哪一個嗎？如果上文已提過、描述很清楚，或雙方都知道所指，就用 the。"
+      },
+      "examples": [
+        {
+          "sentence": "A coach gave us two tickets. The coach asked us to keep the tickets safe.",
+          "note": {
+            "en": "The second sentence points back to both the coach and the two tickets already introduced.",
+            "zh": "第二句的 the coach 和 the tickets 分別指回前文已提及的教練及兩張門票。"
+          }
+        },
+        {
+          "sentence": "We waited by the main entrance of our school office and looked towards the sea.",
+          "note": {
+            "en": "Main entrance identifies the office's main doorway, and the sea is familiar from the shared setting.",
+            "zh": "main entrance 指明學校辦公室的主要入口，而 the sea 指場景中大家知道的海。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Decision cue",
+            "zh": "判斷線索"
+          },
+          {
+            "en": "Contrast and meaning",
+            "zh": "對比及意思"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "First mention or known item",
+              "zh": "首次提及或已知事物"
+            },
+            {
+              "en": "a badge: one new item / the badge: an identifiable item",
+              "zh": "a badge：新提及的一枚徽章；the badge：可辨認的那枚徽章"
+            }
+          ],
+          [
+            {
+              "en": "A description identifies one",
+              "zh": "描述指明唯一對象"
+            },
+            {
+              "en": "the only exit / the same seat / the door closest to us",
+              "zh": "唯一的出口、同一個座位、最接近我們的門，都有明確線索"
+            }
+          ],
+          [
+            {
+              "en": "General or particular material",
+              "zh": "泛指或特指某種物質"
+            },
+            {
+              "en": "Water keeps us alive. / The water in this cup is warm.",
+              "zh": "第一句泛指水；第二句特指這杯裏的水"
+            }
+          ],
+          [
+            {
+              "en": "A vehicle or a travel method",
+              "zh": "某輛交通工具或交通方式"
+            },
+            {
+              "en": "take the bus already mentioned / travel by bus",
+              "zh": "take the bus 指已提及的巴士；by bus 表示乘巴士的方式"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "A volunteer handed me a leaflet. Choose the phrase that refers back to that same leaflet: 'I put ____ in my bag.'",
+          "choices": [
+            "a leaflet",
+            "the leaflet",
+            "an leaflet"
+          ],
+          "answer": "the leaflet",
+          "why": {
+            "en": "The leaflet points back to the particular leaflet the volunteer has just handed you.",
+            "zh": "the leaflet 指回義工剛交給你的那張傳單。"
+          }
+        },
+        {
+          "stem": "Four dancers came to our class. Refer back to all four: '____ showed us a simple dance.'",
+          "choices": [
+            "The dancers",
+            "A dancer",
+            "Dancers"
+          ],
+          "answer": "The dancers",
+          "why": {
+            "en": "The dancers identifies the whole group of four already mentioned, rather than introducing one dancer.",
+            "zh": "The dancers 指前文已提及的四人全組，而不是新提及一位舞者。"
+          }
+        },
+        {
+          "stem": "There is exactly one lift in this building: 'We waited beside ____ only lift.'",
+          "choices": [
+            "a",
+            "X",
+            "the"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "Only shows that there is just one possible lift, so the identifies it.",
+            "zh": "only 表示大樓只有一部升降機，因此用 the 指明它。"
+          }
+        },
+        {
+          "stem": "Ben wants the seat he used yesterday, not a different one: 'Ben chose ____ same seat again.'",
+          "choices": [
+            "the",
+            "a",
+            "X"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "Use the same seat to identify the seat that matches the one Ben used before.",
+            "zh": "the same seat 指明 Ben 以前坐過的同一個座位。"
+          }
+        },
+        {
+          "stem": "Use a definite phrase for the nearest window: 'Please close ____ window closest to your desk.'",
+          "choices": [
+            "a",
+            "the",
+            "X"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "Closest to your desk identifies one window, so the marks it as the intended window.",
+            "zh": "closest to your desk 指明最接近書桌的那扇窗，所以用 the。"
+          }
+        },
+        {
+          "stem": "We can all see one noticeboard beside the classroom door. Which request clearly identifies that board?",
+          "choices": [
+            "Please read a noticeboard beside the door.",
+            "Please read noticeboard beside the door.",
+            "Please read the noticeboard beside the door."
+          ],
+          "answer": "Please read the noticeboard beside the door.",
+          "why": {
+            "en": "The description beside the door lets everyone identify the noticeboard being requested.",
+            "zh": "beside the door 的描述讓大家辨認出要閱讀的那塊告示板。"
+          }
+        },
+        {
+          "stem": "Choose the definite phrase for the particular water in this bottle: 'Do not drink ____ in this bottle.'",
+          "choices": [
+            "water",
+            "the water",
+            "a water"
+          ],
+          "answer": "the water",
+          "why": {
+            "en": "The water identifies a particular supply through in this bottle, even though water is uncountable.",
+            "zh": "雖然 water 不可數，但 in this bottle 指明某一份水，因此用 the water。"
+          }
+        },
+        {
+          "stem": "Which sentence uses a plural noun to talk about birds generally, not a particular group?",
+          "choices": [
+            "Birds need food.",
+            "The birds need food.",
+            "A bird needs food."
+          ],
+          "answer": "Birds need food.",
+          "why": {
+            "en": "Birds is a plural noun used generally without an article; A bird is singular and can also express a general fact.",
+            "zh": "Birds 是不用冠詞的複數名詞，表示泛指；A bird 是單數，也可以用來表達一般事實。"
+          }
+        },
+        {
+          "stem": "Our class is in a garden with one lawn. Choose the definite phrase for that lawn: 'Please keep off ____ in this garden.'",
+          "choices": [
+            "a grass",
+            "grass",
+            "the grass"
+          ],
+          "answer": "the grass",
+          "why": {
+            "en": "The grass refers to the identifiable lawn in this garden, not grass in general.",
+            "zh": "the grass 指這個花園裏可辨認的草地，而不是泛指所有草。"
+          }
+        },
+        {
+          "stem": "Mia says, 'Please bring the folder.' What does the article tell you?",
+          "choices": [
+            "Any folder will do.",
+            "You should be able to identify which folder she means.",
+            "She must be mentioning a folder for the first time."
+          ],
+          "answer": "You should be able to identify which folder she means.",
+          "why": {
+            "en": "The signals an identifiable folder, which may be known from earlier words or the shared situation.",
+            "zh": "the 表示可以辨認的文件夾，線索可以來自前文或大家共同知道的情況。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Check Expressions and Place Names",
+        "zh": "留意常用詞組與地名"
+      },
+      "rule": {
+        "en": "We usually say have lunch, play tennis, go by bus and go home without an article. For a place name, check its usual English form.",
+        "zh": "用餐、做運動和談交通方式時，通常不加冠詞，例如 have lunch、play tennis、go by bus。go home 也不加冠詞。地名要留意慣用的英文寫法。"
+      },
+      "examples": [
+        {
+          "sentence": "After dinner, we went home; we did not stay out at night.",
+          "note": {
+            "en": "Dinner names the ordinary meal, while go home and at night are expressions without an article in this use.",
+            "zh": "dinner 表示一般的晚餐，而 go home 及 at night 是這個用法中不用冠詞的常用詞組。"
+          }
+        },
+        {
+          "sentence": "We met outside Central Station and walked to the Hong Kong Science Museum for the science fair.",
+          "note": {
+            "en": "The station name has no article here; the museum and fair are particular places or events the speaker identifies.",
+            "zh": "這裏的車站名稱不用冠詞；the 則指明說話者所指的特定博物館和科學展覽。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Geographical name",
+            "zh": "地名類別"
+          },
+          {
+            "en": "Usual pattern",
+            "zh": "常見模式"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Continents and most countries",
+              "zh": "洲名及大部分國家名"
+            },
+            {
+              "en": "Asia, Japan: no article",
+              "zh": "Asia、Japan 等通常不用冠詞"
+            }
+          ],
+          [
+            {
+              "en": "Plural or descriptive country names",
+              "zh": "複數或描述式國家名"
+            },
+            {
+              "en": "the Philippines, the United Kingdom",
+              "zh": "the Philippines、the United Kingdom 等名稱用 the"
+            }
+          ],
+          [
+            {
+              "en": "Rivers and mountain ranges",
+              "zh": "河流及山脈"
+            },
+            {
+              "en": "the Thames, the Himalayas",
+              "zh": "河流及山脈名稱通常用 the"
+            }
+          ],
+          [
+            {
+              "en": "Individual mountains",
+              "zh": "單一山峰"
+            },
+            {
+              "en": "Mount Fuji: no article",
+              "zh": "Mount Fuji 等單一山峰名稱通常不用冠詞"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Use the ordinary expression for the midday meal, with no description or particular meal intended: 'We had ____ lunch at noon.'",
+          "choices": [
+            "a",
+            "the",
+            "X"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Use no article with lunch when it names the ordinary meal without a description or particular reference.",
+            "zh": "lunch 在這裏表示一般的午餐，沒有描述或特指某一餐，所以不用冠詞。"
+          }
+        },
+        {
+          "stem": "Name the sport: 'After school, we play ____ basketball.'",
+          "choices": [
+            "X",
+            "the",
+            "a"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Basketball names the sport after play, so it takes no article in this expression.",
+            "zh": "basketball 在 play 後表示運動名稱，這個詞組不用冠詞。"
+          }
+        },
+        {
+          "stem": "State the travel method, not a particular vehicle: 'We travelled to the match by ____ bus.'",
+          "choices": [
+            "the",
+            "X",
+            "a"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "By bus describes a travel method and has no article, unlike a phrase identifying a particular bus.",
+            "zh": "by bus 表示交通方式，所以不用冠詞，跟指明某輛巴士的詞組不同。"
+          }
+        },
+        {
+          "stem": "Use the usual expression meaning 'during the night in general': 'I avoid cycling alone at ____ night.'",
+          "choices": [
+            "the",
+            "a",
+            "X"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "At night is the usual expression for nighttime in general and has no article in this use.",
+            "zh": "at night 是泛指夜間的常用詞組，在這個用法中不用冠詞。"
+          }
+        },
+        {
+          "stem": "Use the continent name: 'Our geography project is about ____ Africa.'",
+          "choices": [
+            "X",
+            "the",
+            "an"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Africa is a continent name and normally takes no article when used on its own.",
+            "zh": "Africa 是洲名，單獨使用時通常不用冠詞。"
+          }
+        },
+        {
+          "stem": "Use the country's standard name: 'Our exchange partner lives in ____ United Kingdom.'",
+          "choices": [
+            "a",
+            "the",
+            "X"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "The United Kingdom is a descriptive country name whose standard wording includes the.",
+            "zh": "United Kingdom 是描述式國家名，其標準名稱包含 the。"
+          }
+        },
+        {
+          "stem": "Name the river: 'Our poster shows a bridge over ____ Thames.'",
+          "choices": [
+            "a",
+            "X",
+            "the"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "Use the before Thames because it is the name of a river.",
+            "zh": "Thames 是河流名稱，因此前面用 the。"
+          }
+        },
+        {
+          "stem": "Name the mountain range: 'We found ____ Himalayas on the map.'",
+          "choices": [
+            "the",
+            "X",
+            "an"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "Use the because Himalayas names a mountain range rather than one individual peak.",
+            "zh": "Himalayas 是山脈名稱，而不是單一山峰，因此用 the。"
+          }
+        },
+        {
+          "stem": "Name the individual mountain: 'Aya drew a picture of ____ Mount Fuji.'",
+          "choices": [
+            "the",
+            "X",
+            "a"
+          ],
+          "answer": "X",
+          "why": {
+            "en": "Mount Fuji names an individual mountain and normally takes no article in this form.",
+            "zh": "Mount Fuji 是單一山峰名稱，這種寫法通常不用冠詞。"
+          }
+        },
+        {
+          "stem": "Use a definite noun phrase for the particular museum our teacher has chosen: 'Our group will visit ____ Hong Kong Space Museum.'",
+          "choices": [
+            "X",
+            "a",
+            "the"
+          ],
+          "answer": "the",
+          "why": {
+            "en": "The identifies the particular museum chosen by the teacher; it is not an article required before every museum name.",
+            "zh": "the 指明老師所選的特定博物館，並非每個博物館名稱前都必須用 the。"
+          }
+        }
+      ]
+    }
+  ]
+}

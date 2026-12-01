@@ -1,0 +1,645 @@
+{
+  "key": "comparatives-superlatives",
+  "title": {
+    "en": "Comparatives and Superlatives",
+    "zh": "比較級與最高級"
+  },
+  "sections": [
+    {
+      "title": {
+        "en": "Compare Two Things or Actions",
+        "zh": "比較兩個事物或動作"
+      },
+      "rule": {
+        "en": "Use a comparative to show a difference. If you name the other thing, use than. Add much or slightly to show how big the difference is.",
+        "zh": "比較有差異的兩者時，用比較級。如果說明與誰或甚麼比較，就用 than。可加 much 或 slightly 表示相差多少。"
+      },
+      "examples": [
+        {
+          "sentence": "This bag is slightly heavier than my old one.",
+          "note": {
+            "en": "Heavier describes the bag, than introduces the old bag, and slightly means a small difference.",
+            "zh": "Heavier 描述書包，than 引出舊書包這個比較對象，slightly 表示差距不大。"
+          }
+        },
+        {
+          "sentence": "I plan to train more seriously next term.",
+          "note": {
+            "en": "Seriously describes how I train; the comparison with now is understood, so no than is needed.",
+            "zh": "Seriously 描述訓練的方式；句子暗示與現在比較，沒有寫出比較對象，因此不用 than。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Word pattern",
+            "zh": "字形類別"
+          },
+          {
+            "en": "Comparative examples",
+            "zh": "比較級例子"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Short adjectives: spelling changes",
+              "zh": "短形容詞：留意字尾變化"
+            },
+            {
+              "en": "nice → nicer; busy → busier; sad → sadder",
+              "zh": "nice → nicer；busy → busier；sad → sadder"
+            }
+          ],
+          [
+            {
+              "en": "Long adjectives and -ly adverbs",
+              "zh": "較長的形容詞及 -ly 副詞"
+            },
+            {
+              "en": "convenient → more convenient; easily → more easily",
+              "zh": "convenient → more convenient；easily → more easily"
+            }
+          ],
+          [
+            {
+              "en": "Short adverbs",
+              "zh": "短副詞"
+            },
+            {
+              "en": "fast → faster; hard → harder; early → earlier",
+              "zh": "fast → faster；hard → harder；early → earlier"
+            }
+          ],
+          [
+            {
+              "en": "Irregular forms",
+              "zh": "不規則變化"
+            },
+            {
+              "en": "good/well → better; bad/badly → worse; far → farther/further",
+              "zh": "good／well → better；bad／badly → worse；距離的 far 可用 farther 或 further"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "The new classroom has larger windows. It is much ____ the old classroom. Use the comparative of bright.",
+          "choices": [
+            "brighter than",
+            "bright than",
+            "more brighter than"
+          ],
+          "answer": "brighter than",
+          "why": {
+            "en": "Bright takes -er, and than introduces the old classroom as the comparison target.",
+            "zh": "Bright 的比較級加 -er，而 than 引出舊課室這個比較對象。"
+          }
+        },
+        {
+          "stem": "The library had ten visitors at lunch yesterday and thirty today. It is getting ____. Use the comparative of busy.",
+          "choices": [
+            "busily",
+            "busier",
+            "more busier"
+          ],
+          "answer": "busier",
+          "why": {
+            "en": "The rising visitor number shows a change in the library's condition, so use busier without adding more.",
+            "zh": "訪客人數增加表示圖書館變得更繁忙，所以用 busier，不再加 more。"
+          }
+        },
+        {
+          "stem": "The sports centre is beside an MTR station. Getting there is ____ getting to the beach. Use the comparative of convenient.",
+          "choices": [
+            "more conveniently than",
+            "more convenient",
+            "more convenient than"
+          ],
+          "answer": "more convenient than",
+          "why": {
+            "en": "Convenient describes the journey, and the stated second journey needs than.",
+            "zh": "Convenient 描述路程是否方便，而後面已寫出另一段路程，所以需要 than。"
+          }
+        },
+        {
+          "stem": "Sam checked every answer twice today. He worked ____ he did yesterday. Use the comparative of carefully.",
+          "choices": [
+            "more carefully than",
+            "more careful than",
+            "more carefully"
+          ],
+          "answer": "more carefully than",
+          "why": {
+            "en": "Carefully describes how Sam worked, and than connects today's work with yesterday's.",
+            "zh": "Carefully 描述 Sam 做功課的方式，而 than 連接今天與昨天的表現。"
+          }
+        },
+        {
+          "stem": "The club now starts at 7.30 a.m., not 8 a.m. We arrive ____ we used to. Use the comparative of early.",
+          "choices": [
+            "early than",
+            "earlier than",
+            "earlier"
+          ],
+          "answer": "earlier than",
+          "why": {
+            "en": "Earlier compares arrival times, and than is needed before we used to.",
+            "zh": "Earlier 比較到達時間，而 we used to 引出過往的情況，前面需要 than。"
+          }
+        },
+        {
+          "stem": "I finished the same run in 14 seconds today and 16 seconds yesterday. I ran ____ I did yesterday. Use fast.",
+          "choices": [
+            "more faster than",
+            "fast than",
+            "faster than"
+          ],
+          "answer": "faster than",
+          "why": {
+            "en": "Taking less time over the same distance means running faster, and the second run is introduced by than.",
+            "zh": "相同距離用較少時間完成表示跑得更快，而 than 引出另一次跑步的表現。"
+          }
+        },
+        {
+          "stem": "The room is quieter now, so I can concentrate ____. Use the comparative of easily to compare now with before.",
+          "choices": [
+            "more easily",
+            "more easy",
+            "more easily than"
+          ],
+          "answer": "more easily",
+          "why": {
+            "en": "Easily describes how I concentrate, and the comparison with before is understood without a following than phrase.",
+            "zh": "Easily 描述我集中精神的情況，而句子已暗示與以前比較，不用在後面加上 than 詞組。"
+          }
+        },
+        {
+          "stem": "Ben made fewer mistakes in today's song. He played the piano ____ he did yesterday. Use the comparative of well.",
+          "choices": [
+            "good than",
+            "better than",
+            "more better than"
+          ],
+          "answer": "better than",
+          "why": {
+            "en": "The comparative of well is better, and than links the two performances.",
+            "zh": "Well 的比較級是 better，而 than 連接兩次演奏的表現。"
+          }
+        },
+        {
+          "stem": "Our second match went badly, with even more mistakes than the first. It went ____ the first match. Use badly.",
+          "choices": [
+            "worst than",
+            "more worse than",
+            "worse than"
+          ],
+          "answer": "worse than",
+          "why": {
+            "en": "Worse is the comparative of badly, and than introduces the first match.",
+            "zh": "Badly 的比較級是 worse，而 than 引出第一場比賽。"
+          }
+        },
+        {
+          "stem": "I used to live one kilometre from school; now I live six kilometres away. I live a lot ____ from school now. Use far.",
+          "choices": [
+            "farther",
+            "far",
+            "more farther"
+          ],
+          "answer": "farther",
+          "why": {
+            "en": "A lot strengthens the increased distance, so use farther; further would also be possible if offered.",
+            "zh": "A lot 強調距離增加，所以用 farther；若選項提供 further，也可用來比較距離。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Show Equality or a Smaller Amount",
+        "zh": "表達相同程度或較少數量"
+      },
+      "rule": {
+        "en": "Use as … as when two things are equal. Not as … as shows a difference. For a smaller quantity, use fewer with things you can count and less with amounts like water.",
+        "zh": "兩者程度相同，用 as … as；程度較低，用 not as … as。數量較少時，可數的事物用 fewer，水等不可數的量用 less。"
+      },
+      "examples": [
+        {
+          "sentence": "Our new coach explains the rules as clearly as our old coach did.",
+          "note": {
+            "en": "Both coaches are equally clear; clearly describes explains, and the two as words frame the comparison.",
+            "zh": "兩位教練都解釋得同樣清楚；clearly 描述 explains，前後兩個 as 組成完整的比較結構。"
+          }
+        },
+        {
+          "sentence": "The smaller hall is less noisy, so we can hear the speaker more easily.",
+          "note": {
+            "en": "Less noisy describes the hall, while more easily describes hearing; the comparison with the other hall is understood.",
+            "zh": "Less noisy 描述禮堂，more easily 描述聽到講者的情況；句子暗示與另一個禮堂比較。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Meaning",
+            "zh": "意思"
+          },
+          {
+            "en": "Useful pattern",
+            "zh": "實用結構"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Equal degree",
+              "zh": "程度相同"
+            },
+            {
+              "en": "as patient as; as often as",
+              "zh": "as patient as：同樣有耐性；as often as：頻密程度相同"
+            }
+          ],
+          [
+            {
+              "en": "Lower degree",
+              "zh": "程度較低"
+            },
+            {
+              "en": "not as experienced as; less tiring than",
+              "zh": "not as experienced as：不及對方有經驗；less tiring than：比對方較不累人"
+            }
+          ],
+          [
+            {
+              "en": "Smaller number of things",
+              "zh": "事物數目較少"
+            },
+            {
+              "en": "fewer tickets than before",
+              "zh": "fewer tickets than before：門票數目比以前少"
+            }
+          ],
+          [
+            {
+              "en": "Smaller uncountable amount",
+              "zh": "不可數的量較少"
+            },
+            {
+              "en": "less oil than before",
+              "zh": "less oil than before：油的用量比以前少"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Both soups received the same taste score. The vegetable soup tastes just ____ the tomato soup. Express equal quality using good.",
+          "choices": [
+            "as good",
+            "as good as",
+            "good than"
+          ],
+          "answer": "as good as",
+          "why": {
+            "en": "The same taste score calls for as good as, with good describing the soup's taste.",
+            "zh": "味道評分相同，所以用 as good as，當中的 good 描述湯的味道。"
+          }
+        },
+        {
+          "stem": "Amy and Jo each visit the library twice a week. Amy goes ____ Jo does. Express equal frequency using often.",
+          "choices": [
+            "often than",
+            "as often",
+            "as often as"
+          ],
+          "answer": "as often as",
+          "why": {
+            "en": "Twice a week for both people shows equal frequency, which needs as often as.",
+            "zh": "兩人每星期都去兩次，表示頻密程度相同，所以需要 as often as。"
+          }
+        },
+        {
+          "stem": "Both helpers calmly explain the game again whenever we ask. May explains it ____ Kit does. Express equal patience using patiently.",
+          "choices": [
+            "as patiently as",
+            "as patient as",
+            "as patiently"
+          ],
+          "answer": "as patiently as",
+          "why": {
+            "en": "Patiently describes the action explains, and equal patience requires both as words.",
+            "zh": "Patiently 描述 explains 這個動作，而耐性程度相同的比較需要前後兩個 as。"
+          }
+        },
+        {
+          "stem": "Our team has played two matches; their team has played twenty. Our team is not ____ their team. Use experienced.",
+          "choices": [
+            "as experienced",
+            "as experienced as",
+            "experienced than"
+          ],
+          "answer": "as experienced as",
+          "why": {
+            "en": "Not as experienced as fits the contrast between our team's two matches and their twenty.",
+            "zh": "兩場與二十場比賽形成經驗差距，所以用 not as experienced as。"
+          }
+        },
+        {
+          "stem": "A cinema ticket costs $120, but a school film ticket costs $10. The cinema ticket is not nearly ____ the school ticket. Use affordable.",
+          "choices": [
+            "affordable as",
+            "as affordable",
+            "as affordable as"
+          ],
+          "answer": "as affordable as",
+          "why": {
+            "en": "Not nearly as affordable as expresses the large difference in how easy the tickets are to pay for.",
+            "zh": "Not nearly as affordable as 表示兩張門票的可負擔程度相差很遠。"
+          }
+        },
+        {
+          "stem": "The flat route needs less effort than the steep route. It is ____ the steep route. Use less with tiring.",
+          "choices": [
+            "less tiring than",
+            "less tiring",
+            "least tiring than"
+          ],
+          "answer": "less tiring than",
+          "why": {
+            "en": "Less tiring describes a lower degree of effort, and than introduces the steep route.",
+            "zh": "Less tiring 表示路線較不累人，而 than 引出陡斜的路線。"
+          }
+        },
+        {
+          "stem": "At first I was very worried about speaking, but practice helped. I now feel ____. Express a lower degree using less and nervous.",
+          "choices": [
+            "less nervously",
+            "less nervous",
+            "less nervous than"
+          ],
+          "answer": "less nervous",
+          "why": {
+            "en": "Feel needs the adjective nervous here, and no comparison target follows to complete than.",
+            "zh": "這裏 feel 後用形容詞 nervous，而後面沒有比較對象，因此不能留下未完成的 than。"
+          }
+        },
+        {
+          "stem": "We printed 80 posters last year and 50 this year. We printed ____ posters this year than last year. Compare the numbers.",
+          "choices": [
+            "fewest",
+            "few",
+            "fewer"
+          ],
+          "answer": "fewer",
+          "why": {
+            "en": "Posters are countable, and the drop from 80 to 50 needs the comparative fewer.",
+            "zh": "Posters 是可數名詞，而數目由八十減至五十，所以用比較級 fewer。"
+          }
+        },
+        {
+          "stem": "This bottle holds 400 ml of water and that one holds 600 ml. This bottle holds ____ water than that one. Compare the amounts.",
+          "choices": [
+            "less",
+            "little",
+            "least"
+          ],
+          "answer": "less",
+          "why": {
+            "en": "Water is uncountable, and 400 ml is a smaller amount than 600 ml, so use less.",
+            "zh": "Water 是不可數名詞，而四百毫升比六百毫升少，所以用 less。"
+          }
+        },
+        {
+          "stem": "The study room is quieter than the music room. Complete a sentence with the same meaning: The study room is ____ the music room.",
+          "choices": [
+            "as noisy as",
+            "less noisy than",
+            "more noisy than"
+          ],
+          "answer": "less noisy than",
+          "why": {
+            "en": "Quieter means having a lower noise level, so less noisy than keeps the original meaning.",
+            "zh": "Quieter 表示噪音程度較低，所以 less noisy than 保留原句的意思。"
+          }
+        }
+      ]
+    },
+    {
+      "title": {
+        "en": "Find the Highest or Lowest",
+        "zh": "找出最高或最低程度"
+      },
+      "rule": {
+        "en": "Compare one with the whole group: the fastest runner, but our fastest runner. Do not add the after our or my. With an adverb, both ran fastest and ran the fastest can be correct.",
+        "zh": "把一個和整組比較，用最高級：the fastest runner，但要說 our fastest runner。our 或 my 後不再加 the。副詞最高級有時可省略 the，例如 ran fastest。"
+      },
+      "examples": [
+        {
+          "sentence": "Of the four teams, ours answered the questions the most accurately.",
+          "note": {
+            "en": "Most accurately ranks how all four teams answered; the is optional with this superlative adverb.",
+            "zh": "Most accurately 比較全部四隊答題的準確程度；這裏副詞最高級前的 the 可以省略。"
+          }
+        },
+        {
+          "sentence": "This is our best performance so far.",
+          "note": {
+            "en": "So far compares all our performances up to now, and our already fills the place before best.",
+            "zh": "So far 表示與截至目前的所有表現比較，而 best 前已有 our，不再加 the。"
+          }
+        }
+      ],
+      "table": {
+        "headers": [
+          {
+            "en": "Word pattern",
+            "zh": "字形類別"
+          },
+          {
+            "en": "Superlative forms",
+            "zh": "最高級形式"
+          }
+        ],
+        "rows": [
+          [
+            {
+              "en": "Short words: -est and spelling changes",
+              "zh": "短字：加 -est 及字尾變化"
+            },
+            {
+              "en": "fast → fastest; nice → nicest; busy → busiest; sad → saddest",
+              "zh": "fast → fastest；nice → nicest；busy → busiest；sad → saddest"
+            }
+          ],
+          [
+            {
+              "en": "Long adjectives and -ly adverbs",
+              "zh": "較長的形容詞及 -ly 副詞"
+            },
+            {
+              "en": "suitable → most suitable; reliably → most reliably",
+              "zh": "suitable → most suitable；reliably → most reliably"
+            }
+          ],
+          [
+            {
+              "en": "Irregular quality or performance",
+              "zh": "特質或表現的不規則變化"
+            },
+            {
+              "en": "good/well → best; bad/badly → worst",
+              "zh": "good／well → best；bad／badly → worst"
+            }
+          ],
+          [
+            {
+              "en": "Smallest number or amount",
+              "zh": "最少數目或分量"
+            },
+            {
+              "en": "few → fewest: books; little → least: water",
+              "zh": "few → fewest：用於書本等可數事物；little → least：用於水等不可數的量"
+            }
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "stem": "Five boys measured their height. Leo was 180 cm; all the others were shorter. Leo was ____ boy of the five. Use tall.",
+          "choices": [
+            "the taller",
+            "tallest",
+            "the tallest"
+          ],
+          "answer": "the tallest",
+          "why": {
+            "en": "Leo ranks first among all five boys, and the singular noun phrase needs the tallest boy.",
+            "zh": "Leo 在全部五名男生中最高，而這個單數名詞詞組需要 the tallest boy。"
+          }
+        },
+        {
+          "stem": "Three bottles hold 200 ml, 400 ml and 600 ml of water. The first bottle holds ____ water of the three. Use the superlative of little.",
+          "choices": [
+            "the least",
+            "least than",
+            "the less"
+          ],
+          "answer": "the least",
+          "why": {
+            "en": "Water is uncountable, and 200 ml is the smallest amount among all three bottles, so use the least.",
+            "zh": "Water 是不可數名詞，而二百毫升是三瓶中最少的分量，所以用 the least。"
+          }
+        },
+        {
+          "stem": "We tested three routes for wheelchair users. Route B met all their needs and was ____ route of the three. Use suitable.",
+          "choices": [
+            "the most suitably",
+            "the most suitable",
+            "the most suitable than"
+          ],
+          "answer": "the most suitable",
+          "why": {
+            "en": "Suitable describes the route, and of the three calls for the superlative the most suitable.",
+            "zh": "Suitable 描述路線，而 of the three 表示比較全部三條路線，所以用 the most suitable。"
+          }
+        },
+        {
+          "stem": "I have tried every snack at the stall. This is ____ snack I have ever tasted. Use the superlative of good.",
+          "choices": [
+            "best",
+            "the best than",
+            "the best"
+          ],
+          "answer": "the best",
+          "why": {
+            "en": "Ever tasted compares all the snacks in the speaker's experience, and good has the superlative best.",
+            "zh": "Ever tasted 表示與說話者嘗過的所有小食比較，而 good 的最高級是 best。"
+          }
+        },
+        {
+          "stem": "Our quiz score is higher than every score we got before. This is our ____ result so far. Use the superlative of good.",
+          "choices": [
+            "best",
+            "more better",
+            "best than"
+          ],
+          "answer": "best",
+          "why": {
+            "en": "All earlier results are included in the comparison, so use best after the determiner our.",
+            "zh": "比較包括之前所有成績，所以在限定詞 our 後用 best。"
+          }
+        },
+        {
+          "stem": "Of all the days at camp, Tuesday had the most problems. It was ____ day of the week. Use the superlative of bad.",
+          "choices": [
+            "worst",
+            "the worst",
+            "the worst than"
+          ],
+          "answer": "the worst",
+          "why": {
+            "en": "The whole week's days are compared, so bad becomes worst in the phrase the worst day.",
+            "zh": "句子比較整個星期的日子，所以 bad 變成 worst，組成 the worst day。"
+          }
+        },
+        {
+          "stem": "Three reading groups borrowed 12, 18 and 25 books. The first group borrowed ____ books of the three. Use few.",
+          "choices": [
+            "fewer",
+            "the fewest than",
+            "the fewest"
+          ],
+          "answer": "the fewest",
+          "why": {
+            "en": "Books are countable, and 12 is the smallest number across all three groups, so use the fewest.",
+            "zh": "Books 是可數名詞，而十二本是全部三組中最少的數目，所以用 the fewest。"
+          }
+        },
+        {
+          "stem": "Three school buses were checked for a month. Bus A was always on time, unlike the others. It arrived ____. Use the superlative of reliably.",
+          "choices": [
+            "the most reliably",
+            "the most reliable",
+            "more reliably than"
+          ],
+          "answer": "the most reliably",
+          "why": {
+            "en": "Reliably describes arrived, and comparing all three buses requires a superlative adverb.",
+            "zh": "Reliably 描述 arrived，而比較全部三輛巴士時需要副詞最高級。"
+          }
+        },
+        {
+          "stem": "Six students ran the same distance. Eva took the least time, so she ran ____ of all six. Use the superlative of fast.",
+          "choices": [
+            "faster than",
+            "the fastest",
+            "more faster"
+          ],
+          "answer": "the fastest",
+          "why": {
+            "en": "The shortest time over the same distance means the highest speed among all six, so use the fastest.",
+            "zh": "相同距離用時最短表示在六人中速度最高，所以用 the fastest。"
+          }
+        },
+        {
+          "stem": "Which sentence states that Lea's score is higher than every other score in her class?",
+          "choices": [
+            "Lea's score is higher than Dan's.",
+            "Lea's score is as high as Dan's.",
+            "Lea alone has the highest score in her class."
+          ],
+          "answer": "Lea alone has the highest score in her class.",
+          "why": {
+            "en": "Alone has the highest score rules out a tie and places Lea above everyone else, while the other sentences compare her only with Dan.",
+            "zh": "Alone has the highest score 表示沒有其他人並列最高分，Lea 的分數高於全班其他人，而另外兩句只把她與 Dan 比較。"
+          }
+        }
+      ]
+    }
+  ]
+}
